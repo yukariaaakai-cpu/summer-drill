@@ -1,7 +1,217 @@
 [
-  {"id":"g4-j-001","grade":4,"subject":"japanese","unit":"漢字の読み","type":"choice","question":"「季節」の読み方を選びましょう。","choices":["きせつ","きぶん","せつぶん"],"answer":"きせつ","explanation":"「季節」は『きせつ』と読みます。"},
-  {"id":"g4-j-002","grade":4,"subject":"japanese","unit":"漢字の読み","type":"choice","question":"「努力」の読み方を選びましょう。","choices":["どりょく","どうりょく","どりき"],"answer":"どりょく","explanation":"「努力」は『どりょく』と読みます。"},
-  {"id":"g4-j-003","grade":4,"subject":"japanese","unit":"主語と述語","type":"choice","question":"『弟が 元気に 走る。』の主語を選びましょう。","choices":["弟が","元気に","走る"],"answer":"弟が","explanation":"『だれが・何が』に当たる『弟が』が主語です。"},
-  {"id":"g4-j-004","grade":4,"subject":"japanese","unit":"ことわざ","type":"choice","question":"『ちりも積もれば（　）となる』に入ることばを選びましょう。","choices":["山","川","海"],"answer":"山","explanation":"少しのものでも積み重なれば大きくなる、という意味のことわざです。"},
-  {"id":"g4-j-005","grade":4,"subject":"japanese","unit":"文の意味","type":"choice","question":"『静かな図書館で本を読む。』で、場所を表すことばを選びましょう。","choices":["静かな","図書館で","本を"],"answer":"図書館で","explanation":"『どこで』に当たる『図書館で』が場所を表しています。"}
+  {
+    "id": "g4-ja-001",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字",
+    "question": "「努力をつづける」の「努力」の読みは？",
+    "answer": "どりょく",
+    "explanation": "「努」はど、「力」はりょくと読みます。",
+    "type": "choice",
+    "choices": [
+      "どりき",
+      "どりょく",
+      "つとりょく"
+    ]
+  },
+  {
+    "id": "g4-ja-002",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字",
+    "question": "「けっか」を漢字で書きましょう。",
+    "answer": "結果",
+    "explanation": "「結ぶ」の結と「果たす」の果です。",
+    "type": "text"
+  },
+  {
+    "id": "g4-ja-003",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字",
+    "question": "「きぼう」を漢字で書きましょう。",
+    "answer": "希望",
+    "explanation": "希と望を使います。",
+    "type": "text"
+  },
+  {
+    "id": "g4-ja-004",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典で「花火」は「花」と「火」のどちらを先に見ますか。",
+    "answer": "花",
+    "explanation": "最初の文字から順に調べます。",
+    "type": "choice",
+    "choices": [
+      "花",
+      "火",
+      "どちらでもよい"
+    ]
+  },
+  {
+    "id": "g4-ja-005",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文法",
+    "question": "「大きな犬が、ゆっくり歩く。」主語は？",
+    "answer": "大きな犬が",
+    "explanation": "「何が」にあたる部分が主語です。",
+    "type": "choice",
+    "choices": [
+      "大きな犬が",
+      "ゆっくり",
+      "歩く"
+    ]
+  },
+  {
+    "id": "g4-ja-006",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文法",
+    "question": "同じ文の述語は？",
+    "answer": "歩く",
+    "explanation": "主語がどうするかを表すのが述語です。",
+    "type": "choice",
+    "choices": [
+      "大きな犬が",
+      "ゆっくり",
+      "歩く"
+    ]
+  },
+  {
+    "id": "g4-ja-007",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "修飾語",
+    "question": "「青い空が広がる。」空をくわしくする言葉は？",
+    "answer": "青い",
+    "explanation": "「青い」が空の様子を説明しています。",
+    "type": "choice",
+    "choices": [
+      "青い",
+      "空が",
+      "広がる"
+    ]
+  },
+  {
+    "id": "g4-ja-008",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "接続語",
+    "question": "「雨が降った。（　）、試合は中止になった。」に合う言葉は？",
+    "answer": "そのため",
+    "explanation": "前の内容が原因、後が結果です。",
+    "type": "choice",
+    "choices": [
+      "しかし",
+      "そのため",
+      "たとえば"
+    ]
+  },
+  {
+    "id": "g4-ja-009",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "読解",
+    "question": "「健太は早起きしたので、電車に間に合った。」間に合った理由は？",
+    "answer": "早起きしたから",
+    "explanation": "「ので」の前が理由です。",
+    "type": "choice",
+    "choices": [
+      "電車が遅れたから",
+      "早起きしたから",
+      "走らなかったから"
+    ]
+  },
+  {
+    "id": "g4-ja-010",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "要約",
+    "question": "文章の大事な内容を短くまとめることを何といいますか。",
+    "answer": "要約",
+    "explanation": "中心となる内容を短くまとめるのが要約です。",
+    "type": "choice",
+    "choices": [
+      "要約",
+      "感想",
+      "引用"
+    ]
+  },
+  {
+    "id": "g4-ja-011",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞",
+    "question": "新聞の一番大きな見出しの役目は？",
+    "answer": "最も大切な内容を伝える",
+    "explanation": "見出しは記事の内容を短く伝えます。",
+    "type": "choice",
+    "choices": [
+      "文章を長くする",
+      "最も大切な内容を伝える",
+      "写真をかくす"
+    ]
+  },
+  {
+    "id": "g4-ja-012",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞",
+    "question": "取材で聞いた言葉をそのまま使うときに付ける記号は？",
+    "answer": "かぎかっこ",
+    "explanation": "会話や引用には「」を使います。",
+    "type": "choice",
+    "choices": [
+      "丸かっこ",
+      "かぎかっこ",
+      "二重線"
+    ]
+  },
+  {
+    "id": "g4-ja-013",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "ローマ字",
+    "question": "「東京」をローマ字で書くと？",
+    "answer": "Tokyo",
+    "explanation": "一般的には Tokyo と書きます。",
+    "type": "choice",
+    "choices": [
+      "Tokyo",
+      "Toukyouu",
+      "Tokioo"
+    ]
+  },
+  {
+    "id": "g4-ja-014",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "慣用句",
+    "question": "「顔が広い」はどんな意味？",
+    "answer": "知り合いが多い",
+    "explanation": "顔の大きさではなく、人付き合いが広い意味です。",
+    "type": "choice",
+    "choices": [
+      "顔が大きい",
+      "知り合いが多い",
+      "よく笑う"
+    ]
+  },
+  {
+    "id": "g4-ja-015",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "送り仮名",
+    "question": "「明るい」の送り仮名は？",
+    "answer": "るい",
+    "explanation": "漢字「明」の後に「るい」を送ります。",
+    "type": "choice",
+    "choices": [
+      "い",
+      "るい",
+      "かるい"
+    ]
+  }
 ]

@@ -1,0 +1,16 @@
+{
+  "name": "夏休み999問チャレンジ",
+  "short_name": "999問ドリル",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff8e7",
+  "theme_color": "#ffb84d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

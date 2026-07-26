@@ -1,7 +1,177 @@
 [
-  {"id":"g2-m-001","grade":2,"subject":"math","unit":"たし算","type":"input","inputMode":"numeric","question":"27 + 15 はいくつですか？","answer":"42","explanation":"27に10を足して37、さらに5を足すと42です。"},
-  {"id":"g2-m-002","grade":2,"subject":"math","unit":"ひき算","type":"input","inputMode":"numeric","question":"54 - 28 はいくつですか？","answer":"26","explanation":"54から20を引いて34、さらに8を引くと26です。"},
-  {"id":"g2-m-003","grade":2,"subject":"math","unit":"長さ","type":"choice","question":"1メートルは何センチメートルですか？","choices":["10センチメートル","100センチメートル","1000センチメートル"],"answer":"100センチメートル","explanation":"1メートルは100センチメートルです。"},
-  {"id":"g2-m-004","grade":2,"subject":"math","unit":"時こくと時間","type":"choice","question":"3時の1時間後は何時ですか？","choices":["2時","4時","5時"],"answer":"4時","explanation":"3時から1時間たつと4時です。"},
-  {"id":"g2-m-005","grade":2,"subject":"math","unit":"数の大小","type":"choice","question":"いちばん大きい数を選びましょう。","choices":["68","86","76"],"answer":"86","explanation":"十の位を見ると、8がいちばん大きいので86です。"}
+  {
+    "id": "g2-ma-001",
+    "grade": 2,
+    "subject": "math",
+    "unit": "たし算",
+    "question": "36＋27＝？",
+    "answer": "63",
+    "explanation": "一の位は6＋7＝13。3を書いて1くり上げます。",
+    "type": "text"
+  },
+  {
+    "id": "g2-ma-002",
+    "grade": 2,
+    "subject": "math",
+    "unit": "ひき算",
+    "question": "72－38＝？",
+    "answer": "34",
+    "explanation": "一の位は2から8を引けないので、十の位から1くり下げます。",
+    "type": "text"
+  },
+  {
+    "id": "g2-ma-003",
+    "grade": 2,
+    "subject": "math",
+    "unit": "たし算",
+    "question": "48＋35＝？",
+    "answer": "83",
+    "explanation": "8＋5＝13、4＋3＋1＝8です。",
+    "type": "text"
+  },
+  {
+    "id": "g2-ma-004",
+    "grade": 2,
+    "subject": "math",
+    "unit": "ひき算",
+    "question": "90－46＝？",
+    "answer": "44",
+    "explanation": "10から6を引いて4、8から4を引いて4です。",
+    "type": "text"
+  },
+  {
+    "id": "g2-ma-005",
+    "grade": 2,
+    "subject": "math",
+    "unit": "長さ",
+    "question": "1mは何cmですか。",
+    "answer": "100",
+    "explanation": "1m＝100cmです。",
+    "type": "choice",
+    "choices": [
+      "10",
+      "100",
+      "1000"
+    ]
+  },
+  {
+    "id": "g2-ma-006",
+    "grade": 2,
+    "subject": "math",
+    "unit": "長さ",
+    "question": "45cm＋30cm＝？",
+    "answer": "75",
+    "explanation": "同じ単位cmどうしを足します。",
+    "type": "text"
+  },
+  {
+    "id": "g2-ma-007",
+    "grade": 2,
+    "subject": "math",
+    "unit": "時こく",
+    "question": "午前8時から午前10時までは何時間？",
+    "answer": "2",
+    "explanation": "8時から9時で1時間、9時から10時で1時間です。",
+    "type": "text"
+  },
+  {
+    "id": "g2-ma-008",
+    "grade": 2,
+    "subject": "math",
+    "unit": "時こく",
+    "question": "午後3時の2時間後は何時？",
+    "answer": "午後5時",
+    "explanation": "3時から2時間進めます。",
+    "type": "choice",
+    "choices": [
+      "午後1時",
+      "午後5時",
+      "午前5時"
+    ]
+  },
+  {
+    "id": "g2-ma-009",
+    "grade": 2,
+    "subject": "math",
+    "unit": "時間",
+    "question": "1日は何時間？",
+    "answer": "24",
+    "explanation": "午前12時間と午後12時間で24時間です。",
+    "type": "choice",
+    "choices": [
+      "12",
+      "24",
+      "60"
+    ]
+  },
+  {
+    "id": "g2-ma-010",
+    "grade": 2,
+    "subject": "math",
+    "unit": "数",
+    "question": "百の位が3、十の位が5、一の位が2の数は？",
+    "answer": "352",
+    "explanation": "位を順に並べると352です。",
+    "type": "text"
+  },
+  {
+    "id": "g2-ma-011",
+    "grade": 2,
+    "subject": "math",
+    "unit": "数",
+    "question": "499の次の数は？",
+    "answer": "500",
+    "explanation": "1を足すと500です。",
+    "type": "text"
+  },
+  {
+    "id": "g2-ma-012",
+    "grade": 2,
+    "subject": "math",
+    "unit": "かさ",
+    "question": "1Lは何dLですか。",
+    "answer": "10",
+    "explanation": "1L＝10dLです。",
+    "type": "choice",
+    "choices": [
+      "10",
+      "100",
+      "1000"
+    ]
+  },
+  {
+    "id": "g2-ma-013",
+    "grade": 2,
+    "subject": "math",
+    "unit": "文章題",
+    "question": "りんごが24こあります。8こ食べました。のこりは何こ？",
+    "answer": "16",
+    "explanation": "24－8＝16です。",
+    "type": "text"
+  },
+  {
+    "id": "g2-ma-014",
+    "grade": 2,
+    "subject": "math",
+    "unit": "文章題",
+    "question": "1ふくろに5こ入ったあめが3ふくろあります。ぜんぶで何こ？",
+    "answer": "15",
+    "explanation": "5＋5＋5＝15です。",
+    "type": "text"
+  },
+  {
+    "id": "g2-ma-015",
+    "grade": 2,
+    "subject": "math",
+    "unit": "図形",
+    "question": "三角形の辺は何本？",
+    "answer": "3",
+    "explanation": "三角形は3本の直線で囲まれた形です。",
+    "type": "choice",
+    "choices": [
+      "2",
+      "3",
+      "4"
+    ]
+  }
 ]

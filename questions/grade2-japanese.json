@@ -1,7 +1,212 @@
 [
-  {"id":"g2-j-001","grade":2,"subject":"japanese","unit":"漢字の読み","type":"choice","question":"「春」の読み方を選びましょう。","choices":["はる","なつ","あき"],"answer":"はる","explanation":"「春」は『はる』と読みます。"},
-  {"id":"g2-j-002","grade":2,"subject":"japanese","unit":"漢字の読み","type":"choice","question":"「朝」の読み方を選びましょう。","choices":["あさ","ひる","よる"],"answer":"あさ","explanation":"「朝」は『あさ』と読みます。"},
-  {"id":"g2-j-003","grade":2,"subject":"japanese","unit":"ことば","type":"choice","question":"「大きい」の反対のことばを選びましょう。","choices":["ながい","ちいさい","ひろい"],"answer":"ちいさい","explanation":"大きさが反対になることばは『小さい』です。"},
-  {"id":"g2-j-004","grade":2,"subject":"japanese","unit":"文の組み立て","type":"choice","question":"文になるように選びましょう。『わたしは こうえんで（　）。』","choices":["あそびました","あかいです","三つです"],"answer":"あそびました","explanation":"『公園で遊びました』とすると、自然な文になります。"},
-  {"id":"g2-j-005","grade":2,"subject":"japanese","unit":"ひらがな・カタカナ","type":"choice","question":"くだものの名前をカタカナで書いたものを選びましょう。","choices":["リンゴ","りんご","林ご"],"answer":"リンゴ","explanation":"カタカナでは『リンゴ』と書きます。"}
+  {
+    "id": "g2-ja-001",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字",
+    "question": "「はるの ひかり」の「ひかり」を漢字で書きましょう。",
+    "answer": "光",
+    "explanation": "「ひかり」は「光」と書きます。",
+    "type": "text"
+  },
+  {
+    "id": "g2-ja-002",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字",
+    "question": "「ともだち」の「とも」を漢字で書きましょう。",
+    "answer": "友",
+    "explanation": "「とも」は「友」です。",
+    "type": "text"
+  },
+  {
+    "id": "g2-ja-003",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字",
+    "question": "「あたらしい ほん」の「あたらしい」を漢字で書きましょう。",
+    "answer": "新しい",
+    "explanation": "「新」は新しいという意味です。",
+    "type": "text"
+  },
+  {
+    "id": "g2-ja-004",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことば",
+    "question": "「大きい」の反対のことばはどれ？",
+    "answer": "小さい",
+    "explanation": "反対の意味になる言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "長い",
+      "小さい",
+      "広い"
+    ]
+  },
+  {
+    "id": "g2-ja-005",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことば",
+    "question": "「うれしい」と近い意味のことばはどれ？",
+    "answer": "たのしい",
+    "explanation": "気持ちが明るい様子を表します。",
+    "type": "choice",
+    "choices": [
+      "たのしい",
+      "かなしい",
+      "くやしい"
+    ]
+  },
+  {
+    "id": "g2-ja-006",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文",
+    "question": "「わたしは 公園で あそびます。」だれがあそびますか。",
+    "answer": "わたし",
+    "explanation": "「は」の前にある「わたし」が、動作をする人です。",
+    "type": "choice",
+    "choices": [
+      "公園",
+      "わたし",
+      "あそびます"
+    ]
+  },
+  {
+    "id": "g2-ja-007",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文",
+    "question": "「赤い 花が さきました。」どんな花ですか。",
+    "answer": "赤い",
+    "explanation": "「赤い」が花の様子を説明しています。",
+    "type": "choice",
+    "choices": [
+      "赤い",
+      "さきました",
+      "花が"
+    ]
+  },
+  {
+    "id": "g2-ja-008",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "読解",
+    "question": "「雨がふったので、かさをさしました。」かさをさした理由は？",
+    "answer": "雨がふったから",
+    "explanation": "「ので」の前が理由です。",
+    "type": "choice",
+    "choices": [
+      "雨がふったから",
+      "晴れたから",
+      "風がやんだから"
+    ]
+  },
+  {
+    "id": "g2-ja-009",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "question": "「banana」をカタカナで書くと？",
+    "answer": "バナナ",
+    "explanation": "外来語はカタカナで表すことがあります。",
+    "type": "choice",
+    "choices": [
+      "バナナ",
+      "ばなな",
+      "ハナナ"
+    ]
+  },
+  {
+    "id": "g2-ja-010",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "助詞",
+    "question": "「学校（　）行きます。」に入ることばは？",
+    "answer": "へ",
+    "explanation": "行く方向には「へ」を使います。",
+    "type": "choice",
+    "choices": [
+      "を",
+      "へ",
+      "が"
+    ]
+  },
+  {
+    "id": "g2-ja-011",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "助詞",
+    "question": "「本（　）読みます。」に入ることばは？",
+    "answer": "を",
+    "explanation": "読むものを表すときは「を」です。",
+    "type": "choice",
+    "choices": [
+      "に",
+      "を",
+      "へ"
+    ]
+  },
+  {
+    "id": "g2-ja-012",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "順序",
+    "question": "「まず」「つぎに」「さいごに」の正しい順は？",
+    "answer": "まず→つぎに→さいごに",
+    "explanation": "出来事の順番を表す言葉です。",
+    "type": "choice",
+    "choices": [
+      "さいごに→まず→つぎに",
+      "まず→つぎに→さいごに",
+      "つぎに→さいごに→まず"
+    ]
+  },
+  {
+    "id": "g2-ja-013",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "スイミー",
+    "question": "スイミーは、どんな魚でしたか。",
+    "answer": "黒い魚",
+    "explanation": "物語では、兄弟の中でスイミーだけが黒い魚です。",
+    "type": "choice",
+    "choices": [
+      "赤い魚",
+      "黒い魚",
+      "白い魚"
+    ]
+  },
+  {
+    "id": "g2-ja-014",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "スイミー",
+    "question": "スイミーが考えた、みんなで大きな魚に見せる方法で、スイミーは何になりましたか。",
+    "answer": "目",
+    "explanation": "スイミーは大きな魚の「目」になりました。",
+    "type": "choice",
+    "choices": [
+      "口",
+      "目",
+      "しっぽ"
+    ]
+  },
+  {
+    "id": "g2-ja-015",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "作文",
+    "question": "「きょう、こうえんにいきました。」文のはじめに書くものは？",
+    "answer": "一ますあける",
+    "explanation": "作文では段落のはじめを一ます空けます。",
+    "type": "choice",
+    "choices": [
+      "一ますあける",
+      "句点を二つ書く",
+      "何もあけない"
+    ]
+  }
 ]

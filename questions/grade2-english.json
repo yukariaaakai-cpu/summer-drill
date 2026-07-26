@@ -1,7 +1,227 @@
 [
-  {"id":"g2-e-001","grade":2,"subject":"english","unit":"あいさつ","type":"choice","question":"『こんにちは』に近い英語を選びましょう。","choices":["Hello","Good night","Thank you"],"answer":"Hello","explanation":"Hello は、会ったときのあいさつです。"},
-  {"id":"g2-e-002","grade":2,"subject":"english","unit":"数字","type":"choice","question":"数字の『3』を表す英語を選びましょう。","choices":["one","two","three"],"answer":"three","explanation":"3は英語で three です。"},
-  {"id":"g2-e-003","grade":2,"subject":"english","unit":"色","type":"choice","question":"『赤』を表す英語を選びましょう。","choices":["red","blue","yellow"],"answer":"red","explanation":"赤は英語で red です。"},
-  {"id":"g2-e-004","grade":2,"subject":"english","unit":"動物","type":"choice","question":"『ねこ』を表す英語を選びましょう。","choices":["dog","cat","bird"],"answer":"cat","explanation":"ねこは英語で cat です。"},
-  {"id":"g2-e-005","grade":2,"subject":"english","unit":"身近なもの","type":"choice","question":"『りんご』を表す英語を選びましょう。","choices":["apple","orange","banana"],"answer":"apple","explanation":"りんごは英語で apple です。"}
+  {
+    "id": "g2-en-001",
+    "grade": 2,
+    "subject": "english",
+    "unit": "あいさつ",
+    "question": "「おはよう」は英語で？",
+    "answer": "Good morning.",
+    "explanation": "朝のあいさつです。",
+    "type": "choice",
+    "choices": [
+      "Good night.",
+      "Good morning.",
+      "Goodbye."
+    ]
+  },
+  {
+    "id": "g2-en-002",
+    "grade": 2,
+    "subject": "english",
+    "unit": "あいさつ",
+    "question": "「ありがとう」は英語で？",
+    "answer": "Thank you.",
+    "explanation": "感謝を伝える表現です。",
+    "type": "choice",
+    "choices": [
+      "Thank you.",
+      "Hello.",
+      "Sorry."
+    ]
+  },
+  {
+    "id": "g2-en-003",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数字",
+    "question": "three はいくつ？",
+    "answer": "3",
+    "explanation": "three＝3です。",
+    "type": "choice",
+    "choices": [
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "id": "g2-en-004",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数字",
+    "question": "「7」は英語で？",
+    "answer": "seven",
+    "explanation": "7はsevenです。",
+    "type": "choice",
+    "choices": [
+      "six",
+      "seven",
+      "eight"
+    ]
+  },
+  {
+    "id": "g2-en-005",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "red は何色？",
+    "answer": "赤",
+    "explanation": "red＝赤です。",
+    "type": "choice",
+    "choices": [
+      "青",
+      "赤",
+      "黄"
+    ]
+  },
+  {
+    "id": "g2-en-006",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「青」は英語で？",
+    "answer": "blue",
+    "explanation": "青はblueです。",
+    "type": "choice",
+    "choices": [
+      "green",
+      "blue",
+      "black"
+    ]
+  },
+  {
+    "id": "g2-en-007",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "cat は何の動物？",
+    "answer": "ねこ",
+    "explanation": "cat＝ねこです。",
+    "type": "choice",
+    "choices": [
+      "いぬ",
+      "ねこ",
+      "うさぎ"
+    ]
+  },
+  {
+    "id": "g2-en-008",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「いぬ」は英語で？",
+    "answer": "dog",
+    "explanation": "いぬはdogです。",
+    "type": "choice",
+    "choices": [
+      "dog",
+      "bird",
+      "fish"
+    ]
+  },
+  {
+    "id": "g2-en-009",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "apple は何？",
+    "answer": "りんご",
+    "explanation": "apple＝りんごです。",
+    "type": "choice",
+    "choices": [
+      "みかん",
+      "りんご",
+      "ぶどう"
+    ]
+  },
+  {
+    "id": "g2-en-010",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「バナナ」は英語で？",
+    "answer": "banana",
+    "explanation": "バナナはbananaです。",
+    "type": "choice",
+    "choices": [
+      "apple",
+      "banana",
+      "orange"
+    ]
+  },
+  {
+    "id": "g2-en-011",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "Aの次の文字は？",
+    "answer": "B",
+    "explanation": "アルファベット順でAの次はBです。",
+    "type": "choice",
+    "choices": [
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "g2-en-012",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "小文字の「D」はどれ？",
+    "answer": "d",
+    "explanation": "Dの小文字はdです。",
+    "type": "choice",
+    "choices": [
+      "b",
+      "d",
+      "p"
+    ]
+  },
+  {
+    "id": "g2-en-013",
+    "grade": 2,
+    "subject": "english",
+    "unit": "自己紹介",
+    "question": "「わたしはユキです」に近い英語は？",
+    "answer": "I am Yuki.",
+    "explanation": "名前を伝えるときは I am ～. が使えます。",
+    "type": "choice",
+    "choices": [
+      "I am Yuki.",
+      "You are Yuki.",
+      "Goodbye, Yuki."
+    ]
+  },
+  {
+    "id": "g2-en-014",
+    "grade": 2,
+    "subject": "english",
+    "unit": "気持ち",
+    "question": "happy はどんな気持ち？",
+    "answer": "うれしい",
+    "explanation": "happy＝うれしいです。",
+    "type": "choice",
+    "choices": [
+      "かなしい",
+      "うれしい",
+      "おこっている"
+    ]
+  },
+  {
+    "id": "g2-en-015",
+    "grade": 2,
+    "subject": "english",
+    "unit": "返事",
+    "question": "How are you? に元気だと答えるなら？",
+    "answer": "I am fine.",
+    "explanation": "元気です、と答える表現です。",
+    "type": "choice",
+    "choices": [
+      "I am fine.",
+      "Good night.",
+      "Thank you."
+    ]
+  }
 ]

@@ -1,7 +1,227 @@
 [
-  {"id":"g4-e-001","grade":4,"subject":"english","unit":"あいさつ","type":"choice","question":"『おはよう』を表す英語を選びましょう。","choices":["Good morning","Good afternoon","Good night"],"answer":"Good morning","explanation":"朝のあいさつは Good morning です。"},
-  {"id":"g4-e-002","grade":4,"subject":"english","unit":"気持ち","type":"choice","question":"『わたしはうれしいです』に近い文を選びましょう。","choices":["I am happy.","I am hungry.","I am tired."],"answer":"I am happy.","explanation":"happy は『うれしい・幸せな』という意味です。"},
-  {"id":"g4-e-003","grade":4,"subject":"english","unit":"好きなもの","type":"choice","question":"『私はサッカーが好きです』に近い文を選びましょう。","choices":["I like soccer.","I play piano.","I have a dog."],"answer":"I like soccer.","explanation":"I like ～. は『私は～が好きです』という表現です。"},
-  {"id":"g4-e-004","grade":4,"subject":"english","unit":"曜日","type":"choice","question":"『月曜日』を表す英語を選びましょう。","choices":["Monday","Friday","Sunday"],"answer":"Monday","explanation":"月曜日は英語で Monday です。"},
-  {"id":"g4-e-005","grade":4,"subject":"english","unit":"天気","type":"choice","question":"『晴れ』を表す英語を選びましょう。","choices":["sunny","rainy","cloudy"],"answer":"sunny","explanation":"晴れは英語で sunny です。"}
+  {
+    "id": "g4-en-001",
+    "grade": 4,
+    "subject": "english",
+    "unit": "あいさつ",
+    "question": "Good afternoon. はいつ使うあいさつ？",
+    "answer": "午後",
+    "explanation": "afternoonは午後です。",
+    "type": "choice",
+    "choices": [
+      "朝",
+      "午後",
+      "夜"
+    ]
+  },
+  {
+    "id": "g4-en-002",
+    "grade": 4,
+    "subject": "english",
+    "unit": "自己紹介",
+    "question": "「わたしの名前はケンです」に近い英文は？",
+    "answer": "My name is Ken.",
+    "explanation": "名前を伝える基本表現です。",
+    "type": "choice",
+    "choices": [
+      "My name is Ken.",
+      "I like Ken.",
+      "This is Ken book."
+    ]
+  },
+  {
+    "id": "g4-en-003",
+    "grade": 4,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "I like soccer. の意味は？",
+    "answer": "私はサッカーが好きです",
+    "explanation": "I like ～. は「私は～が好き」です。",
+    "type": "choice",
+    "choices": [
+      "私はサッカーが好きです",
+      "私はサッカーをしません",
+      "サッカーは難しいです"
+    ]
+  },
+  {
+    "id": "g4-en-004",
+    "grade": 4,
+    "subject": "english",
+    "unit": "質問",
+    "question": "What do you like? の意味は？",
+    "answer": "何が好きですか",
+    "explanation": "好きなものをたずねる表現です。",
+    "type": "choice",
+    "choices": [
+      "何時ですか",
+      "何が好きですか",
+      "どこに行きますか"
+    ]
+  },
+  {
+    "id": "g4-en-005",
+    "grade": 4,
+    "subject": "english",
+    "unit": "曜日",
+    "question": "Monday は何曜日？",
+    "answer": "月曜日",
+    "explanation": "Monday＝月曜日です。",
+    "type": "choice",
+    "choices": [
+      "月曜日",
+      "水曜日",
+      "日曜日"
+    ]
+  },
+  {
+    "id": "g4-en-006",
+    "grade": 4,
+    "subject": "english",
+    "unit": "曜日",
+    "question": "金曜日は英語で？",
+    "answer": "Friday",
+    "explanation": "金曜日はFridayです。",
+    "type": "choice",
+    "choices": [
+      "Tuesday",
+      "Thursday",
+      "Friday"
+    ]
+  },
+  {
+    "id": "g4-en-007",
+    "grade": 4,
+    "subject": "english",
+    "unit": "天気",
+    "question": "It is sunny. の意味は？",
+    "answer": "晴れです",
+    "explanation": "sunnyは晴れの天気です。",
+    "type": "choice",
+    "choices": [
+      "雨です",
+      "晴れです",
+      "くもりです"
+    ]
+  },
+  {
+    "id": "g4-en-008",
+    "grade": 4,
+    "subject": "english",
+    "unit": "天気",
+    "question": "「雨です」は英語で？",
+    "answer": "It is rainy.",
+    "explanation": "rainyは雨の天気です。",
+    "type": "choice",
+    "choices": [
+      "It is rainy.",
+      "It is hot.",
+      "It is blue."
+    ]
+  },
+  {
+    "id": "g4-en-009",
+    "grade": 4,
+    "subject": "english",
+    "unit": "時刻",
+    "question": "What time is it? の意味は？",
+    "answer": "何時ですか",
+    "explanation": "時刻をたずねる表現です。",
+    "type": "choice",
+    "choices": [
+      "何時ですか",
+      "何歳ですか",
+      "何曜日ですか"
+    ]
+  },
+  {
+    "id": "g4-en-010",
+    "grade": 4,
+    "subject": "english",
+    "unit": "時刻",
+    "question": "It is seven. は何時？",
+    "answer": "7時",
+    "explanation": "時刻の表現ではseven＝7時です。",
+    "type": "choice",
+    "choices": [
+      "5時",
+      "7時",
+      "11時"
+    ]
+  },
+  {
+    "id": "g4-en-011",
+    "grade": 4,
+    "subject": "english",
+    "unit": "数",
+    "question": "twenty はいくつ？",
+    "answer": "20",
+    "explanation": "twenty＝20です。",
+    "type": "choice",
+    "choices": [
+      "12",
+      "20",
+      "30"
+    ]
+  },
+  {
+    "id": "g4-en-012",
+    "grade": 4,
+    "subject": "english",
+    "unit": "教室",
+    "question": "pencil は何？",
+    "answer": "えんぴつ",
+    "explanation": "pencil＝えんぴつです。",
+    "type": "choice",
+    "choices": [
+      "消しゴム",
+      "えんぴつ",
+      "定規"
+    ]
+  },
+  {
+    "id": "g4-en-013",
+    "grade": 4,
+    "subject": "english",
+    "unit": "気持ち",
+    "question": "I am hungry. の意味は？",
+    "answer": "おなかがすいています",
+    "explanation": "hungry＝空腹です。",
+    "type": "choice",
+    "choices": [
+      "ねむいです",
+      "おなかがすいています",
+      "うれしいです"
+    ]
+  },
+  {
+    "id": "g4-en-014",
+    "grade": 4,
+    "subject": "english",
+    "unit": "会話",
+    "question": "How are you? への自然な返事は？",
+    "answer": "I am fine.",
+    "explanation": "体調や気分を答えます。",
+    "type": "choice",
+    "choices": [
+      "I am fine.",
+      "It is a pen.",
+      "Seven."
+    ]
+  },
+  {
+    "id": "g4-en-015",
+    "grade": 4,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "apple の最初の文字は？",
+    "answer": "a",
+    "explanation": "appleはaから始まります。",
+    "type": "choice",
+    "choices": [
+      "a",
+      "e",
+      "p"
+    ]
+  }
 ]

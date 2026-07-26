@@ -1,7 +1,182 @@
 [
-  {"id":"g4-m-001","grade":4,"subject":"math","unit":"大きな数","type":"input","inputMode":"numeric","question":"一万を数字で書きましょう。","answer":"10000","explanation":"一万は、1の後ろに0が4個並ぶ数です。"},
-  {"id":"g4-m-002","grade":4,"subject":"math","unit":"わり算","type":"input","inputMode":"numeric","question":"72 ÷ 8 はいくつですか？","answer":"9","explanation":"8 × 9 = 72 なので、72 ÷ 8 = 9です。"},
-  {"id":"g4-m-003","grade":4,"subject":"math","unit":"角","type":"choice","question":"直角は何度ですか？","choices":["45度","90度","180度"],"answer":"90度","explanation":"直角の大きさは90度です。"},
-  {"id":"g4-m-004","grade":4,"subject":"math","unit":"折れ線グラフ","type":"choice","question":"時間による気温の変化を表すのに向いているグラフはどれですか？","choices":["折れ線グラフ","円グラフ","絵グラフ"],"answer":"折れ線グラフ","explanation":"時間とともに変わる様子は、折れ線グラフで表すと分かりやすいです。"},
-  {"id":"g4-m-005","grade":4,"subject":"math","unit":"計算のきまり","type":"input","inputMode":"numeric","question":"25 × 4 はいくつですか？","answer":"100","explanation":"25を4回足すと100です。"}
+  {
+    "id": "g4-ma-001",
+    "grade": 4,
+    "subject": "math",
+    "unit": "大きな数",
+    "question": "一億を数字で書くと？",
+    "answer": "100000000",
+    "explanation": "一億は1の後に0が8個です。",
+    "type": "text"
+  },
+  {
+    "id": "g4-ma-002",
+    "grade": 4,
+    "subject": "math",
+    "unit": "大きな数",
+    "question": "3億5000万を数字で書くと？",
+    "answer": "350000000",
+    "explanation": "3億と5000万を合わせます。",
+    "type": "text"
+  },
+  {
+    "id": "g4-ma-003",
+    "grade": 4,
+    "subject": "math",
+    "unit": "折れ線グラフ",
+    "question": "折れ線グラフは、何の変化を見るのに向いていますか。",
+    "answer": "時間による変化",
+    "explanation": "点を線で結び、変化を見やすくします。",
+    "type": "choice",
+    "choices": [
+      "全体に対する割合",
+      "時間による変化",
+      "形の面積"
+    ]
+  },
+  {
+    "id": "g4-ma-004",
+    "grade": 4,
+    "subject": "math",
+    "unit": "わり算",
+    "question": "84÷4＝？",
+    "answer": "21",
+    "explanation": "8÷4＝2、4÷4＝1で21です。",
+    "type": "text"
+  },
+  {
+    "id": "g4-ma-005",
+    "grade": 4,
+    "subject": "math",
+    "unit": "わり算",
+    "question": "156÷3＝？",
+    "answer": "52",
+    "explanation": "15÷3＝5、6÷3＝2です。",
+    "type": "text"
+  },
+  {
+    "id": "g4-ma-006",
+    "grade": 4,
+    "subject": "math",
+    "unit": "わり算",
+    "question": "95÷4の商とあまりは？",
+    "answer": "23あまり3",
+    "explanation": "4×23＝92、95－92＝3です。",
+    "type": "choice",
+    "choices": [
+      "22あまり7",
+      "23あまり3",
+      "24あまり1"
+    ]
+  },
+  {
+    "id": "g4-ma-007",
+    "grade": 4,
+    "subject": "math",
+    "unit": "角",
+    "question": "直角は何度？",
+    "answer": "90",
+    "explanation": "直角は90度です。",
+    "type": "choice",
+    "choices": [
+      "45",
+      "90",
+      "180"
+    ]
+  },
+  {
+    "id": "g4-ma-008",
+    "grade": 4,
+    "subject": "math",
+    "unit": "角",
+    "question": "1回転は何度？",
+    "answer": "360",
+    "explanation": "半回転180度の2倍です。",
+    "type": "choice",
+    "choices": [
+      "180",
+      "270",
+      "360"
+    ]
+  },
+  {
+    "id": "g4-ma-009",
+    "grade": 4,
+    "subject": "math",
+    "unit": "角",
+    "question": "120度の角は、直角より何度大きい？",
+    "answer": "30",
+    "explanation": "120－90＝30です。",
+    "type": "text"
+  },
+  {
+    "id": "g4-ma-010",
+    "grade": 4,
+    "subject": "math",
+    "unit": "小数",
+    "question": "0.1を10こ集めた数は？",
+    "answer": "1",
+    "explanation": "0.1×10＝1です。",
+    "type": "choice",
+    "choices": [
+      "0.1",
+      "1",
+      "10"
+    ]
+  },
+  {
+    "id": "g4-ma-011",
+    "grade": 4,
+    "subject": "math",
+    "unit": "小数",
+    "question": "3.14の1の位の数字は？",
+    "answer": "3",
+    "explanation": "小数点の左隣が1の位です。",
+    "type": "choice",
+    "choices": [
+      "1",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "id": "g4-ma-012",
+    "grade": 4,
+    "subject": "math",
+    "unit": "小数",
+    "question": "0.35を10倍すると？",
+    "answer": "3.5",
+    "explanation": "10倍すると小数点が右へ1けた移ります。",
+    "type": "text"
+  },
+  {
+    "id": "g4-ma-013",
+    "grade": 4,
+    "subject": "math",
+    "unit": "小数",
+    "question": "4.8＋2.7＝？",
+    "answer": "7.5",
+    "explanation": "小数点をそろえて足します。",
+    "type": "text"
+  },
+  {
+    "id": "g4-ma-014",
+    "grade": 4,
+    "subject": "math",
+    "unit": "小数",
+    "question": "8.2－3.65＝？",
+    "answer": "4.55",
+    "explanation": "8.20－3.65と考えます。",
+    "type": "text"
+  },
+  {
+    "id": "g4-ma-015",
+    "grade": 4,
+    "subject": "math",
+    "unit": "文章題",
+    "question": "96枚のカードを4人で同じ数ずつ分けます。1人分は？",
+    "answer": "24",
+    "explanation": "96÷4＝24です。",
+    "type": "text"
+  }
 ]
