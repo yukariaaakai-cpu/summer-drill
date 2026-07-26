@@ -1,0 +1,7 @@
+[
+  {"id":"g4-e-001","grade":4,"subject":"english","unit":"あいさつ","type":"choice","question":"『おはよう』を表す英語を選びましょう。","choices":["Good morning","Good afternoon","Good night"],"answer":"Good morning","explanation":"朝のあいさつは Good morning です。"},
+  {"id":"g4-e-002","grade":4,"subject":"english","unit":"気持ち","type":"choice","question":"『わたしはうれしいです』に近い文を選びましょう。","choices":["I am happy.","I am hungry.","I am tired."],"answer":"I am happy.","explanation":"happy は『うれしい・幸せな』という意味です。"},
+  {"id":"g4-e-003","grade":4,"subject":"english","unit":"好きなもの","type":"choice","question":"『私はサッカーが好きです』に近い文を選びましょう。","choices":["I like soccer.","I play piano.","I have a dog."],"answer":"I like soccer.","explanation":"I like ～. は『私は～が好きです』という表現です。"},
+  {"id":"g4-e-004","grade":4,"subject":"english","unit":"曜日","type":"choice","question":"『月曜日』を表す英語を選びましょう。","choices":["Monday","Friday","Sunday"],"answer":"Monday","explanation":"月曜日は英語で Monday です。"},
+  {"id":"g4-e-005","grade":4,"subject":"english","unit":"天気","type":"choice","question":"『晴れ』を表す英語を選びましょう。","choices":["sunny","rainy","cloudy"],"answer":"sunny","explanation":"晴れは英語で sunny です。"}
+]

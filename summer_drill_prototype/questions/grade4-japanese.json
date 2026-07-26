@@ -1,0 +1,7 @@
+[
+  {"id":"g4-j-001","grade":4,"subject":"japanese","unit":"漢字の読み","type":"choice","question":"「季節」の読み方を選びましょう。","choices":["きせつ","きぶん","せつぶん"],"answer":"きせつ","explanation":"「季節」は『きせつ』と読みます。"},
+  {"id":"g4-j-002","grade":4,"subject":"japanese","unit":"漢字の読み","type":"choice","question":"「努力」の読み方を選びましょう。","choices":["どりょく","どうりょく","どりき"],"answer":"どりょく","explanation":"「努力」は『どりょく』と読みます。"},
+  {"id":"g4-j-003","grade":4,"subject":"japanese","unit":"主語と述語","type":"choice","question":"『弟が 元気に 走る。』の主語を選びましょう。","choices":["弟が","元気に","走る"],"answer":"弟が","explanation":"『だれが・何が』に当たる『弟が』が主語です。"},
+  {"id":"g4-j-004","grade":4,"subject":"japanese","unit":"ことわざ","type":"choice","question":"『ちりも積もれば（　）となる』に入ることばを選びましょう。","choices":["山","川","海"],"answer":"山","explanation":"少しのものでも積み重なれば大きくなる、という意味のことわざです。"},
+  {"id":"g4-j-005","grade":4,"subject":"japanese","unit":"文の意味","type":"choice","question":"『静かな図書館で本を読む。』で、場所を表すことばを選びましょう。","choices":["静かな","図書館で","本を"],"answer":"図書館で","explanation":"『どこで』に当たる『図書館で』が場所を表しています。"}
+]

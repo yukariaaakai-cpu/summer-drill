@@ -1,0 +1,7 @@
+[
+  {"id":"g2-j-001","grade":2,"subject":"japanese","unit":"漢字の読み","type":"choice","question":"「春」の読み方を選びましょう。","choices":["はる","なつ","あき"],"answer":"はる","explanation":"「春」は『はる』と読みます。"},
+  {"id":"g2-j-002","grade":2,"subject":"japanese","unit":"漢字の読み","type":"choice","question":"「朝」の読み方を選びましょう。","choices":["あさ","ひる","よる"],"answer":"あさ","explanation":"「朝」は『あさ』と読みます。"},
+  {"id":"g2-j-003","grade":2,"subject":"japanese","unit":"ことば","type":"choice","question":"「大きい」の反対のことばを選びましょう。","choices":["ながい","ちいさい","ひろい"],"answer":"ちいさい","explanation":"大きさが反対になることばは『小さい』です。"},
+  {"id":"g2-j-004","grade":2,"subject":"japanese","unit":"文の組み立て","type":"choice","question":"文になるように選びましょう。『わたしは こうえんで（　）。』","choices":["あそびました","あかいです","三つです"],"answer":"あそびました","explanation":"『公園で遊びました』とすると、自然な文になります。"},
+  {"id":"g2-j-005","grade":2,"subject":"japanese","unit":"ひらがな・カタカナ","type":"choice","question":"くだものの名前をカタカナで書いたものを選びましょう。","choices":["リンゴ","りんご","林ご"],"answer":"リンゴ","explanation":"カタカナでは『リンゴ』と書きます。"}
+]
