@@ -1,0 +1,7 @@
+[
+  {"id":"g2-m-001","grade":2,"subject":"math","unit":"たし算","type":"input","inputMode":"numeric","question":"27 + 15 はいくつですか？","answer":"42","explanation":"27に10を足して37、さらに5を足すと42です。"},
+  {"id":"g2-m-002","grade":2,"subject":"math","unit":"ひき算","type":"input","inputMode":"numeric","question":"54 - 28 はいくつですか？","answer":"26","explanation":"54から20を引いて34、さらに8を引くと26です。"},
+  {"id":"g2-m-003","grade":2,"subject":"math","unit":"長さ","type":"choice","question":"1メートルは何センチメートルですか？","choices":["10センチメートル","100センチメートル","1000センチメートル"],"answer":"100センチメートル","explanation":"1メートルは100センチメートルです。"},
+  {"id":"g2-m-004","grade":2,"subject":"math","unit":"時こくと時間","type":"choice","question":"3時の1時間後は何時ですか？","choices":["2時","4時","5時"],"answer":"4時","explanation":"3時から1時間たつと4時です。"},
+  {"id":"g2-m-005","grade":2,"subject":"math","unit":"数の大小","type":"choice","question":"いちばん大きい数を選びましょう。","choices":["68","86","76"],"answer":"86","explanation":"十の位を見ると、8がいちばん大きいので86です。"}
+]

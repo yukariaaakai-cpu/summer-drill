@@ -1,0 +1,7 @@
+[
+  {"id":"g2-e-001","grade":2,"subject":"english","unit":"あいさつ","type":"choice","question":"『こんにちは』に近い英語を選びましょう。","choices":["Hello","Good night","Thank you"],"answer":"Hello","explanation":"Hello は、会ったときのあいさつです。"},
+  {"id":"g2-e-002","grade":2,"subject":"english","unit":"数字","type":"choice","question":"数字の『3』を表す英語を選びましょう。","choices":["one","two","three"],"answer":"three","explanation":"3は英語で three です。"},
+  {"id":"g2-e-003","grade":2,"subject":"english","unit":"色","type":"choice","question":"『赤』を表す英語を選びましょう。","choices":["red","blue","yellow"],"answer":"red","explanation":"赤は英語で red です。"},
+  {"id":"g2-e-004","grade":2,"subject":"english","unit":"動物","type":"choice","question":"『ねこ』を表す英語を選びましょう。","choices":["dog","cat","bird"],"answer":"cat","explanation":"ねこは英語で cat です。"},
+  {"id":"g2-e-005","grade":2,"subject":"english","unit":"身近なもの","type":"choice","question":"『りんご』を表す英語を選びましょう。","choices":["apple","orange","banana"],"answer":"apple","explanation":"りんごは英語で apple です。"}
+]

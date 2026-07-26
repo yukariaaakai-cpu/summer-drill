@@ -1,0 +1,7 @@
+[
+  {"id":"g4-m-001","grade":4,"subject":"math","unit":"大きな数","type":"input","inputMode":"numeric","question":"一万を数字で書きましょう。","answer":"10000","explanation":"一万は、1の後ろに0が4個並ぶ数です。"},
+  {"id":"g4-m-002","grade":4,"subject":"math","unit":"わり算","type":"input","inputMode":"numeric","question":"72 ÷ 8 はいくつですか？","answer":"9","explanation":"8 × 9 = 72 なので、72 ÷ 8 = 9です。"},
+  {"id":"g4-m-003","grade":4,"subject":"math","unit":"角","type":"choice","question":"直角は何度ですか？","choices":["45度","90度","180度"],"answer":"90度","explanation":"直角の大きさは90度です。"},
+  {"id":"g4-m-004","grade":4,"subject":"math","unit":"折れ線グラフ","type":"choice","question":"時間による気温の変化を表すのに向いているグラフはどれですか？","choices":["折れ線グラフ","円グラフ","絵グラフ"],"answer":"折れ線グラフ","explanation":"時間とともに変わる様子は、折れ線グラフで表すと分かりやすいです。"},
+  {"id":"g4-m-005","grade":4,"subject":"math","unit":"計算のきまり","type":"input","inputMode":"numeric","question":"25 × 4 はいくつですか？","answer":"100","explanation":"25を4回足すと100です。"}
+]

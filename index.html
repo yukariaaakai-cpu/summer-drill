@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fff8e8" />
+  <title>夏休み999問チャレンジ・試作版</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">夏休み学習アプリ・試作版</p>
+        <h1>999問チャレンジ</h1>
+      </div>
+      <button id="parentModeBtn" class="ghost-btn" type="button">保護者メニュー</button>
+    </header>
+
+    <section id="homeView" class="view active">
+      <div class="hero-card">
+        <p>学年を選んで、好きな科目から進めよう。</p>
+        <div class="grade-grid">
+          <button class="grade-card" data-grade="2" type="button">
+            <span class="grade-label">小学2年生</span>
+            <strong id="grade2Progress">0 / 15問</strong>
+            <span class="progress-bar"><i id="grade2Bar"></i></span>
+          </button>
+          <button class="grade-card" data-grade="4" type="button">
+            <span class="grade-label">小学4年生</span>
+            <strong id="grade4Progress">0 / 15問</strong>
+            <span class="progress-bar"><i id="grade4Bar"></i></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="subjectView" class="view">
+      <button class="back-btn" data-back="home" type="button">← 学年選択へ</button>
+      <div class="section-heading">
+        <p id="selectedGradeLabel" class="eyebrow"></p>
+        <h2>科目を選ぶ</h2>
+      </div>
+      <div class="subject-grid">
+        <button class="subject-card japanese" data-subject="japanese" type="button">
+          <span>国語</span><strong id="japaneseProgress">0 / 5問</strong>
+        </button>
+        <button class="subject-card math" data-subject="math" type="button">
+          <span>算数</span><strong id="mathProgress">0 / 5問</strong>
+        </button>
+        <button class="subject-card english" data-subject="english" type="button">
+          <span>英語</span><strong id="englishProgress">0 / 5問</strong>
+        </button>
+      </div>
+      <button id="startReviewBtn" class="review-banner" type="button">
+        <span>週末の振り返り</span>
+        <strong id="reviewCount">未復習 0問</strong>
+      </button>
+    </section>
+
+    <section id="quizView" class="view">
+      <div class="quiz-topbar">
+        <button class="back-btn" data-back="subjects" type="button">← 科目選択へ</button>
+        <span id="quizCounter" class="counter"></span>
+      </div>
+      <article class="question-card">
+        <div class="question-meta">
+          <span id="questionSubject" class="pill"></span>
+          <span id="questionUnit" class="unit-label"></span>
+        </div>
+        <h2 id="questionText"></h2>
+        <div id="answerArea" class="answer-area"></div>
+        <button id="checkBtn" class="primary-btn" type="button">答え合わせ</button>
+        <div id="feedbackBox" class="feedback-box" hidden>
+          <h3 id="feedbackTitle"></h3>
+          <p id="feedbackAnswer"></p>
+          <div class="explanation">
+            <strong>解説</strong>
+            <p id="explanationText"></p>
+          </div>
+          <button id="nextBtn" class="primary-btn" type="button">次の問題へ</button>
+        </div>
+      </article>
+    </section>
+
+    <section id="reviewView" class="view">
+      <button class="back-btn" data-back="subjects" type="button">← 科目選択へ</button>
+      <div class="section-heading">
+        <p class="eyebrow">親子で確認</p>
+        <h2>週末の振り返り</h2>
+      </div>
+      <div id="reviewSummary" class="summary-card"></div>
+      <div id="reviewList" class="review-list"></div>
+    </section>
+
+    <section id="parentView" class="view">
+      <button class="back-btn" data-back="home" type="button">← ホームへ</button>
+      <div class="section-heading">
+        <p class="eyebrow">保護者用</p>
+        <h2>学習記録</h2>
+      </div>
+      <div id="parentStats" class="stats-grid"></div>
+      <div class="parent-actions">
+        <button id="exportBtn" class="secondary-btn" type="button">記録をバックアップ</button>
+        <label class="secondary-btn file-label">バックアップを読み込む<input id="importInput" type="file" accept="application/json" /></label>
+        <button id="resetBtn" class="danger-btn" type="button">試作データをリセット</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
