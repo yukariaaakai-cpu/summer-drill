@@ -3,210 +3,5328 @@
     "id": "g2-ja-001",
     "grade": 2,
     "subject": "japanese",
-    "unit": "漢字",
-    "question": "「はるの ひかり」の「ひかり」を漢字で書きましょう。",
-    "answer": "光",
-    "explanation": "「ひかり」は「光」と書きます。",
-    "type": "text"
+    "unit": "漢字の読み",
+    "question": "「山」の読みはどれ？",
+    "answer": "やま",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "うち",
+      "やま",
+      "はなし",
+      "おんな"
+    ]
   },
   {
     "id": "g2-ja-002",
     "grade": 2,
     "subject": "japanese",
-    "unit": "漢字",
-    "question": "「ともだち」の「とも」を漢字で書きましょう。",
-    "answer": "友",
-    "explanation": "「とも」は「友」です。",
-    "type": "text"
+    "unit": "漢字の読み",
+    "question": "「川」の読みはどれ？",
+    "answer": "かわ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "くさ",
+      "うしろ",
+      "かわ",
+      "かえる"
+    ]
   },
   {
     "id": "g2-ja-003",
     "grade": 2,
     "subject": "japanese",
-    "unit": "漢字",
-    "question": "「あたらしい ほん」の「あたらしい」を漢字で書きましょう。",
-    "answer": "新しい",
-    "explanation": "「新」は新しいという意味です。",
-    "type": "text"
+    "unit": "漢字の読み",
+    "question": "「田」の読みはどれ？",
+    "answer": "た",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "た",
+      "あるく",
+      "いし",
+      "たつ"
+    ]
   },
   {
     "id": "g2-ja-004",
     "grade": 2,
     "subject": "japanese",
-    "unit": "ことば",
-    "question": "「大きい」の反対のことばはどれ？",
-    "answer": "小さい",
-    "explanation": "反対の意味になる言葉を選びます。",
+    "unit": "漢字の読み",
+    "question": "「空」の読みはどれ？",
+    "answer": "そら",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
     "type": "choice",
     "choices": [
-      "長い",
-      "小さい",
-      "広い"
+      "いぬ",
+      "そら",
+      "な",
+      "きく"
     ]
   },
   {
     "id": "g2-ja-005",
     "grade": 2,
     "subject": "japanese",
-    "unit": "ことば",
-    "question": "「うれしい」と近い意味のことばはどれ？",
-    "answer": "たのしい",
-    "explanation": "気持ちが明るい様子を表します。",
+    "unit": "漢字の読み",
+    "question": "「雨」の読みはどれ？",
+    "answer": "あめ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
     "type": "choice",
     "choices": [
-      "たのしい",
-      "かなしい",
-      "くやしい"
+      "たつ",
+      "あめ",
+      "た",
+      "さかな"
     ]
   },
   {
     "id": "g2-ja-006",
     "grade": 2,
     "subject": "japanese",
-    "unit": "文",
-    "question": "「わたしは 公園で あそびます。」だれがあそびますか。",
-    "answer": "わたし",
-    "explanation": "「は」の前にある「わたし」が、動作をする人です。",
+    "unit": "漢字の読み",
+    "question": "「花」の読みはどれ？",
+    "answer": "はな",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
     "type": "choice",
     "choices": [
-      "公園",
-      "わたし",
-      "あそびます"
+      "はな",
+      "かく",
+      "にし",
+      "ひがし"
     ]
   },
   {
     "id": "g2-ja-007",
     "grade": 2,
     "subject": "japanese",
-    "unit": "文",
-    "question": "「赤い 花が さきました。」どんな花ですか。",
-    "answer": "赤い",
-    "explanation": "「赤い」が花の様子を説明しています。",
+    "unit": "漢字の読み",
+    "question": "「草」の読みはどれ？",
+    "answer": "くさ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
     "type": "choice",
     "choices": [
-      "赤い",
-      "さきました",
-      "花が"
+      "うま",
+      "くさ",
+      "きた",
+      "あめ"
     ]
   },
   {
     "id": "g2-ja-008",
     "grade": 2,
     "subject": "japanese",
-    "unit": "読解",
-    "question": "「雨がふったので、かさをさしました。」かさをさした理由は？",
-    "answer": "雨がふったから",
-    "explanation": "「ので」の前が理由です。",
+    "unit": "漢字の読み",
+    "question": "「森」の読みはどれ？",
+    "answer": "もり",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
     "type": "choice",
     "choices": [
-      "雨がふったから",
-      "晴れたから",
-      "風がやんだから"
+      "もり",
+      "おとうと",
+      "あめ",
+      "かく"
     ]
   },
   {
     "id": "g2-ja-009",
     "grade": 2,
     "subject": "japanese",
-    "unit": "カタカナ",
-    "question": "「banana」をカタカナで書くと？",
-    "answer": "バナナ",
-    "explanation": "外来語はカタカナで表すことがあります。",
+    "unit": "漢字の読み",
+    "question": "「林」の読みはどれ？",
+    "answer": "はやし",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
     "type": "choice",
     "choices": [
-      "バナナ",
-      "ばなな",
-      "ハナナ"
+      "もり",
+      "ひる",
+      "いう",
+      "はやし"
     ]
   },
   {
     "id": "g2-ja-010",
     "grade": 2,
     "subject": "japanese",
-    "unit": "助詞",
-    "question": "「学校（　）行きます。」に入ることばは？",
-    "answer": "へ",
-    "explanation": "行く方向には「へ」を使います。",
+    "unit": "漢字の読み",
+    "question": "「石」の読みはどれ？",
+    "answer": "いし",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
     "type": "choice",
     "choices": [
-      "を",
-      "へ",
-      "が"
+      "なつ",
+      "ふるい",
+      "いし",
+      "ぶん"
     ]
   },
   {
     "id": "g2-ja-011",
     "grade": 2,
     "subject": "japanese",
-    "unit": "助詞",
-    "question": "「本（　）読みます。」に入ることばは？",
-    "answer": "を",
-    "explanation": "読むものを表すときは「を」です。",
+    "unit": "漢字の読み",
+    "question": "「犬」の読みはどれ？",
+    "answer": "いぬ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
     "type": "choice",
     "choices": [
-      "に",
-      "を",
-      "へ"
+      "あね",
+      "じ",
+      "はな",
+      "いぬ"
     ]
   },
   {
     "id": "g2-ja-012",
     "grade": 2,
     "subject": "japanese",
-    "unit": "順序",
-    "question": "「まず」「つぎに」「さいごに」の正しい順は？",
-    "answer": "まず→つぎに→さいごに",
-    "explanation": "出来事の順番を表す言葉です。",
+    "unit": "漢字の読み",
+    "question": "「虫」の読みはどれ？",
+    "answer": "むし",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
     "type": "choice",
     "choices": [
-      "さいごに→まず→つぎに",
-      "まず→つぎに→さいごに",
-      "つぎに→さいごに→まず"
+      "ひる",
+      "むし",
+      "ふゆ",
+      "かわ"
     ]
   },
   {
     "id": "g2-ja-013",
     "grade": 2,
     "subject": "japanese",
-    "unit": "スイミー",
-    "question": "スイミーは、どんな魚でしたか。",
-    "answer": "黒い魚",
-    "explanation": "物語では、兄弟の中でスイミーだけが黒い魚です。",
+    "unit": "漢字の読み",
+    "question": "「魚」の読みはどれ？",
+    "answer": "さかな",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
     "type": "choice",
     "choices": [
-      "赤い魚",
-      "黒い魚",
-      "白い魚"
+      "はな",
+      "うし",
+      "あるく",
+      "さかな"
     ]
   },
   {
     "id": "g2-ja-014",
     "grade": 2,
     "subject": "japanese",
-    "unit": "スイミー",
-    "question": "スイミーが考えた、みんなで大きな魚に見せる方法で、スイミーは何になりましたか。",
-    "answer": "目",
-    "explanation": "スイミーは大きな魚の「目」になりました。",
+    "unit": "漢字の読み",
+    "question": "「鳥」の読みはどれ？",
+    "answer": "とり",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
     "type": "choice",
     "choices": [
-      "口",
-      "目",
-      "しっぽ"
+      "まえ",
+      "やすむ",
+      "きた",
+      "とり"
     ]
   },
   {
     "id": "g2-ja-015",
     "grade": 2,
     "subject": "japanese",
-    "unit": "作文",
-    "question": "「きょう、こうえんにいきました。」文のはじめに書くものは？",
-    "answer": "一ますあける",
-    "explanation": "作文では段落のはじめを一ます空けます。",
+    "unit": "漢字の読み",
+    "question": "「馬」の読みはどれ？",
+    "answer": "うま",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
     "type": "choice",
     "choices": [
-      "一ますあける",
-      "句点を二つ書く",
-      "何もあけない"
+      "うしろ",
+      "いもうと",
+      "おと",
+      "うま"
+    ]
+  },
+  {
+    "id": "g2-ja-016",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「牛」の読みはどれ？",
+    "answer": "うし",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "いもうと",
+      "うし",
+      "かわ",
+      "やま"
+    ]
+  },
+  {
+    "id": "g2-ja-017",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「人」の読みはどれ？",
+    "answer": "ひと",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "ひと",
+      "がっこう",
+      "うしろ",
+      "はなし"
+    ]
+  },
+  {
+    "id": "g2-ja-018",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「男」の読みはどれ？",
+    "answer": "おとこ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "ふゆ",
+      "おとこ",
+      "うし",
+      "ほん"
+    ]
+  },
+  {
+    "id": "g2-ja-019",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「女」の読みはどれ？",
+    "answer": "おんな",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "ながい",
+      "おんな",
+      "かわ",
+      "おとうと"
+    ]
+  },
+  {
+    "id": "g2-ja-020",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「子」の読みはどれ？",
+    "answer": "こ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "なつ",
+      "こ",
+      "た",
+      "とも"
+    ]
+  },
+  {
+    "id": "g2-ja-021",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「父」の読みはどれ？",
+    "answer": "ちち",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "ちち",
+      "ひる",
+      "きく",
+      "みなみ"
+    ]
+  },
+  {
+    "id": "g2-ja-022",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「母」の読みはどれ？",
+    "answer": "はは",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "ひがし",
+      "あめ",
+      "はは",
+      "あに"
+    ]
+  },
+  {
+    "id": "g2-ja-023",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「兄」の読みはどれ？",
+    "answer": "あに",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "あに",
+      "がっこう",
+      "いぬ",
+      "すくない"
+    ]
+  },
+  {
+    "id": "g2-ja-024",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「弟」の読みはどれ？",
+    "answer": "おとうと",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "いく",
+      "おとうと",
+      "はやし",
+      "あき"
+    ]
+  },
+  {
+    "id": "g2-ja-025",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「姉」の読みはどれ？",
+    "answer": "あね",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "おとうと",
+      "した",
+      "いぬ",
+      "あね"
+    ]
+  },
+  {
+    "id": "g2-ja-026",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「妹」の読みはどれ？",
+    "answer": "いもうと",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "いもうと",
+      "そと",
+      "きた",
+      "みなみ"
+    ]
+  },
+  {
+    "id": "g2-ja-027",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「友」の読みはどれ？",
+    "answer": "とも",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "こ",
+      "うしろ",
+      "すくない",
+      "とも"
+    ]
+  },
+  {
+    "id": "g2-ja-028",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「学校」の読みはどれ？",
+    "answer": "がっこう",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "た",
+      "がっこう",
+      "おと",
+      "なつ"
+    ]
+  },
+  {
+    "id": "g2-ja-029",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「先生」の読みはどれ？",
+    "answer": "せんせい",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "こ",
+      "せんせい",
+      "のむ",
+      "やすむ"
+    ]
+  },
+  {
+    "id": "g2-ja-030",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「教室」の読みはどれ？",
+    "answer": "きょうしつ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "いし",
+      "やま",
+      "ひがし",
+      "きょうしつ"
+    ]
+  },
+  {
+    "id": "g2-ja-031",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「本」の読みはどれ？",
+    "answer": "ほん",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "あね",
+      "じ",
+      "ほん",
+      "なつ"
+    ]
+  },
+  {
+    "id": "g2-ja-032",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「文」の読みはどれ？",
+    "answer": "ぶん",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "とり",
+      "はしる",
+      "ぶん",
+      "あに"
+    ]
+  },
+  {
+    "id": "g2-ja-033",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「字」の読みはどれ？",
+    "answer": "じ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "うえ",
+      "くる",
+      "じ",
+      "はな"
+    ]
+  },
+  {
+    "id": "g2-ja-034",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「名」の読みはどれ？",
+    "answer": "な",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "きく",
+      "あね",
+      "な",
+      "いう"
+    ]
+  },
+  {
+    "id": "g2-ja-035",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「音」の読みはどれ？",
+    "answer": "おと",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "おと",
+      "うし",
+      "にし",
+      "むし"
+    ]
+  },
+  {
+    "id": "g2-ja-036",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「声」の読みはどれ？",
+    "answer": "こえ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "こえ",
+      "あね",
+      "あめ",
+      "やすむ"
+    ]
+  },
+  {
+    "id": "g2-ja-037",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「話」の読みはどれ？",
+    "answer": "はなし",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "はなし",
+      "じ",
+      "た",
+      "かく"
+    ]
+  },
+  {
+    "id": "g2-ja-038",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「読む」の読みはどれ？",
+    "answer": "よむ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "ふるい",
+      "よむ",
+      "ほん",
+      "た"
+    ]
+  },
+  {
+    "id": "g2-ja-039",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「書く」の読みはどれ？",
+    "answer": "かく",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "かく",
+      "いう",
+      "のむ",
+      "じ"
+    ]
+  },
+  {
+    "id": "g2-ja-040",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「見る」の読みはどれ？",
+    "answer": "みる",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "きょうしつ",
+      "いく",
+      "みる",
+      "かえる"
+    ]
+  },
+  {
+    "id": "g2-ja-041",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「聞く」の読みはどれ？",
+    "answer": "きく",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "あに",
+      "じ",
+      "いく",
+      "きく"
+    ]
+  },
+  {
+    "id": "g2-ja-042",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「言う」の読みはどれ？",
+    "answer": "いう",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "な",
+      "うえ",
+      "いう",
+      "みる"
+    ]
+  },
+  {
+    "id": "g2-ja-043",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「行く」の読みはどれ？",
+    "answer": "いく",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "た",
+      "いく",
+      "がっこう",
+      "うしろ"
+    ]
+  },
+  {
+    "id": "g2-ja-044",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「来る」の読みはどれ？",
+    "answer": "くる",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "すくない",
+      "こ",
+      "ふゆ",
+      "くる"
+    ]
+  },
+  {
+    "id": "g2-ja-045",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「帰る」の読みはどれ？",
+    "answer": "かえる",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "おんな",
+      "ながい",
+      "なつ",
+      "かえる"
+    ]
+  },
+  {
+    "id": "g2-ja-046",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「食べる」の読みはどれ？",
+    "answer": "たべる",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "たべる",
+      "おと",
+      "した",
+      "くる"
+    ]
+  },
+  {
+    "id": "g2-ja-047",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「飲む」の読みはどれ？",
+    "answer": "のむ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "のむ",
+      "むし",
+      "いし",
+      "うま"
+    ]
+  },
+  {
+    "id": "g2-ja-048",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「走る」の読みはどれ？",
+    "answer": "はしる",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "ひがし",
+      "ちち",
+      "はしる",
+      "くる"
+    ]
+  },
+  {
+    "id": "g2-ja-049",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「歩く」の読みはどれ？",
+    "answer": "あるく",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "な",
+      "まえ",
+      "あるく",
+      "うし"
+    ]
+  },
+  {
+    "id": "g2-ja-050",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「立つ」の読みはどれ？",
+    "answer": "たつ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "みなみ",
+      "たつ",
+      "さかな",
+      "こえ"
+    ]
+  },
+  {
+    "id": "g2-ja-051",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「休む」の読みはどれ？",
+    "answer": "やすむ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "いし",
+      "がっこう",
+      "はな",
+      "やすむ"
+    ]
+  },
+  {
+    "id": "g2-ja-052",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「朝」の読みはどれ？",
+    "answer": "あさ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "うま",
+      "おと",
+      "ひる",
+      "あさ"
+    ]
+  },
+  {
+    "id": "g2-ja-053",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「昼」の読みはどれ？",
+    "answer": "ひる",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "おんな",
+      "ひる",
+      "ながい",
+      "ひがし"
+    ]
+  },
+  {
+    "id": "g2-ja-054",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「夜」の読みはどれ？",
+    "answer": "よる",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "きく",
+      "よる",
+      "おと",
+      "はは"
+    ]
+  },
+  {
+    "id": "g2-ja-055",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「春」の読みはどれ？",
+    "answer": "はる",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "みなみ",
+      "ほん",
+      "はる",
+      "とり"
+    ]
+  },
+  {
+    "id": "g2-ja-056",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「夏」の読みはどれ？",
+    "answer": "なつ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "がっこう",
+      "ほん",
+      "なつ",
+      "うち"
+    ]
+  },
+  {
+    "id": "g2-ja-057",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「秋」の読みはどれ？",
+    "answer": "あき",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "あたらしい",
+      "はる",
+      "た",
+      "あき"
+    ]
+  },
+  {
+    "id": "g2-ja-058",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「冬」の読みはどれ？",
+    "answer": "ふゆ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "やすむ",
+      "ふゆ",
+      "くる",
+      "はやし"
+    ]
+  },
+  {
+    "id": "g2-ja-059",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「東」の読みはどれ？",
+    "answer": "ひがし",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "ふゆ",
+      "あたらしい",
+      "はる",
+      "ひがし"
+    ]
+  },
+  {
+    "id": "g2-ja-060",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「西」の読みはどれ？",
+    "answer": "にし",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "ひと",
+      "いう",
+      "にし",
+      "よる"
+    ]
+  },
+  {
+    "id": "g2-ja-061",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「南」の読みはどれ？",
+    "answer": "みなみ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "むし",
+      "すくない",
+      "にし",
+      "みなみ"
+    ]
+  },
+  {
+    "id": "g2-ja-062",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「北」の読みはどれ？",
+    "answer": "きた",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "たかい",
+      "きた",
+      "あき",
+      "かえる"
+    ]
+  },
+  {
+    "id": "g2-ja-063",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「前」の読みはどれ？",
+    "answer": "まえ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "はしる",
+      "あに",
+      "やま",
+      "まえ"
+    ]
+  },
+  {
+    "id": "g2-ja-064",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「後ろ」の読みはどれ？",
+    "answer": "うしろ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "たべる",
+      "うしろ",
+      "あめ",
+      "あさ"
+    ]
+  },
+  {
+    "id": "g2-ja-065",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「外」の読みはどれ？",
+    "answer": "そと",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "うえ",
+      "せんせい",
+      "そと",
+      "よる"
+    ]
+  },
+  {
+    "id": "g2-ja-066",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「内」の読みはどれ？",
+    "answer": "うち",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "うち",
+      "きた",
+      "たかい",
+      "あき"
+    ]
+  },
+  {
+    "id": "g2-ja-067",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「上」の読みはどれ？",
+    "answer": "うえ",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "あね",
+      "うえ",
+      "な",
+      "まえ"
+    ]
+  },
+  {
+    "id": "g2-ja-068",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「下」の読みはどれ？",
+    "answer": "した",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "ふるい",
+      "よむ",
+      "たつ",
+      "した"
+    ]
+  },
+  {
+    "id": "g2-ja-069",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「長い」の読みはどれ？",
+    "answer": "ながい",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "むし",
+      "ながい",
+      "みなみ",
+      "きた"
+    ]
+  },
+  {
+    "id": "g2-ja-070",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「高い」の読みはどれ？",
+    "answer": "たかい",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "とも",
+      "いし",
+      "はる",
+      "たかい"
+    ]
+  },
+  {
+    "id": "g2-ja-071",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「多い」の読みはどれ？",
+    "answer": "おおい",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "よむ",
+      "そら",
+      "おとうと",
+      "おおい"
+    ]
+  },
+  {
+    "id": "g2-ja-072",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「少ない」の読みはどれ？",
+    "answer": "すくない",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "ちち",
+      "すくない",
+      "たべる",
+      "とも"
+    ]
+  },
+  {
+    "id": "g2-ja-073",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「新しい」の読みはどれ？",
+    "answer": "あたらしい",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "な",
+      "きた",
+      "よむ",
+      "あたらしい"
+    ]
+  },
+  {
+    "id": "g2-ja-074",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「古い」の読みはどれ？",
+    "answer": "ふるい",
+    "explanation": "漢字の読みを声に出して確かめましょう。",
+    "type": "choice",
+    "choices": [
+      "やすむ",
+      "よむ",
+      "こ",
+      "ふるい"
+    ]
+  },
+  {
+    "id": "g2-ja-075",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "あさ、（　）へ行きます。",
+    "answer": "学校",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "上",
+      "花",
+      "学校",
+      "休む"
+    ]
+  },
+  {
+    "id": "g2-ja-076",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "（　）で本を読みます。",
+    "answer": "教室",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "雨",
+      "食べる",
+      "教室",
+      "田"
+    ]
+  },
+  {
+    "id": "g2-ja-077",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "空から（　）がふっています。",
+    "answer": "雨",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "雨",
+      "行く",
+      "高い",
+      "学校"
+    ]
+  },
+  {
+    "id": "g2-ja-078",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "庭に赤い（　）がさいています。",
+    "answer": "花",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "前",
+      "言う",
+      "石",
+      "花"
+    ]
+  },
+  {
+    "id": "g2-ja-079",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "大きな（　）が空をとんでいます。",
+    "answer": "鳥",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "鳥",
+      "本",
+      "友",
+      "内"
+    ]
+  },
+  {
+    "id": "g2-ja-080",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "川に（　）が泳いでいます。",
+    "answer": "魚",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "魚",
+      "上",
+      "女",
+      "夏"
+    ]
+  },
+  {
+    "id": "g2-ja-081",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "（　）といっしょに遊びました。",
+    "answer": "友",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "東",
+      "友",
+      "行く",
+      "草"
+    ]
+  },
+  {
+    "id": "g2-ja-082",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "（　）に「おはよう」と言いました。",
+    "answer": "先生",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "先生",
+      "前",
+      "古い",
+      "人"
+    ]
+  },
+  {
+    "id": "g2-ja-083",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "（　）ごはんを食べました。",
+    "answer": "朝",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "母",
+      "朝",
+      "聞く",
+      "秋"
+    ]
+  },
+  {
+    "id": "g2-ja-084",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "（　）は星が見えます。",
+    "answer": "夜",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "母",
+      "夜",
+      "後ろ",
+      "虫"
+    ]
+  },
+  {
+    "id": "g2-ja-085",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "（　）休みに海へ行きます。",
+    "answer": "夏",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "書く",
+      "行く",
+      "夏",
+      "高い"
+    ]
+  },
+  {
+    "id": "g2-ja-086",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "木がたくさんあるところを（　）といいます。",
+    "answer": "森",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "長い",
+      "田",
+      "上",
+      "森"
+    ]
+  },
+  {
+    "id": "g2-ja-087",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "家の（　）でくつをぬぎます。",
+    "answer": "中",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "外",
+      "走る",
+      "草",
+      "中"
+    ]
+  },
+  {
+    "id": "g2-ja-088",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "つくえの（　）に本があります。",
+    "answer": "上",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "林",
+      "長い",
+      "上",
+      "声"
+    ]
+  },
+  {
+    "id": "g2-ja-089",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "いすの（　）にかばんがあります。",
+    "answer": "下",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "下",
+      "聞く",
+      "男",
+      "話"
+    ]
+  },
+  {
+    "id": "g2-ja-090",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "学校から家へ（　）。",
+    "answer": "帰る",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "立つ",
+      "言う",
+      "下",
+      "帰る"
+    ]
+  },
+  {
+    "id": "g2-ja-091",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "校庭を元気に（　）。",
+    "answer": "走る",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "友",
+      "行く",
+      "見る",
+      "走る"
+    ]
+  },
+  {
+    "id": "g2-ja-092",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "先生の話をよく（　）。",
+    "answer": "聞く",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "帰る",
+      "鳥",
+      "名",
+      "聞く"
+    ]
+  },
+  {
+    "id": "g2-ja-093",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "ノートに字を（　）。",
+    "answer": "書く",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "書く",
+      "魚",
+      "田",
+      "虫"
+    ]
+  },
+  {
+    "id": "g2-ja-094",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文に合う漢字",
+    "question": "図書館で本を（　）。",
+    "answer": "読む",
+    "explanation": "文の意味に合う漢字を選びましょう。",
+    "type": "choice",
+    "choices": [
+      "来る",
+      "夏",
+      "虫",
+      "読む"
+    ]
+  },
+  {
+    "id": "g2-ja-095",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "わたし（　）二年生です。",
+    "answer": "は",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "は",
+      "が",
+      "へ"
+    ]
+  },
+  {
+    "id": "g2-ja-096",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "ねこ（　）ねています。",
+    "answer": "が",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "も",
+      "と",
+      "を",
+      "が"
+    ]
+  },
+  {
+    "id": "g2-ja-097",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "本（　）読みます。",
+    "answer": "を",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "は",
+      "を",
+      "に",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-098",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校（　）行きます。",
+    "answer": "へ",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "を",
+      "に",
+      "へ",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-099",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "公園（　）遊びます。",
+    "answer": "で",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "が",
+      "は",
+      "の",
+      "で"
+    ]
+  },
+  {
+    "id": "g2-ja-100",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "友だち（　）話します。",
+    "answer": "と",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "に",
+      "と",
+      "も",
+      "で"
+    ]
+  },
+  {
+    "id": "g2-ja-101",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "わたし（　）かばんです。",
+    "answer": "の",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "の",
+      "も",
+      "を",
+      "は"
+    ]
+  },
+  {
+    "id": "g2-ja-102",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "弟（　）いっしょに行きます。",
+    "answer": "も",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "で",
+      "も",
+      "と",
+      "の"
+    ]
+  },
+  {
+    "id": "g2-ja-103",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "つくえ（　）本をおきます。",
+    "answer": "に",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "の",
+      "と",
+      "に",
+      "へ"
+    ]
+  },
+  {
+    "id": "g2-ja-104",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "鳥（　）空をとんでいます。",
+    "answer": "が",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "が",
+      "を",
+      "の",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-105",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "牛乳（　）のみます。",
+    "answer": "を",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "も",
+      "と",
+      "は",
+      "を"
+    ]
+  },
+  {
+    "id": "g2-ja-106",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "日曜日（　）図書館へ行きます。",
+    "answer": "に",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "で",
+      "も",
+      "に",
+      "が"
+    ]
+  },
+  {
+    "id": "g2-ja-107",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "えんぴつ（　）字を書きます。",
+    "answer": "で",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "で",
+      "を",
+      "は",
+      "に"
+    ]
+  },
+  {
+    "id": "g2-ja-108",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "母（　）買いものに行きました。",
+    "answer": "と",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "の",
+      "へ",
+      "で"
+    ]
+  },
+  {
+    "id": "g2-ja-109",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校（　）校庭は広いです。",
+    "answer": "の",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "が",
+      "に",
+      "の",
+      "へ"
+    ]
+  },
+  {
+    "id": "g2-ja-110",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "きょう、わたし（　）二年生です。",
+    "answer": "は",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "へ",
+      "が",
+      "は",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-111",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "きょう、ねこ（　）ねています。",
+    "answer": "が",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "を",
+      "は",
+      "で",
+      "が"
+    ]
+  },
+  {
+    "id": "g2-ja-112",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "きょう、本（　）読みます。",
+    "answer": "を",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "で",
+      "が",
+      "を"
+    ]
+  },
+  {
+    "id": "g2-ja-113",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "きょう、学校（　）行きます。",
+    "answer": "へ",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "へ",
+      "も",
+      "に",
+      "で"
+    ]
+  },
+  {
+    "id": "g2-ja-114",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "きょう、公園（　）遊びます。",
+    "answer": "で",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "で",
+      "が",
+      "の"
+    ]
+  },
+  {
+    "id": "g2-ja-115",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "きょう、友だち（　）話します。",
+    "answer": "と",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "の",
+      "を",
+      "が"
+    ]
+  },
+  {
+    "id": "g2-ja-116",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "きょう、わたし（　）かばんです。",
+    "answer": "の",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "へ",
+      "も",
+      "の",
+      "に"
+    ]
+  },
+  {
+    "id": "g2-ja-117",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "きょう、弟（　）いっしょに行きます。",
+    "answer": "も",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "へ",
+      "は",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-118",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "きょう、つくえ（　）本をおきます。",
+    "answer": "に",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "に",
+      "は",
+      "と",
+      "を"
+    ]
+  },
+  {
+    "id": "g2-ja-119",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "きょう、鳥（　）空をとんでいます。",
+    "answer": "が",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "も",
+      "を",
+      "が"
+    ]
+  },
+  {
+    "id": "g2-ja-120",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "きょう、牛乳（　）のみます。",
+    "answer": "を",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "を",
+      "が",
+      "の",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-121",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "きょう、日曜日（　）図書館へ行きます。",
+    "answer": "に",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "に",
+      "と",
+      "が",
+      "で"
+    ]
+  },
+  {
+    "id": "g2-ja-122",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "きょう、えんぴつ（　）字を書きます。",
+    "answer": "で",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "で",
+      "と",
+      "を",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-123",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "きょう、母（　）買いものに行きました。",
+    "answer": "と",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "が",
+      "は",
+      "の"
+    ]
+  },
+  {
+    "id": "g2-ja-124",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "きょう、学校（　）校庭は広いです。",
+    "answer": "の",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "へ",
+      "の",
+      "に",
+      "で"
+    ]
+  },
+  {
+    "id": "g2-ja-125",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "朝、わたし（　）二年生です。",
+    "answer": "は",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "は",
+      "で",
+      "と",
+      "を"
+    ]
+  },
+  {
+    "id": "g2-ja-126",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "朝、ねこ（　）ねています。",
+    "answer": "が",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "が",
+      "へ",
+      "を",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-127",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "朝、本（　）読みます。",
+    "answer": "を",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "で",
+      "の",
+      "も",
+      "を"
+    ]
+  },
+  {
+    "id": "g2-ja-128",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "朝、学校（　）行きます。",
+    "answer": "へ",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "で",
+      "に",
+      "と",
+      "へ"
+    ]
+  },
+  {
+    "id": "g2-ja-129",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "朝、公園（　）遊びます。",
+    "answer": "で",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "が",
+      "で",
+      "へ",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-130",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "朝、友だち（　）話します。",
+    "answer": "と",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "で",
+      "も",
+      "と",
+      "に"
+    ]
+  },
+  {
+    "id": "g2-ja-131",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "朝、わたし（　）かばんです。",
+    "answer": "の",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "は",
+      "へ",
+      "が",
+      "の"
+    ]
+  },
+  {
+    "id": "g2-ja-132",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "朝、弟（　）いっしょに行きます。",
+    "answer": "も",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "が",
+      "も",
+      "を",
+      "へ"
+    ]
+  },
+  {
+    "id": "g2-ja-133",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "朝、つくえ（　）本をおきます。",
+    "answer": "に",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "も",
+      "に",
+      "が",
+      "は"
+    ]
+  },
+  {
+    "id": "g2-ja-134",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "朝、鳥（　）空をとんでいます。",
+    "answer": "が",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "を",
+      "が",
+      "で",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-135",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "朝、牛乳（　）のみます。",
+    "answer": "を",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "を",
+      "の",
+      "は",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-136",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "朝、日曜日（　）図書館へ行きます。",
+    "answer": "に",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "に",
+      "で",
+      "の",
+      "は"
+    ]
+  },
+  {
+    "id": "g2-ja-137",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "朝、えんぴつ（　）字を書きます。",
+    "answer": "で",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "で",
+      "を",
+      "が"
+    ]
+  },
+  {
+    "id": "g2-ja-138",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "朝、母（　）買いものに行きました。",
+    "answer": "と",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "の",
+      "は",
+      "と",
+      "に"
+    ]
+  },
+  {
+    "id": "g2-ja-139",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "朝、学校（　）校庭は広いです。",
+    "answer": "の",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "で",
+      "は",
+      "が",
+      "の"
+    ]
+  },
+  {
+    "id": "g2-ja-140",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校で、わたし（　）二年生です。",
+    "answer": "は",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "も",
+      "で",
+      "は",
+      "を"
+    ]
+  },
+  {
+    "id": "g2-ja-141",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校で、ねこ（　）ねています。",
+    "answer": "が",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "も",
+      "を",
+      "が"
+    ]
+  },
+  {
+    "id": "g2-ja-142",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校で、本（　）読みます。",
+    "answer": "を",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "で",
+      "も",
+      "を",
+      "は"
+    ]
+  },
+  {
+    "id": "g2-ja-143",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校で、学校（　）行きます。",
+    "answer": "へ",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "に",
+      "へ",
+      "は",
+      "を"
+    ]
+  },
+  {
+    "id": "g2-ja-144",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校で、公園（　）遊びます。",
+    "answer": "で",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "も",
+      "へ",
+      "を",
+      "で"
+    ]
+  },
+  {
+    "id": "g2-ja-145",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校で、友だち（　）話します。",
+    "answer": "と",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "が",
+      "と",
+      "で",
+      "を"
+    ]
+  },
+  {
+    "id": "g2-ja-146",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校で、わたし（　）かばんです。",
+    "answer": "の",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "の",
+      "で",
+      "と",
+      "へ"
+    ]
+  },
+  {
+    "id": "g2-ja-147",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校で、弟（　）いっしょに行きます。",
+    "answer": "も",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "に",
+      "へ",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-148",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校で、つくえ（　）本をおきます。",
+    "answer": "に",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "に",
+      "で",
+      "へ"
+    ]
+  },
+  {
+    "id": "g2-ja-149",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校で、鳥（　）空をとんでいます。",
+    "answer": "が",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "で",
+      "が",
+      "と",
+      "は"
+    ]
+  },
+  {
+    "id": "g2-ja-150",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校で、牛乳（　）のみます。",
+    "answer": "を",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "で",
+      "は",
+      "を",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-151",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校で、日曜日（　）図書館へ行きます。",
+    "answer": "に",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "の",
+      "が",
+      "に",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-152",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校で、えんぴつ（　）字を書きます。",
+    "answer": "で",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "が",
+      "の",
+      "に",
+      "で"
+    ]
+  },
+  {
+    "id": "g2-ja-153",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校で、母（　）買いものに行きました。",
+    "answer": "と",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "も",
+      "が",
+      "へ",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-154",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "学校で、学校（　）校庭は広いです。",
+    "answer": "の",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "に",
+      "の",
+      "も",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-155",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "家で、わたし（　）二年生です。",
+    "answer": "は",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "へ",
+      "で",
+      "も",
+      "は"
+    ]
+  },
+  {
+    "id": "g2-ja-156",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "家で、ねこ（　）ねています。",
+    "answer": "が",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "で",
+      "へ",
+      "は",
+      "が"
+    ]
+  },
+  {
+    "id": "g2-ja-157",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "家で、本（　）読みます。",
+    "answer": "を",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "を",
+      "も",
+      "で",
+      "へ"
+    ]
+  },
+  {
+    "id": "g2-ja-158",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "家で、学校（　）行きます。",
+    "answer": "へ",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "も",
+      "に",
+      "の",
+      "へ"
+    ]
+  },
+  {
+    "id": "g2-ja-159",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "家で、公園（　）遊びます。",
+    "answer": "で",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "に",
+      "で",
+      "へ",
+      "は"
+    ]
+  },
+  {
+    "id": "g2-ja-160",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "家で、友だち（　）話します。",
+    "answer": "と",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "に",
+      "も",
+      "へ",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-161",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "家で、わたし（　）かばんです。",
+    "answer": "の",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "の",
+      "も",
+      "は",
+      "を"
+    ]
+  },
+  {
+    "id": "g2-ja-162",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "家で、弟（　）いっしょに行きます。",
+    "answer": "も",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "に",
+      "は",
+      "を",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-163",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "家で、つくえ（　）本をおきます。",
+    "answer": "に",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "を",
+      "に",
+      "の",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-164",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "家で、鳥（　）空をとんでいます。",
+    "answer": "が",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "の",
+      "と",
+      "が",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-165",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "家で、牛乳（　）のみます。",
+    "answer": "を",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "も",
+      "を",
+      "に",
+      "で"
+    ]
+  },
+  {
+    "id": "g2-ja-166",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "家で、日曜日（　）図書館へ行きます。",
+    "answer": "に",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "に",
+      "を",
+      "が",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-167",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "家で、えんぴつ（　）字を書きます。",
+    "answer": "で",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "が",
+      "へ",
+      "で",
+      "の"
+    ]
+  },
+  {
+    "id": "g2-ja-168",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "家で、母（　）買いものに行きました。",
+    "answer": "と",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "に",
+      "を",
+      "と",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-169",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "家で、学校（　）校庭は広いです。",
+    "answer": "の",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "の",
+      "へ",
+      "は",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-170",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "休みの日に、わたし（　）二年生です。",
+    "answer": "は",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "は",
+      "が",
+      "を",
+      "の"
+    ]
+  },
+  {
+    "id": "g2-ja-171",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "休みの日に、ねこ（　）ねています。",
+    "answer": "が",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "は",
+      "の",
+      "が",
+      "に"
+    ]
+  },
+  {
+    "id": "g2-ja-172",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "休みの日に、本（　）読みます。",
+    "answer": "を",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "を",
+      "へ",
+      "と",
+      "で"
+    ]
+  },
+  {
+    "id": "g2-ja-173",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "休みの日に、学校（　）行きます。",
+    "answer": "へ",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "で",
+      "が",
+      "へ",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-174",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "休みの日に、公園（　）遊びます。",
+    "answer": "で",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "で",
+      "へ",
+      "に",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-175",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "休みの日に、友だち（　）話します。",
+    "answer": "と",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "も",
+      "の",
+      "で",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-176",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "休みの日に、わたし（　）かばんです。",
+    "answer": "の",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "は",
+      "が",
+      "を",
+      "の"
+    ]
+  },
+  {
+    "id": "g2-ja-177",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "休みの日に、弟（　）いっしょに行きます。",
+    "answer": "も",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "に",
+      "を",
+      "で",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-178",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "休みの日に、つくえ（　）本をおきます。",
+    "answer": "に",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "に",
+      "が",
+      "は",
+      "を"
+    ]
+  },
+  {
+    "id": "g2-ja-179",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "休みの日に、鳥（　）空をとんでいます。",
+    "answer": "が",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "を",
+      "と",
+      "へ",
+      "が"
+    ]
+  },
+  {
+    "id": "g2-ja-180",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "休みの日に、牛乳（　）のみます。",
+    "answer": "を",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "の",
+      "が",
+      "を",
+      "で"
+    ]
+  },
+  {
+    "id": "g2-ja-181",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "休みの日に、日曜日（　）図書館へ行きます。",
+    "answer": "に",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "も",
+      "は",
+      "を",
+      "に"
+    ]
+  },
+  {
+    "id": "g2-ja-182",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "休みの日に、えんぴつ（　）字を書きます。",
+    "answer": "で",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "を",
+      "へ",
+      "で",
+      "は"
+    ]
+  },
+  {
+    "id": "g2-ja-183",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "休みの日に、母（　）買いものに行きました。",
+    "answer": "と",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "は",
+      "に",
+      "と",
+      "も"
+    ]
+  },
+  {
+    "id": "g2-ja-184",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "ことばのつかい方",
+    "question": "休みの日に、学校（　）校庭は広いです。",
+    "answer": "の",
+    "explanation": "文が自然につながる助詞を選びます。",
+    "type": "choice",
+    "choices": [
+      "に",
+      "の",
+      "で",
+      "へ"
+    ]
+  },
+  {
+    "id": "g2-ja-185",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「おはよう」（　）先生に言いました。 〔問題1〕",
+    "answer": "と",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "？",
+      "、",
+      "と",
+      "。"
+    ]
+  },
+  {
+    "id": "g2-ja-186",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "きょうは いい天気です（　） 〔問題1〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "。",
+      "？",
+      "、",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-187",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "りんご（　）みかん（　）バナナを買いました。 〔問題1〕",
+    "answer": "、",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "。",
+      "？",
+      "、",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-188",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「いっしょに遊ぼう」（　） 〔問題1〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "、",
+      "？",
+      "。"
+    ]
+  },
+  {
+    "id": "g2-ja-189",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "何時に出かけますか（　） 〔問題1〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "？",
+      "と",
+      "。",
+      "、"
+    ]
+  },
+  {
+    "id": "g2-ja-190",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「おはよう」（　）先生に言いました。 〔問題2〕",
+    "answer": "と",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "？",
+      "。",
+      "と",
+      "、"
+    ]
+  },
+  {
+    "id": "g2-ja-191",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "きょうは いい天気です（　） 〔問題2〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "。",
+      "と",
+      "？",
+      "、"
+    ]
+  },
+  {
+    "id": "g2-ja-192",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "りんご（　）みかん（　）バナナを買いました。 〔問題2〕",
+    "answer": "、",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "。",
+      "？",
+      "と",
+      "、"
+    ]
+  },
+  {
+    "id": "g2-ja-193",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「いっしょに遊ぼう」（　） 〔問題2〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "、",
+      "？",
+      "。",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-194",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "何時に出かけますか（　） 〔問題2〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "。",
+      "？",
+      "、",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-195",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「おはよう」（　）先生に言いました。 〔問題3〕",
+    "answer": "と",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "、",
+      "。",
+      "？"
+    ]
+  },
+  {
+    "id": "g2-ja-196",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "きょうは いい天気です（　） 〔問題3〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "。",
+      "？",
+      "、",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-197",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "りんご（　）みかん（　）バナナを買いました。 〔問題3〕",
+    "answer": "、",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "。",
+      "？",
+      "と",
+      "、"
+    ]
+  },
+  {
+    "id": "g2-ja-198",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「いっしょに遊ぼう」（　） 〔問題3〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "、",
+      "。",
+      "と",
+      "？"
+    ]
+  },
+  {
+    "id": "g2-ja-199",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "何時に出かけますか（　） 〔問題3〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "。",
+      "、",
+      "？",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-200",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「おはよう」（　）先生に言いました。 〔問題4〕",
+    "answer": "と",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "？",
+      "と",
+      "。",
+      "、"
+    ]
+  },
+  {
+    "id": "g2-ja-201",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "きょうは いい天気です（　） 〔問題4〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "。",
+      "と",
+      "、",
+      "？"
+    ]
+  },
+  {
+    "id": "g2-ja-202",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "りんご（　）みかん（　）バナナを買いました。 〔問題4〕",
+    "answer": "、",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "、",
+      "と",
+      "？",
+      "。"
+    ]
+  },
+  {
+    "id": "g2-ja-203",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「いっしょに遊ぼう」（　） 〔問題4〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "、",
+      "と",
+      "？",
+      "。"
+    ]
+  },
+  {
+    "id": "g2-ja-204",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "何時に出かけますか（　） 〔問題4〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "、",
+      "と",
+      "？",
+      "。"
+    ]
+  },
+  {
+    "id": "g2-ja-205",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「おはよう」（　）先生に言いました。 〔問題5〕",
+    "answer": "と",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "、",
+      "？",
+      "。",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-206",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "きょうは いい天気です（　） 〔問題5〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "、",
+      "。",
+      "？",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-207",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "りんご（　）みかん（　）バナナを買いました。 〔問題5〕",
+    "answer": "、",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "？",
+      "、",
+      "。",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-208",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「いっしょに遊ぼう」（　） 〔問題5〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "。",
+      "と",
+      "？",
+      "、"
+    ]
+  },
+  {
+    "id": "g2-ja-209",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "何時に出かけますか（　） 〔問題5〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "？",
+      "、",
+      "。"
+    ]
+  },
+  {
+    "id": "g2-ja-210",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「おはよう」（　）先生に言いました。 〔問題6〕",
+    "answer": "と",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "？",
+      "、",
+      "。",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-211",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "きょうは いい天気です（　） 〔問題6〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "、",
+      "と",
+      "。",
+      "？"
+    ]
+  },
+  {
+    "id": "g2-ja-212",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "りんご（　）みかん（　）バナナを買いました。 〔問題6〕",
+    "answer": "、",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "？",
+      "。",
+      "、"
+    ]
+  },
+  {
+    "id": "g2-ja-213",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「いっしょに遊ぼう」（　） 〔問題6〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "。",
+      "、",
+      "と",
+      "？"
+    ]
+  },
+  {
+    "id": "g2-ja-214",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "何時に出かけますか（　） 〔問題6〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "？",
+      "、",
+      "。"
+    ]
+  },
+  {
+    "id": "g2-ja-215",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「おはよう」（　）先生に言いました。 〔問題7〕",
+    "answer": "と",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "。",
+      "と",
+      "、",
+      "？"
+    ]
+  },
+  {
+    "id": "g2-ja-216",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "きょうは いい天気です（　） 〔問題7〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "？",
+      "。",
+      "、",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-217",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "りんご（　）みかん（　）バナナを買いました。 〔問題7〕",
+    "answer": "、",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "、",
+      "。",
+      "？"
+    ]
+  },
+  {
+    "id": "g2-ja-218",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「いっしょに遊ぼう」（　） 〔問題7〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "？",
+      "、",
+      "。"
+    ]
+  },
+  {
+    "id": "g2-ja-219",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "何時に出かけますか（　） 〔問題7〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "？",
+      "、",
+      "。",
+      "と"
+    ]
+  },
+  {
+    "id": "g2-ja-220",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「おはよう」（　）先生に言いました。 〔問題8〕",
+    "answer": "と",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "？",
+      "、",
+      "と",
+      "。"
+    ]
+  },
+  {
+    "id": "g2-ja-221",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "きょうは いい天気です（　） 〔問題8〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "。",
+      "、",
+      "と",
+      "？"
+    ]
+  },
+  {
+    "id": "g2-ja-222",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "りんご（　）みかん（　）バナナを買いました。 〔問題8〕",
+    "answer": "、",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "。",
+      "？",
+      "、"
+    ]
+  },
+  {
+    "id": "g2-ja-223",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "「いっしょに遊ぼう」（　） 〔問題8〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "、",
+      "と",
+      "？",
+      "。"
+    ]
+  },
+  {
+    "id": "g2-ja-224",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文のきまり",
+    "question": "何時に出かけますか（　） 〔問題8〕",
+    "answer": "。",
+    "explanation": "文の終わりや区切りに合う記号・ことばを選びます。",
+    "type": "choice",
+    "choices": [
+      "と",
+      "？",
+      "、",
+      "。"
+    ]
+  },
+  {
+    "id": "g2-ja-225",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「大きい」と反対の意味のことばは？",
+    "answer": "小さい",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "小さい",
+      "強い",
+      "古い",
+      "下"
+    ]
+  },
+  {
+    "id": "g2-ja-226",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「小さい」と反対の意味のことばは？",
+    "answer": "大きい",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "大きい",
+      "下",
+      "上",
+      "低い"
+    ]
+  },
+  {
+    "id": "g2-ja-227",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「長い」と反対の意味のことばは？",
+    "answer": "短い",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "上",
+      "短い",
+      "下",
+      "高い"
+    ]
+  },
+  {
+    "id": "g2-ja-228",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「短い」と反対の意味のことばは？",
+    "answer": "長い",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "下",
+      "新しい",
+      "長い",
+      "小さい"
+    ]
+  },
+  {
+    "id": "g2-ja-229",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「高い」と反対の意味のことばは？",
+    "answer": "低い",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "早い",
+      "暗い",
+      "東",
+      "低い"
+    ]
+  },
+  {
+    "id": "g2-ja-230",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「低い」と反対の意味のことばは？",
+    "answer": "高い",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "多い",
+      "高い",
+      "早い",
+      "前"
+    ]
+  },
+  {
+    "id": "g2-ja-231",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「多い」と反対の意味のことばは？",
+    "answer": "少ない",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "おそい",
+      "早い",
+      "後ろ",
+      "少ない"
+    ]
+  },
+  {
+    "id": "g2-ja-232",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「少ない」と反対の意味のことばは？",
+    "answer": "多い",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "強い",
+      "多い",
+      "西",
+      "暗い"
+    ]
+  },
+  {
+    "id": "g2-ja-233",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「新しい」と反対の意味のことばは？",
+    "answer": "古い",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "短い",
+      "古い",
+      "新しい",
+      "前"
+    ]
+  },
+  {
+    "id": "g2-ja-234",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「古い」と反対の意味のことばは？",
+    "answer": "新しい",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "少ない",
+      "北",
+      "東",
+      "新しい"
+    ]
+  },
+  {
+    "id": "g2-ja-235",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「明るい」と反対の意味のことばは？",
+    "answer": "暗い",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "多い",
+      "暗い",
+      "新しい",
+      "小さい"
+    ]
+  },
+  {
+    "id": "g2-ja-236",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「暗い」と反対の意味のことばは？",
+    "answer": "明るい",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "暗い",
+      "弱い",
+      "古い",
+      "明るい"
+    ]
+  },
+  {
+    "id": "g2-ja-237",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「早い」と反対の意味のことばは？",
+    "answer": "おそい",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "強い",
+      "暗い",
+      "新しい",
+      "おそい"
+    ]
+  },
+  {
+    "id": "g2-ja-238",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「おそい」と反対の意味のことばは？",
+    "answer": "早い",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "高い",
+      "早い",
+      "古い",
+      "下"
+    ]
+  },
+  {
+    "id": "g2-ja-239",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「強い」と反対の意味のことばは？",
+    "answer": "弱い",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "弱い",
+      "少ない",
+      "北",
+      "低い"
+    ]
+  },
+  {
+    "id": "g2-ja-240",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「弱い」と反対の意味のことばは？",
+    "answer": "強い",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "強い",
+      "少ない",
+      "西",
+      "小さい"
+    ]
+  },
+  {
+    "id": "g2-ja-241",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「前」と反対の意味のことばは？",
+    "answer": "後ろ",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "少ない",
+      "明るい",
+      "高い",
+      "後ろ"
+    ]
+  },
+  {
+    "id": "g2-ja-242",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「後ろ」と反対の意味のことばは？",
+    "answer": "前",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "前",
+      "おそい",
+      "小さい",
+      "下"
+    ]
+  },
+  {
+    "id": "g2-ja-243",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「上」と反対の意味のことばは？",
+    "answer": "下",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "短い",
+      "長い",
+      "北",
+      "下"
+    ]
+  },
+  {
+    "id": "g2-ja-244",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「下」と反対の意味のことばは？",
+    "answer": "上",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "北",
+      "上",
+      "大きい",
+      "低い"
+    ]
+  },
+  {
+    "id": "g2-ja-245",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「東」と反対の意味のことばは？",
+    "answer": "西",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "南",
+      "西",
+      "暗い",
+      "弱い"
+    ]
+  },
+  {
+    "id": "g2-ja-246",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「西」と反対の意味のことばは？",
+    "answer": "東",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "小さい",
+      "東",
+      "北",
+      "低い"
+    ]
+  },
+  {
+    "id": "g2-ja-247",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「南」と反対の意味のことばは？",
+    "answer": "北",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "高い",
+      "少ない",
+      "北",
+      "新しい"
+    ]
+  },
+  {
+    "id": "g2-ja-248",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "反対の意味",
+    "question": "「北」と反対の意味のことばは？",
+    "answer": "南",
+    "explanation": "反対の意味になることばを選びます。",
+    "type": "choice",
+    "choices": [
+      "南",
+      "小さい",
+      "新しい",
+      "北"
+    ]
+  },
+  {
+    "id": "g2-ja-249",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文を作る",
+    "question": "ことばを正しくならべた文はどれ？〔1〕",
+    "answer": "わたしは 公園で 友だちと 遊びました。",
+    "explanation": "「だれが・どこで・何をした」の順を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは 公園で 友だちと 遊びました。",
+      "公園で 遊びました。 友だちと わたしは",
+      "友だちと 公園で わたしは 遊びました。",
+      "遊びました。 公園で 友だちと わたしは"
+    ]
+  },
+  {
+    "id": "g2-ja-250",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文を作る",
+    "question": "ことばを正しくならべた文はどれ？〔2〕",
+    "answer": "わたしは 公園で 友だちと 遊びました。",
+    "explanation": "「だれが・どこで・何をした」の順を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは 公園で 友だちと 遊びました。",
+      "わたしは 友だちと 遊びました。 公園で",
+      "遊びました。 わたしは 友だちと 公園で",
+      "公園で 友だちと わたしは 遊びました。"
+    ]
+  },
+  {
+    "id": "g2-ja-251",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文を作る",
+    "question": "ことばを正しくならべた文はどれ？〔3〕",
+    "answer": "わたしは 公園で 友だちと 遊びました。",
+    "explanation": "「だれが・どこで・何をした」の順を考えます。",
+    "type": "choice",
+    "choices": [
+      "遊びました。 公園で 友だちと わたしは",
+      "わたしは 遊びました。 友だちと 公園で",
+      "わたしは 公園で 友だちと 遊びました。",
+      "公園で わたしは 友だちと 遊びました。"
+    ]
+  },
+  {
+    "id": "g2-ja-252",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "文を作る",
+    "question": "ことばを正しくならべた文はどれ？〔4〕",
+    "answer": "わたしは 公園で 友だちと 遊びました。",
+    "explanation": "「だれが・どこで・何をした」の順を考えます。",
+    "type": "choice",
+    "choices": [
+      "友だちと わたしは 公園で 遊びました。",
+      "公園で 遊びました。 わたしは 友だちと",
+      "わたしは 友だちと 公園で 遊びました。",
+      "わたしは 公園で 友だちと 遊びました。"
+    ]
+  },
+  {
+    "id": "g2-ja-253",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "ゆうたは、公園で花を見つけました。よく見たあと、水をやりました。\nゆうたはどこで花を見つけましたか。",
+    "answer": "公園",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "川べり",
+      "公園",
+      "校庭",
+      "家の庭"
+    ]
+  },
+  {
+    "id": "g2-ja-254",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "みきは、公園で花を見つけました。よく見たあと、水をやりました。\nみきは何を見つけましたか。",
+    "answer": "花",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "小さな石",
+      "赤いボール",
+      "動物の本",
+      "花"
+    ]
+  },
+  {
+    "id": "g2-ja-255",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "けんたは、図書館で花を見つけました。よく見たあと、水をやりました。\n見つけたあと、何をしましたか。",
+    "answer": "水をやりました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "友だちに見せました",
+      "ノートに絵をかきました",
+      "二つ見つけました",
+      "水をやりました"
+    ]
+  },
+  {
+    "id": "g2-ja-256",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "さきは、図書館で動物の本を見つけました。よく見たあと、水をやりました。\nさきはどこで動物の本を見つけましたか。",
+    "answer": "図書館",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "川べり",
+      "校庭",
+      "公園",
+      "図書館"
+    ]
+  },
+  {
+    "id": "g2-ja-257",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "はるは、校庭で動物の本を見つけました。よく見たあと、水をやりました。\nはるは何を見つけましたか。",
+    "answer": "動物の本",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "花",
+      "動物の本",
+      "赤いボール",
+      "黄色い葉"
+    ]
+  },
+  {
+    "id": "g2-ja-258",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "りなは、校庭で動物の本を見つけました。よく見たあと、二つ見つけました。\n見つけたあと、何をしましたか。",
+    "answer": "二つ見つけました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "友だちに見せました",
+      "大切に持ち帰りました",
+      "水をやりました",
+      "二つ見つけました"
+    ]
+  },
+  {
+    "id": "g2-ja-259",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "そうたは、家の庭で赤いボールを見つけました。よく見たあと、二つ見つけました。\nそうたはどこで赤いボールを見つけましたか。",
+    "answer": "家の庭",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "図書館",
+      "川べり",
+      "校庭",
+      "家の庭"
+    ]
+  },
+  {
+    "id": "g2-ja-260",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "あおいは、家の庭で赤いボールを見つけました。よく見たあと、二つ見つけました。\nあおいは何を見つけましたか。",
+    "answer": "赤いボール",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "赤いボール",
+      "動物の本",
+      "黄色い葉",
+      "花"
+    ]
+  },
+  {
+    "id": "g2-ja-261",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "なおは、川べりで赤いボールを見つけました。よく見たあと、二つ見つけました。\n見つけたあと、何をしましたか。",
+    "answer": "二つ見つけました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "ノートに絵をかきました",
+      "二つ見つけました",
+      "水をやりました",
+      "大切に持ち帰りました"
+    ]
+  },
+  {
+    "id": "g2-ja-262",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "えみは、川べりで小さな石を見つけました。よく見たあと、二つ見つけました。\nえみはどこで小さな石を見つけましたか。",
+    "answer": "川べり",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "公園",
+      "家の庭",
+      "川べり",
+      "図書館"
+    ]
+  },
+  {
+    "id": "g2-ja-263",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "ゆうたは、公園で小さな石を見つけました。よく見たあと、大切に持ち帰りました。\nゆうたは何を見つけましたか。",
+    "answer": "小さな石",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "花",
+      "小さな石",
+      "動物の本",
+      "黄色い葉"
+    ]
+  },
+  {
+    "id": "g2-ja-264",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "みきは、公園で小さな石を見つけました。よく見たあと、大切に持ち帰りました。\n見つけたあと、何をしましたか。",
+    "answer": "大切に持ち帰りました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "水をやりました",
+      "友だちに見せました",
+      "大切に持ち帰りました",
+      "ノートに絵をかきました"
+    ]
+  },
+  {
+    "id": "g2-ja-265",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "けんたは、図書館で黄色い葉を見つけました。よく見たあと、大切に持ち帰りました。\nけんたはどこで黄色い葉を見つけましたか。",
+    "answer": "図書館",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "公園",
+      "校庭",
+      "家の庭",
+      "図書館"
+    ]
+  },
+  {
+    "id": "g2-ja-266",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "さきは、図書館で黄色い葉を見つけました。よく見たあと、大切に持ち帰りました。\nさきは何を見つけましたか。",
+    "answer": "黄色い葉",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "小さな石",
+      "赤いボール",
+      "動物の本",
+      "黄色い葉"
+    ]
+  },
+  {
+    "id": "g2-ja-267",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "はるは、校庭で黄色い葉を見つけました。よく見たあと、大切に持ち帰りました。\n見つけたあと、何をしましたか。",
+    "answer": "大切に持ち帰りました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "大切に持ち帰りました",
+      "水をやりました",
+      "友だちに見せました",
+      "ノートに絵をかきました"
+    ]
+  },
+  {
+    "id": "g2-ja-268",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "りなは、校庭で花を見つけました。よく見たあと、友だちに見せました。\nりなはどこで花を見つけましたか。",
+    "answer": "校庭",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "公園",
+      "校庭",
+      "図書館",
+      "家の庭"
+    ]
+  },
+  {
+    "id": "g2-ja-269",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "そうたは、家の庭で花を見つけました。よく見たあと、友だちに見せました。\nそうたは何を見つけましたか。",
+    "answer": "花",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "小さな石",
+      "動物の本",
+      "花",
+      "黄色い葉"
+    ]
+  },
+  {
+    "id": "g2-ja-270",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "あおいは、家の庭で花を見つけました。よく見たあと、友だちに見せました。\n見つけたあと、何をしましたか。",
+    "answer": "友だちに見せました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "二つ見つけました",
+      "水をやりました",
+      "大切に持ち帰りました",
+      "友だちに見せました"
+    ]
+  },
+  {
+    "id": "g2-ja-271",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "なおは、川べりで動物の本を見つけました。よく見たあと、友だちに見せました。\nなおはどこで動物の本を見つけましたか。",
+    "answer": "川べり",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "家の庭",
+      "校庭",
+      "公園",
+      "川べり"
+    ]
+  },
+  {
+    "id": "g2-ja-272",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "えみは、川べりで動物の本を見つけました。よく見たあと、友だちに見せました。\nえみは何を見つけましたか。",
+    "answer": "動物の本",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "小さな石",
+      "動物の本",
+      "黄色い葉",
+      "花"
+    ]
+  },
+  {
+    "id": "g2-ja-273",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "ゆうたは、公園で動物の本を見つけました。よく見たあと、ノートに絵をかきました。\n見つけたあと、何をしましたか。",
+    "answer": "ノートに絵をかきました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "ノートに絵をかきました",
+      "二つ見つけました",
+      "水をやりました",
+      "友だちに見せました"
+    ]
+  },
+  {
+    "id": "g2-ja-274",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "みきは、公園で赤いボールを見つけました。よく見たあと、ノートに絵をかきました。\nみきはどこで赤いボールを見つけましたか。",
+    "answer": "公園",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "公園",
+      "川べり",
+      "家の庭",
+      "校庭"
+    ]
+  },
+  {
+    "id": "g2-ja-275",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "けんたは、図書館で赤いボールを見つけました。よく見たあと、ノートに絵をかきました。\nけんたは何を見つけましたか。",
+    "answer": "赤いボール",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "花",
+      "動物の本",
+      "赤いボール",
+      "小さな石"
+    ]
+  },
+  {
+    "id": "g2-ja-276",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "さきは、図書館で赤いボールを見つけました。よく見たあと、ノートに絵をかきました。\n見つけたあと、何をしましたか。",
+    "answer": "ノートに絵をかきました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "ノートに絵をかきました",
+      "水をやりました",
+      "友だちに見せました",
+      "二つ見つけました"
+    ]
+  },
+  {
+    "id": "g2-ja-277",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "はるは、校庭で小さな石を見つけました。よく見たあと、ノートに絵をかきました。\nはるはどこで小さな石を見つけましたか。",
+    "answer": "校庭",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "図書館",
+      "川べり",
+      "公園",
+      "校庭"
+    ]
+  },
+  {
+    "id": "g2-ja-278",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "りなは、校庭で小さな石を見つけました。よく見たあと、水をやりました。\nりなは何を見つけましたか。",
+    "answer": "小さな石",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "動物の本",
+      "赤いボール",
+      "黄色い葉",
+      "小さな石"
+    ]
+  },
+  {
+    "id": "g2-ja-279",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "そうたは、家の庭で小さな石を見つけました。よく見たあと、水をやりました。\n見つけたあと、何をしましたか。",
+    "answer": "水をやりました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "二つ見つけました",
+      "ノートに絵をかきました",
+      "水をやりました",
+      "友だちに見せました"
+    ]
+  },
+  {
+    "id": "g2-ja-280",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "あおいは、家の庭で黄色い葉を見つけました。よく見たあと、水をやりました。\nあおいはどこで黄色い葉を見つけましたか。",
+    "answer": "家の庭",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "家の庭",
+      "図書館",
+      "川べり",
+      "校庭"
+    ]
+  },
+  {
+    "id": "g2-ja-281",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "なおは、川べりで黄色い葉を見つけました。よく見たあと、水をやりました。\nなおは何を見つけましたか。",
+    "answer": "黄色い葉",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "黄色い葉",
+      "動物の本",
+      "小さな石",
+      "赤いボール"
+    ]
+  },
+  {
+    "id": "g2-ja-282",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "えみは、川べりで黄色い葉を見つけました。よく見たあと、水をやりました。\n見つけたあと、何をしましたか。",
+    "answer": "水をやりました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "大切に持ち帰りました",
+      "ノートに絵をかきました",
+      "友だちに見せました",
+      "水をやりました"
+    ]
+  },
+  {
+    "id": "g2-ja-283",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "ゆうたは、公園で花を見つけました。よく見たあと、二つ見つけました。\nゆうたはどこで花を見つけましたか。",
+    "answer": "公園",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "家の庭",
+      "公園",
+      "川べり",
+      "校庭"
+    ]
+  },
+  {
+    "id": "g2-ja-284",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "みきは、公園で花を見つけました。よく見たあと、二つ見つけました。\nみきは何を見つけましたか。",
+    "answer": "花",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "花",
+      "動物の本",
+      "黄色い葉",
+      "赤いボール"
+    ]
+  },
+  {
+    "id": "g2-ja-285",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "けんたは、図書館で花を見つけました。よく見たあと、二つ見つけました。\n見つけたあと、何をしましたか。",
+    "answer": "二つ見つけました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "友だちに見せました",
+      "二つ見つけました",
+      "水をやりました",
+      "大切に持ち帰りました"
+    ]
+  },
+  {
+    "id": "g2-ja-286",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "さきは、図書館で動物の本を見つけました。よく見たあと、二つ見つけました。\nさきはどこで動物の本を見つけましたか。",
+    "answer": "図書館",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "川べり",
+      "家の庭",
+      "図書館",
+      "公園"
+    ]
+  },
+  {
+    "id": "g2-ja-287",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "はるは、校庭で動物の本を見つけました。よく見たあと、二つ見つけました。\nはるは何を見つけましたか。",
+    "answer": "動物の本",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "動物の本",
+      "赤いボール",
+      "小さな石",
+      "花"
+    ]
+  },
+  {
+    "id": "g2-ja-288",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "りなは、校庭で動物の本を見つけました。よく見たあと、大切に持ち帰りました。\n見つけたあと、何をしましたか。",
+    "answer": "大切に持ち帰りました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "二つ見つけました",
+      "ノートに絵をかきました",
+      "大切に持ち帰りました",
+      "友だちに見せました"
+    ]
+  },
+  {
+    "id": "g2-ja-289",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "そうたは、家の庭で赤いボールを見つけました。よく見たあと、大切に持ち帰りました。\nそうたはどこで赤いボールを見つけましたか。",
+    "answer": "家の庭",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "家の庭",
+      "川べり",
+      "図書館",
+      "校庭"
+    ]
+  },
+  {
+    "id": "g2-ja-290",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "あおいは、家の庭で赤いボールを見つけました。よく見たあと、大切に持ち帰りました。\nあおいは何を見つけましたか。",
+    "answer": "赤いボール",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "赤いボール",
+      "黄色い葉",
+      "小さな石",
+      "動物の本"
+    ]
+  },
+  {
+    "id": "g2-ja-291",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "なおは、川べりで赤いボールを見つけました。よく見たあと、大切に持ち帰りました。\n見つけたあと、何をしましたか。",
+    "answer": "大切に持ち帰りました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "水をやりました",
+      "ノートに絵をかきました",
+      "二つ見つけました",
+      "大切に持ち帰りました"
+    ]
+  },
+  {
+    "id": "g2-ja-292",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "えみは、川べりで小さな石を見つけました。よく見たあと、大切に持ち帰りました。\nえみはどこで小さな石を見つけましたか。",
+    "answer": "川べり",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "図書館",
+      "川べり",
+      "校庭",
+      "家の庭"
+    ]
+  },
+  {
+    "id": "g2-ja-293",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "ゆうたは、公園で小さな石を見つけました。よく見たあと、友だちに見せました。\nゆうたは何を見つけましたか。",
+    "answer": "小さな石",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "動物の本",
+      "黄色い葉",
+      "花",
+      "小さな石"
+    ]
+  },
+  {
+    "id": "g2-ja-294",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "みきは、公園で小さな石を見つけました。よく見たあと、友だちに見せました。\n見つけたあと、何をしましたか。",
+    "answer": "友だちに見せました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "大切に持ち帰りました",
+      "友だちに見せました",
+      "ノートに絵をかきました",
+      "水をやりました"
+    ]
+  },
+  {
+    "id": "g2-ja-295",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "けんたは、図書館で黄色い葉を見つけました。よく見たあと、友だちに見せました。\nけんたはどこで黄色い葉を見つけましたか。",
+    "answer": "図書館",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "図書館",
+      "公園",
+      "川べり",
+      "校庭"
+    ]
+  },
+  {
+    "id": "g2-ja-296",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "さきは、図書館で黄色い葉を見つけました。よく見たあと、友だちに見せました。\nさきは何を見つけましたか。",
+    "answer": "黄色い葉",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "小さな石",
+      "花",
+      "黄色い葉",
+      "赤いボール"
+    ]
+  },
+  {
+    "id": "g2-ja-297",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "はるは、校庭で黄色い葉を見つけました。よく見たあと、友だちに見せました。\n見つけたあと、何をしましたか。",
+    "answer": "友だちに見せました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "水をやりました",
+      "友だちに見せました",
+      "二つ見つけました",
+      "ノートに絵をかきました"
+    ]
+  },
+  {
+    "id": "g2-ja-298",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "りなは、校庭で花を見つけました。よく見たあと、ノートに絵をかきました。\nりなはどこで花を見つけましたか。",
+    "answer": "校庭",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "家の庭",
+      "公園",
+      "校庭",
+      "図書館"
+    ]
+  },
+  {
+    "id": "g2-ja-299",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "そうたは、家の庭で花を見つけました。よく見たあと、ノートに絵をかきました。\nそうたは何を見つけましたか。",
+    "answer": "花",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "花",
+      "小さな石",
+      "動物の本",
+      "黄色い葉"
+    ]
+  },
+  {
+    "id": "g2-ja-300",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "あおいは、家の庭で花を見つけました。よく見たあと、ノートに絵をかきました。\n見つけたあと、何をしましたか。",
+    "answer": "ノートに絵をかきました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "友だちに見せました",
+      "ノートに絵をかきました",
+      "大切に持ち帰りました",
+      "水をやりました"
+    ]
+  },
+  {
+    "id": "g2-ja-301",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "なおは、川べりで動物の本を見つけました。よく見たあと、ノートに絵をかきました。\nなおはどこで動物の本を見つけましたか。",
+    "answer": "川べり",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "校庭",
+      "図書館",
+      "公園",
+      "川べり"
+    ]
+  },
+  {
+    "id": "g2-ja-302",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "えみは、川べりで動物の本を見つけました。よく見たあと、ノートに絵をかきました。\nえみは何を見つけましたか。",
+    "answer": "動物の本",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "黄色い葉",
+      "花",
+      "赤いボール",
+      "動物の本"
+    ]
+  },
+  {
+    "id": "g2-ja-303",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "ゆうたは、公園で動物の本を見つけました。よく見たあと、水をやりました。\n見つけたあと、何をしましたか。",
+    "answer": "水をやりました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "水をやりました",
+      "大切に持ち帰りました",
+      "ノートに絵をかきました",
+      "友だちに見せました"
+    ]
+  },
+  {
+    "id": "g2-ja-304",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "みきは、公園で赤いボールを見つけました。よく見たあと、水をやりました。\nみきはどこで赤いボールを見つけましたか。",
+    "answer": "公園",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "公園",
+      "家の庭",
+      "図書館",
+      "川べり"
+    ]
+  },
+  {
+    "id": "g2-ja-305",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "けんたは、図書館で赤いボールを見つけました。よく見たあと、水をやりました。\nけんたは何を見つけましたか。",
+    "answer": "赤いボール",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "花",
+      "動物の本",
+      "赤いボール",
+      "小さな石"
+    ]
+  },
+  {
+    "id": "g2-ja-306",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "さきは、図書館で赤いボールを見つけました。よく見たあと、水をやりました。\n見つけたあと、何をしましたか。",
+    "answer": "水をやりました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "ノートに絵をかきました",
+      "二つ見つけました",
+      "水をやりました",
+      "大切に持ち帰りました"
+    ]
+  },
+  {
+    "id": "g2-ja-307",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "はるは、校庭で小さな石を見つけました。よく見たあと、水をやりました。\nはるはどこで小さな石を見つけましたか。",
+    "answer": "校庭",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "校庭",
+      "公園",
+      "図書館",
+      "家の庭"
+    ]
+  },
+  {
+    "id": "g2-ja-308",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "りなは、校庭で小さな石を見つけました。よく見たあと、二つ見つけました。\nりなは何を見つけましたか。",
+    "answer": "小さな石",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "花",
+      "小さな石",
+      "黄色い葉",
+      "赤いボール"
+    ]
+  },
+  {
+    "id": "g2-ja-309",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "そうたは、家の庭で小さな石を見つけました。よく見たあと、二つ見つけました。\n見つけたあと、何をしましたか。",
+    "answer": "二つ見つけました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "大切に持ち帰りました",
+      "ノートに絵をかきました",
+      "二つ見つけました",
+      "友だちに見せました"
+    ]
+  },
+  {
+    "id": "g2-ja-310",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "あおいは、家の庭で黄色い葉を見つけました。よく見たあと、二つ見つけました。\nあおいはどこで黄色い葉を見つけましたか。",
+    "answer": "家の庭",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "家の庭",
+      "図書館",
+      "川べり",
+      "校庭"
+    ]
+  },
+  {
+    "id": "g2-ja-311",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "なおは、川べりで黄色い葉を見つけました。よく見たあと、二つ見つけました。\nなおは何を見つけましたか。",
+    "answer": "黄色い葉",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "小さな石",
+      "赤いボール",
+      "動物の本",
+      "黄色い葉"
+    ]
+  },
+  {
+    "id": "g2-ja-312",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "えみは、川べりで黄色い葉を見つけました。よく見たあと、二つ見つけました。\n見つけたあと、何をしましたか。",
+    "answer": "二つ見つけました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "友だちに見せました",
+      "二つ見つけました",
+      "ノートに絵をかきました",
+      "大切に持ち帰りました"
+    ]
+  },
+  {
+    "id": "g2-ja-313",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "ゆうたは、公園で花を見つけました。よく見たあと、大切に持ち帰りました。\nゆうたはどこで花を見つけましたか。",
+    "answer": "公園",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "家の庭",
+      "校庭",
+      "図書館",
+      "公園"
+    ]
+  },
+  {
+    "id": "g2-ja-314",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "みきは、公園で花を見つけました。よく見たあと、大切に持ち帰りました。\nみきは何を見つけましたか。",
+    "answer": "花",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "小さな石",
+      "黄色い葉",
+      "赤いボール",
+      "花"
+    ]
+  },
+  {
+    "id": "g2-ja-315",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "けんたは、図書館で花を見つけました。よく見たあと、大切に持ち帰りました。\n見つけたあと、何をしましたか。",
+    "answer": "大切に持ち帰りました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "ノートに絵をかきました",
+      "水をやりました",
+      "二つ見つけました",
+      "大切に持ち帰りました"
+    ]
+  },
+  {
+    "id": "g2-ja-316",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "さきは、図書館で動物の本を見つけました。よく見たあと、大切に持ち帰りました。\nさきはどこで動物の本を見つけましたか。",
+    "answer": "図書館",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "家の庭",
+      "川べり",
+      "図書館",
+      "校庭"
+    ]
+  },
+  {
+    "id": "g2-ja-317",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "はるは、校庭で動物の本を見つけました。よく見たあと、大切に持ち帰りました。\nはるは何を見つけましたか。",
+    "answer": "動物の本",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "黄色い葉",
+      "赤いボール",
+      "小さな石",
+      "動物の本"
+    ]
+  },
+  {
+    "id": "g2-ja-318",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "りなは、校庭で動物の本を見つけました。よく見たあと、友だちに見せました。\n見つけたあと、何をしましたか。",
+    "answer": "友だちに見せました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "大切に持ち帰りました",
+      "友だちに見せました",
+      "水をやりました",
+      "二つ見つけました"
+    ]
+  },
+  {
+    "id": "g2-ja-319",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "そうたは、家の庭で赤いボールを見つけました。よく見たあと、友だちに見せました。\nそうたはどこで赤いボールを見つけましたか。",
+    "answer": "家の庭",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "川べり",
+      "公園",
+      "家の庭",
+      "校庭"
+    ]
+  },
+  {
+    "id": "g2-ja-320",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "あおいは、家の庭で赤いボールを見つけました。よく見たあと、友だちに見せました。\nあおいは何を見つけましたか。",
+    "answer": "赤いボール",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "動物の本",
+      "花",
+      "黄色い葉",
+      "赤いボール"
+    ]
+  },
+  {
+    "id": "g2-ja-321",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "なおは、川べりで赤いボールを見つけました。よく見たあと、友だちに見せました。\n見つけたあと、何をしましたか。",
+    "answer": "友だちに見せました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "二つ見つけました",
+      "ノートに絵をかきました",
+      "友だちに見せました",
+      "水をやりました"
+    ]
+  },
+  {
+    "id": "g2-ja-322",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "えみは、川べりで小さな石を見つけました。よく見たあと、友だちに見せました。\nえみはどこで小さな石を見つけましたか。",
+    "answer": "川べり",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "図書館",
+      "家の庭",
+      "校庭",
+      "川べり"
+    ]
+  },
+  {
+    "id": "g2-ja-323",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "ゆうたは、公園で小さな石を見つけました。よく見たあと、ノートに絵をかきました。\nゆうたは何を見つけましたか。",
+    "answer": "小さな石",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "小さな石",
+      "黄色い葉",
+      "花",
+      "動物の本"
+    ]
+  },
+  {
+    "id": "g2-ja-324",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "みきは、公園で小さな石を見つけました。よく見たあと、ノートに絵をかきました。\n見つけたあと、何をしましたか。",
+    "answer": "ノートに絵をかきました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "水をやりました",
+      "ノートに絵をかきました",
+      "二つ見つけました",
+      "大切に持ち帰りました"
+    ]
+  },
+  {
+    "id": "g2-ja-325",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "けんたは、図書館で黄色い葉を見つけました。よく見たあと、ノートに絵をかきました。\nけんたはどこで黄色い葉を見つけましたか。",
+    "answer": "図書館",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "図書館",
+      "家の庭",
+      "公園",
+      "校庭"
+    ]
+  },
+  {
+    "id": "g2-ja-326",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "さきは、図書館で黄色い葉を見つけました。よく見たあと、ノートに絵をかきました。\nさきは何を見つけましたか。",
+    "answer": "黄色い葉",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "小さな石",
+      "黄色い葉",
+      "動物の本",
+      "花"
+    ]
+  },
+  {
+    "id": "g2-ja-327",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "はるは、校庭で黄色い葉を見つけました。よく見たあと、ノートに絵をかきました。\n見つけたあと、何をしましたか。",
+    "answer": "ノートに絵をかきました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "水をやりました",
+      "大切に持ち帰りました",
+      "ノートに絵をかきました",
+      "友だちに見せました"
+    ]
+  },
+  {
+    "id": "g2-ja-328",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "りなは、校庭で花を見つけました。よく見たあと、水をやりました。\nりなはどこで花を見つけましたか。",
+    "answer": "校庭",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "公園",
+      "川べり",
+      "校庭",
+      "図書館"
+    ]
+  },
+  {
+    "id": "g2-ja-329",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "そうたは、家の庭で花を見つけました。よく見たあと、水をやりました。\nそうたは何を見つけましたか。",
+    "answer": "花",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "小さな石",
+      "黄色い葉",
+      "赤いボール",
+      "花"
+    ]
+  },
+  {
+    "id": "g2-ja-330",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "あおいは、家の庭で花を見つけました。よく見たあと、水をやりました。\n見つけたあと、何をしましたか。",
+    "answer": "水をやりました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "大切に持ち帰りました",
+      "水をやりました",
+      "友だちに見せました",
+      "ノートに絵をかきました"
+    ]
+  },
+  {
+    "id": "g2-ja-331",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "なおは、川べりで動物の本を見つけました。よく見たあと、水をやりました。\nなおはどこで動物の本を見つけましたか。",
+    "answer": "川べり",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "公園",
+      "校庭",
+      "川べり",
+      "家の庭"
+    ]
+  },
+  {
+    "id": "g2-ja-332",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "えみは、川べりで動物の本を見つけました。よく見たあと、水をやりました。\nえみは何を見つけましたか。",
+    "answer": "動物の本",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "花",
+      "小さな石",
+      "動物の本",
+      "赤いボール"
+    ]
+  },
+  {
+    "id": "g2-ja-333",
+    "grade": 2,
+    "subject": "japanese",
+    "unit": "短い文を読む",
+    "question": "ゆうたは、公園で動物の本を見つけました。よく見たあと、二つ見つけました。\n見つけたあと、何をしましたか。",
+    "answer": "二つ見つけました",
+    "explanation": "文の中に書いてあることをそのまま確かめます。",
+    "type": "choice",
+    "choices": [
+      "大切に持ち帰りました",
+      "二つ見つけました",
+      "ノートに絵をかきました",
+      "水をやりました"
     ]
   }
 ]

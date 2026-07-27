@@ -21,7 +21,7 @@
 <section id="dashboardView" class="view">
   <button class="back" data-back="home">← 学年を選び直す</button>
   <div class="dash-head"><div><p class="kicker" id="gradeLabel"></p><h2>今日はどれにする？</h2></div><div class="goal-ring"><strong id="overallPct">0%</strong><span>全体</span></div></div>
-  <button id="continueBtn" class="continue-card"><span>▶</span><div><small>おすすめ</small><strong>続きから5問</strong><em id="continueLabel">未回答問題から出題</em></div></button>
+  <button id="continueBtn" class="continue-card"><span>▶</span><div><small>おすすめ</small><strong>続きから15問</strong><em id="continueLabel">未回答問題から出題</em></div></button>
   <div class="subject-grid">
     <button class="subject-card japanese" data-subject="japanese"><span class="subject-icon">📖</span><b>国語</b><em id="jpText">0 / 333問</em><div><i id="jpBar"></i></div></button>
     <button class="subject-card math" data-subject="math"><span class="subject-icon">🧮</span><b>算数</b><em id="mathText">0 / 333問</em><div><i id="mathBar"></i></div></button>
@@ -33,7 +33,7 @@
   <div class="quiz-nav"><button class="back" data-back="dashboard">← やめる</button><span id="quizProgressText">1 / 5</span></div><div class="quiz-progress"><i id="quizProgressBar"></i></div>
   <article class="question-card"><div class="meta"><span id="subjectPill">算数</span><span id="unitText"></span></div><h2 id="questionText"></h2><div id="answerArea" class="answer-area"></div><button id="checkBtn" class="primary">答え合わせ</button><div id="feedback" class="feedback" hidden><h3 id="feedbackTitle"></h3><p id="answerText"></p><div class="explain"><b>ポイント</b><p id="explanation"></p></div><button id="nextBtn" class="primary">次の問題へ</button></div></article>
 </section>
-<section id="finishView" class="view"><div class="finish-card"><div class="big-emoji">🎉</div><p class="kicker">チャレンジ完了</p><h2 id="finishTitle">5問おわったよ！</h2><div class="score"><strong id="finishScore">5</strong><span>/ 5問正解</span></div><p id="finishMessage"></p><button id="finishAgain" class="primary">同じ教科をもう5問</button><button id="finishDash" class="secondary">教科選択へ</button></div></section>
+<section id="finishView" class="view"><div class="finish-card"><div class="big-emoji">🎉</div><p class="kicker">チャレンジ完了</p><h2 id="finishTitle">15問おわったよ！</h2><div class="score"><strong id="finishScore">15</strong><span id="finishTotal">/ 15問正解</span></div><p id="finishMessage"></p><button id="finishAgain" class="primary">次の15問へ</button><button id="finishDash" class="secondary">教科選択へ</button></div></section>
 <section id="reviewView" class="view"><button class="back" data-back="dashboard">← 教科選択へ</button><div class="section-head"><p class="kicker">週末に親子で確認</p><h2>間違い復習</h2></div><div id="reviewSummary" class="summary"></div><div id="reviewList" class="review-list"></div></section>
 <section id="badgesView" class="view"><button class="back" data-back="dashboard">← 教科選択へ</button><div class="section-head"><p class="kicker">集めたごほうび</p><h2>チャレンジバッジ</h2></div><div id="badgeGrid" class="badge-grid"></div></section>
 <section id="parentView" class="view"><button class="back" data-back="home">← ホームへ</button><div class="section-head"><p class="kicker">保護者用</p><h2>学習レポート</h2></div><div id="parentStats" class="parent-stats"></div><div class="parent-actions"><button id="exportBtn" class="secondary">記録をバックアップ</button><label class="secondary file-label">バックアップを読み込む<input id="importInput" type="file" accept="application/json"></label><button id="resetBtn" class="danger">学習記録をリセット</button></div><p class="note">学習記録は、この端末のSafari内に保存されます。定期的なバックアップがおすすめです。</p></section>

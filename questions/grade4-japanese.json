@@ -3,215 +3,5308 @@
     "id": "g4-ja-001",
     "grade": 4,
     "subject": "japanese",
-    "unit": "漢字",
-    "question": "「努力をつづける」の「努力」の読みは？",
+    "unit": "漢字の読み",
+    "question": "「努力」の読みはどれ？",
     "answer": "どりょく",
-    "explanation": "「努」はど、「力」はりょくと読みます。",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
     "type": "choice",
     "choices": [
-      "どりき",
+      "きょうりょく",
       "どりょく",
-      "つとりょく"
+      "いけん",
+      "けんこう"
     ]
   },
   {
     "id": "g4-ja-002",
     "grade": 4,
     "subject": "japanese",
-    "unit": "漢字",
-    "question": "「けっか」を漢字で書きましょう。",
-    "answer": "結果",
-    "explanation": "「結ぶ」の結と「果たす」の果です。",
-    "type": "text"
+    "unit": "漢字の読み",
+    "question": "「希望」の読みはどれ？",
+    "answer": "きぼう",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "きせつ",
+      "おんどく",
+      "きぼう",
+      "はっぴょう"
+    ]
   },
   {
     "id": "g4-ja-003",
     "grade": 4,
     "subject": "japanese",
-    "unit": "漢字",
-    "question": "「きぼう」を漢字で書きましょう。",
-    "answer": "希望",
-    "explanation": "希と望を使います。",
-    "type": "text"
+    "unit": "漢字の読み",
+    "question": "「季節」の読みはどれ？",
+    "answer": "きせつ",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "とうじょうじんぶつ",
+      "りよう",
+      "きせつ",
+      "くふう"
+    ]
   },
   {
     "id": "g4-ja-004",
     "grade": 4,
     "subject": "japanese",
-    "unit": "国語辞典",
-    "question": "国語辞典で「花火」は「花」と「火」のどちらを先に見ますか。",
-    "answer": "花",
-    "explanation": "最初の文字から順に調べます。",
+    "unit": "漢字の読み",
+    "question": "「協力」の読みはどれ？",
+    "answer": "きょうりょく",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
     "type": "choice",
     "choices": [
-      "花",
-      "火",
-      "どちらでもよい"
+      "りゆう",
+      "かんさつ",
+      "きょうりょく",
+      "いけん"
     ]
   },
   {
     "id": "g4-ja-005",
     "grade": 4,
     "subject": "japanese",
-    "unit": "文法",
-    "question": "「大きな犬が、ゆっくり歩く。」主語は？",
-    "answer": "大きな犬が",
-    "explanation": "「何が」にあたる部分が主語です。",
+    "unit": "漢字の読み",
+    "question": "「観察」の読みはどれ？",
+    "answer": "かんさつ",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
     "type": "choice",
     "choices": [
-      "大きな犬が",
-      "ゆっくり",
-      "歩く"
+      "おんどく",
+      "ばめん",
+      "かんさつ",
+      "つたえる"
     ]
   },
   {
     "id": "g4-ja-006",
     "grade": 4,
     "subject": "japanese",
-    "unit": "文法",
-    "question": "同じ文の述語は？",
-    "answer": "歩く",
-    "explanation": "主語がどうするかを表すのが述語です。",
+    "unit": "漢字の読み",
+    "question": "「結果」の読みはどれ？",
+    "answer": "けっか",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
     "type": "choice",
     "choices": [
-      "大きな犬が",
-      "ゆっくり",
-      "歩く"
+      "どりょく",
+      "おんどく",
+      "りかい",
+      "けっか"
     ]
   },
   {
     "id": "g4-ja-007",
     "grade": 4,
     "subject": "japanese",
-    "unit": "修飾語",
-    "question": "「青い空が広がる。」空をくわしくする言葉は？",
-    "answer": "青い",
-    "explanation": "「青い」が空の様子を説明しています。",
+    "unit": "漢字の読み",
+    "question": "「必要」の読みはどれ？",
+    "answer": "ひつよう",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
     "type": "choice",
     "choices": [
-      "青い",
-      "空が",
-      "広がる"
+      "へんか",
+      "ひつよう",
+      "くふう",
+      "きょうりょく"
     ]
   },
   {
     "id": "g4-ja-008",
     "grade": 4,
     "subject": "japanese",
-    "unit": "接続語",
-    "question": "「雨が降った。（　）、試合は中止になった。」に合う言葉は？",
-    "answer": "そのため",
-    "explanation": "前の内容が原因、後が結果です。",
+    "unit": "漢字の読み",
+    "question": "「情報」の読みはどれ？",
+    "answer": "じょうほう",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
     "type": "choice",
     "choices": [
-      "しかし",
-      "そのため",
-      "たとえば"
+      "くふう",
+      "みだし",
+      "じょうほう",
+      "けっか"
     ]
   },
   {
     "id": "g4-ja-009",
     "grade": 4,
     "subject": "japanese",
-    "unit": "読解",
-    "question": "「健太は早起きしたので、電車に間に合った。」間に合った理由は？",
-    "answer": "早起きしたから",
-    "explanation": "「ので」の前が理由です。",
+    "unit": "漢字の読み",
+    "question": "「新聞」の読みはどれ？",
+    "answer": "しんぶん",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
     "type": "choice",
     "choices": [
-      "電車が遅れたから",
-      "早起きしたから",
-      "走らなかったから"
+      "しょうかい",
+      "かだい",
+      "しんぶん",
+      "ようてん"
     ]
   },
   {
     "id": "g4-ja-010",
     "grade": 4,
     "subject": "japanese",
-    "unit": "要約",
-    "question": "文章の大事な内容を短くまとめることを何といいますか。",
-    "answer": "要約",
-    "explanation": "中心となる内容を短くまとめるのが要約です。",
+    "unit": "漢字の読み",
+    "question": "「見出し」の読みはどれ？",
+    "answer": "みだし",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
     "type": "choice",
     "choices": [
-      "要約",
-      "感想",
-      "引用"
+      "とうじょうじんぶつ",
+      "どくしょ",
+      "みだし",
+      "りかい"
     ]
   },
   {
     "id": "g4-ja-011",
     "grade": 4,
     "subject": "japanese",
-    "unit": "新聞",
-    "question": "新聞の一番大きな見出しの役目は？",
-    "answer": "最も大切な内容を伝える",
-    "explanation": "見出しは記事の内容を短く伝えます。",
+    "unit": "漢字の読み",
+    "question": "「説明」の読みはどれ？",
+    "answer": "せつめい",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
     "type": "choice",
     "choices": [
-      "文章を長くする",
-      "最も大切な内容を伝える",
-      "写真をかくす"
+      "だんらく",
+      "しゅご",
+      "いんしょう",
+      "せつめい"
     ]
   },
   {
     "id": "g4-ja-012",
     "grade": 4,
     "subject": "japanese",
-    "unit": "新聞",
-    "question": "取材で聞いた言葉をそのまま使うときに付ける記号は？",
-    "answer": "かぎかっこ",
-    "explanation": "会話や引用には「」を使います。",
+    "unit": "漢字の読み",
+    "question": "「記録」の読みはどれ？",
+    "answer": "きろく",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
     "type": "choice",
     "choices": [
-      "丸かっこ",
-      "かぎかっこ",
-      "二重線"
+      "はっぴょう",
+      "きせつ",
+      "やくそく",
+      "きろく"
     ]
   },
   {
     "id": "g4-ja-013",
     "grade": 4,
     "subject": "japanese",
-    "unit": "ローマ字",
-    "question": "「東京」をローマ字で書くと？",
-    "answer": "Tokyo",
-    "explanation": "一般的には Tokyo と書きます。",
+    "unit": "漢字の読み",
+    "question": "「植物」の読みはどれ？",
+    "answer": "しょくぶつ",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
     "type": "choice",
     "choices": [
-      "Tokyo",
-      "Toukyouu",
-      "Tokioo"
+      "はんたい",
+      "しょくぶつ",
+      "げんいん",
+      "もくてき"
     ]
   },
   {
     "id": "g4-ja-014",
     "grade": 4,
     "subject": "japanese",
-    "unit": "慣用句",
-    "question": "「顔が広い」はどんな意味？",
-    "answer": "知り合いが多い",
-    "explanation": "顔の大きさではなく、人付き合いが広い意味です。",
+    "unit": "漢字の読み",
+    "question": "「成長」の読みはどれ？",
+    "answer": "せいちょう",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
     "type": "choice",
     "choices": [
-      "顔が大きい",
-      "知り合いが多い",
-      "よく笑う"
+      "せいちょう",
+      "ひつよう",
+      "きぼう",
+      "どりょく"
     ]
   },
   {
     "id": "g4-ja-015",
     "grade": 4,
     "subject": "japanese",
-    "unit": "送り仮名",
-    "question": "「明るい」の送り仮名は？",
-    "answer": "るい",
-    "explanation": "漢字「明」の後に「るい」を送ります。",
+    "unit": "漢字の読み",
+    "question": "「利用」の読みはどれ？",
+    "answer": "りよう",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
     "type": "choice",
     "choices": [
-      "い",
-      "るい",
-      "かるい"
+      "とうじょうじんぶつ",
+      "つたえる",
+      "りかい",
+      "りよう"
+    ]
+  },
+  {
+    "id": "g4-ja-016",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「紹介」の読みはどれ？",
+    "answer": "しょうかい",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "げんいん",
+      "ほうほう",
+      "しょうかい",
+      "りゆう"
+    ]
+  },
+  {
+    "id": "g4-ja-017",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「内容」の読みはどれ？",
+    "answer": "ないよう",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "しゅご",
+      "みだし",
+      "ないよう",
+      "しらべる"
+    ]
+  },
+  {
+    "id": "g4-ja-018",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「伝える」の読みはどれ？",
+    "answer": "つたえる",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "ようてん",
+      "さくしゃ",
+      "つたえる",
+      "りゆう"
+    ]
+  },
+  {
+    "id": "g4-ja-019",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「集める」の読みはどれ？",
+    "answer": "あつめる",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "せつめい",
+      "じゅつご",
+      "あつめる",
+      "りゆう"
+    ]
+  },
+  {
+    "id": "g4-ja-020",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「選ぶ」の読みはどれ？",
+    "answer": "えらぶ",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "しぜん",
+      "えらぶ",
+      "けんこう",
+      "へんか"
+    ]
+  },
+  {
+    "id": "g4-ja-021",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「調べる」の読みはどれ？",
+    "answer": "しらべる",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "きょうりょく",
+      "しらべる",
+      "かだい",
+      "いんしょう"
+    ]
+  },
+  {
+    "id": "g4-ja-022",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「比べる」の読みはどれ？",
+    "answer": "くらべる",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "せいちょう",
+      "くらべる",
+      "じしょ",
+      "はんたい"
+    ]
+  },
+  {
+    "id": "g4-ja-023",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「続ける」の読みはどれ？",
+    "answer": "つづける",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "きろく",
+      "つづける",
+      "はんたい",
+      "しゅうしょくご"
+    ]
+  },
+  {
+    "id": "g4-ja-024",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「変化」の読みはどれ？",
+    "answer": "へんか",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "きろく",
+      "きぼう",
+      "くふう",
+      "へんか"
+    ]
+  },
+  {
+    "id": "g4-ja-025",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「自然」の読みはどれ？",
+    "answer": "しぜん",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "つたえる",
+      "ようてん",
+      "きぼう",
+      "しぜん"
+    ]
+  },
+  {
+    "id": "g4-ja-026",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「景色」の読みはどれ？",
+    "answer": "けしき",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "げんいん",
+      "けしき",
+      "はっぴょう",
+      "とくしょく"
+    ]
+  },
+  {
+    "id": "g4-ja-027",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「健康」の読みはどれ？",
+    "answer": "けんこう",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "ばめん",
+      "やくそく",
+      "けんこう",
+      "だんらく"
+    ]
+  },
+  {
+    "id": "g4-ja-028",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「安全」の読みはどれ？",
+    "answer": "あんぜん",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "あんぜん",
+      "じゅつご",
+      "きぼう",
+      "しゅうしょくご"
+    ]
+  },
+  {
+    "id": "g4-ja-029",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「約束」の読みはどれ？",
+    "answer": "やくそく",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "もくてき",
+      "ほうほう",
+      "やくそく",
+      "じゅくご"
+    ]
+  },
+  {
+    "id": "g4-ja-030",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「反対」の読みはどれ？",
+    "answer": "はんたい",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "しんぶん",
+      "じょうほう",
+      "はんたい",
+      "しゅご"
+    ]
+  },
+  {
+    "id": "g4-ja-031",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「賛成」の読みはどれ？",
+    "answer": "さんせい",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "きぼう",
+      "さんせい",
+      "ぶんしょう",
+      "はんたい"
+    ]
+  },
+  {
+    "id": "g4-ja-032",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「理由」の読みはどれ？",
+    "answer": "りゆう",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "じしょ",
+      "りゆう",
+      "じゅつご",
+      "けんこう"
+    ]
+  },
+  {
+    "id": "g4-ja-033",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「目的」の読みはどれ？",
+    "answer": "もくてき",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "けしき",
+      "じしょ",
+      "もくてき",
+      "かだい"
+    ]
+  },
+  {
+    "id": "g4-ja-034",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「方法」の読みはどれ？",
+    "answer": "ほうほう",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "けんこう",
+      "ほうほう",
+      "だんらく",
+      "やくそく"
+    ]
+  },
+  {
+    "id": "g4-ja-035",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「課題」の読みはどれ？",
+    "answer": "かだい",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "えらぶ",
+      "かだい",
+      "さくしゃ",
+      "しゅうしょくご"
+    ]
+  },
+  {
+    "id": "g4-ja-036",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「意見」の読みはどれ？",
+    "answer": "いけん",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "りゆう",
+      "せつめい",
+      "きせつ",
+      "いけん"
+    ]
+  },
+  {
+    "id": "g4-ja-037",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「発表」の読みはどれ？",
+    "answer": "はっぴょう",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "へんか",
+      "ひょうげん",
+      "せいちょう",
+      "はっぴょう"
+    ]
+  },
+  {
+    "id": "g4-ja-038",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「文章」の読みはどれ？",
+    "answer": "ぶんしょう",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "ぶんしょう",
+      "せつぞくご",
+      "ばめん",
+      "みだし"
+    ]
+  },
+  {
+    "id": "g4-ja-039",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「段落」の読みはどれ？",
+    "answer": "だんらく",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "じしょ",
+      "えらぶ",
+      "げんいん",
+      "だんらく"
+    ]
+  },
+  {
+    "id": "g4-ja-040",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「要点」の読みはどれ？",
+    "answer": "ようてん",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "しらべる",
+      "へんか",
+      "しょくぶつ",
+      "ようてん"
+    ]
+  },
+  {
+    "id": "g4-ja-041",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「主語」の読みはどれ？",
+    "answer": "しゅご",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "しゅご",
+      "ようてん",
+      "きせつ",
+      "しょくぶつ"
+    ]
+  },
+  {
+    "id": "g4-ja-042",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「述語」の読みはどれ？",
+    "answer": "じゅつご",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "どくしょ",
+      "じゅつご",
+      "りゆう",
+      "ばめん"
+    ]
+  },
+  {
+    "id": "g4-ja-043",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「修飾語」の読みはどれ？",
+    "answer": "しゅうしょくご",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "しゅうしょくご",
+      "けしき",
+      "つづける",
+      "かんじ"
+    ]
+  },
+  {
+    "id": "g4-ja-044",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「接続語」の読みはどれ？",
+    "answer": "せつぞくご",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "しらべる",
+      "りよう",
+      "せつぞくご",
+      "きせつ"
+    ]
+  },
+  {
+    "id": "g4-ja-045",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「辞書」の読みはどれ？",
+    "answer": "じしょ",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "みだし",
+      "やくそく",
+      "じしょ",
+      "せつめい"
+    ]
+  },
+  {
+    "id": "g4-ja-046",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「漢字」の読みはどれ？",
+    "answer": "かんじ",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "かんじ",
+      "だんらく",
+      "しゅうしょくご",
+      "くふう"
+    ]
+  },
+  {
+    "id": "g4-ja-047",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「熟語」の読みはどれ？",
+    "answer": "じゅくご",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "しんぶん",
+      "しょくぶつ",
+      "じゅくご",
+      "かだい"
+    ]
+  },
+  {
+    "id": "g4-ja-048",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「音読」の読みはどれ？",
+    "answer": "おんどく",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "きせつ",
+      "しぜん",
+      "おんどく",
+      "じゅつご"
+    ]
+  },
+  {
+    "id": "g4-ja-049",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「読書」の読みはどれ？",
+    "answer": "どくしょ",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "きぼう",
+      "かだい",
+      "どくしょ",
+      "しゅご"
+    ]
+  },
+  {
+    "id": "g4-ja-050",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「作品」の読みはどれ？",
+    "answer": "さくひん",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "しょうかい",
+      "つたえる",
+      "さくひん",
+      "しらべる"
+    ]
+  },
+  {
+    "id": "g4-ja-051",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「作者」の読みはどれ？",
+    "answer": "さくしゃ",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "しらべる",
+      "きろく",
+      "しゅうしょくご",
+      "さくしゃ"
+    ]
+  },
+  {
+    "id": "g4-ja-052",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「登場人物」の読みはどれ？",
+    "answer": "とうじょうじんぶつ",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "しょうかい",
+      "かだい",
+      "とうじょうじんぶつ",
+      "つづける"
+    ]
+  },
+  {
+    "id": "g4-ja-053",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「場面」の読みはどれ？",
+    "answer": "ばめん",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "しんぶん",
+      "ようてん",
+      "ばめん",
+      "げんいん"
+    ]
+  },
+  {
+    "id": "g4-ja-054",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「気持ち」の読みはどれ？",
+    "answer": "きもち",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "きろく",
+      "きもち",
+      "もくてき",
+      "ばめん"
+    ]
+  },
+  {
+    "id": "g4-ja-055",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「原因」の読みはどれ？",
+    "answer": "げんいん",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "きろく",
+      "りよう",
+      "げんいん",
+      "くふう"
+    ]
+  },
+  {
+    "id": "g4-ja-056",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「工夫」の読みはどれ？",
+    "answer": "くふう",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "しゅご",
+      "かんじ",
+      "くふう",
+      "せつぞくご"
+    ]
+  },
+  {
+    "id": "g4-ja-057",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「特色」の読みはどれ？",
+    "answer": "とくしょく",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "もくてき",
+      "とくしょく",
+      "きろく",
+      "どくしょ"
+    ]
+  },
+  {
+    "id": "g4-ja-058",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「印象」の読みはどれ？",
+    "answer": "いんしょう",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "いんしょう",
+      "けんこう",
+      "やくそく",
+      "はんたい"
+    ]
+  },
+  {
+    "id": "g4-ja-059",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「理解」の読みはどれ？",
+    "answer": "りかい",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "みだし",
+      "だんらく",
+      "ひつよう",
+      "りかい"
+    ]
+  },
+  {
+    "id": "g4-ja-060",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "漢字の読み",
+    "question": "「表現」の読みはどれ？",
+    "answer": "ひょうげん",
+    "explanation": "漢字の読みを文の中でも使えるように確かめます。",
+    "type": "choice",
+    "choices": [
+      "ひょうげん",
+      "しゅご",
+      "しゅうしょくご",
+      "あつめる"
+    ]
+  },
+  {
+    "id": "g4-ja-061",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "目標に向かって（　）する。〔例1〕",
+    "answer": "努力",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "賛成",
+      "努力",
+      "健康",
+      "音読"
+    ]
+  },
+  {
+    "id": "g4-ja-062",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "将来への（　）を持つ。〔例1〕",
+    "answer": "希望",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "登場人物",
+      "希望",
+      "内容",
+      "特色"
+    ]
+  },
+  {
+    "id": "g4-ja-063",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "四人で（　）して作業する。〔例1〕",
+    "answer": "協力",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "協力",
+      "段落",
+      "安全",
+      "希望"
+    ]
+  },
+  {
+    "id": "g4-ja-064",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "植物のようすを（　）する。〔例1〕",
+    "answer": "観察",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "発表",
+      "観察",
+      "季節",
+      "作者"
+    ]
+  },
+  {
+    "id": "g4-ja-065",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "実験の（　）を記録する。〔例1〕",
+    "answer": "結果",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "自然",
+      "結果",
+      "作品",
+      "理解"
+    ]
+  },
+  {
+    "id": "g4-ja-066",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "必要な（　）を集める。〔例1〕",
+    "answer": "情報",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "情報",
+      "反対",
+      "発表",
+      "内容"
+    ]
+  },
+  {
+    "id": "g4-ja-067",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "学級（　）を作る。〔例1〕",
+    "answer": "新聞",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "新聞",
+      "紹介",
+      "意見",
+      "植物"
+    ]
+  },
+  {
+    "id": "g4-ja-068",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "記事に短い（　）をつける。〔例1〕",
+    "answer": "見出し",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "結果",
+      "成長",
+      "作品",
+      "見出し"
+    ]
+  },
+  {
+    "id": "g4-ja-069",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "写真に（　）をつける。〔例1〕",
+    "answer": "説明",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "安全",
+      "説明",
+      "接続語",
+      "特色"
+    ]
+  },
+  {
+    "id": "g4-ja-070",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "毎日の変化を（　）する。〔例1〕",
+    "answer": "記録",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "記録",
+      "接続語",
+      "作品",
+      "伝える"
+    ]
+  },
+  {
+    "id": "g4-ja-071",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "図書館を（　）する。〔例1〕",
+    "answer": "利用",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "要点",
+      "接続語",
+      "利用",
+      "目的"
+    ]
+  },
+  {
+    "id": "g4-ja-072",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "おすすめの本を（　）する。〔例1〕",
+    "answer": "紹介",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "意見",
+      "続ける",
+      "努力",
+      "紹介"
+    ]
+  },
+  {
+    "id": "g4-ja-073",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "伝えたい（　）をまとめる。〔例1〕",
+    "answer": "内容",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "特色",
+      "読書",
+      "伝える",
+      "内容"
+    ]
+  },
+  {
+    "id": "g4-ja-074",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "二つの資料を（　）。〔例1〕",
+    "answer": "比べる",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "成長",
+      "見出し",
+      "気持ち",
+      "比べる"
+    ]
+  },
+  {
+    "id": "g4-ja-075",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "分からない語句を（　）。〔例1〕",
+    "answer": "調べる",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "課題",
+      "調べる",
+      "季節",
+      "紹介"
+    ]
+  },
+  {
+    "id": "g4-ja-076",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "自分の（　）を理由とともに書く。〔例1〕",
+    "answer": "意見",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "目的",
+      "協力",
+      "意見",
+      "希望"
+    ]
+  },
+  {
+    "id": "g4-ja-077",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "調べたことを（　）する。〔例1〕",
+    "answer": "発表",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "比べる",
+      "新聞",
+      "協力",
+      "発表"
+    ]
+  },
+  {
+    "id": "g4-ja-078",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "文章をいくつかの（　）に分ける。〔例1〕",
+    "answer": "段落",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "段落",
+      "辞書",
+      "課題",
+      "選ぶ"
+    ]
+  },
+  {
+    "id": "g4-ja-079",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "文章の大切な点を（　）という。〔例1〕",
+    "answer": "要点",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "方法",
+      "景色",
+      "植物",
+      "要点"
+    ]
+  },
+  {
+    "id": "g4-ja-080",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "だれが・何がに当たる部分を（　）という。〔例1〕",
+    "answer": "主語",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "熟語",
+      "主語",
+      "約束",
+      "修飾語"
+    ]
+  },
+  {
+    "id": "g4-ja-081",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "目標に向かって（　）する。〔例2〕",
+    "answer": "努力",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "気持ち",
+      "読書",
+      "努力",
+      "希望"
+    ]
+  },
+  {
+    "id": "g4-ja-082",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "将来への（　）を持つ。〔例2〕",
+    "answer": "希望",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "自然",
+      "印象",
+      "希望",
+      "要点"
+    ]
+  },
+  {
+    "id": "g4-ja-083",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "四人で（　）して作業する。〔例2〕",
+    "answer": "協力",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "努力",
+      "印象",
+      "協力",
+      "接続語"
+    ]
+  },
+  {
+    "id": "g4-ja-084",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "植物のようすを（　）する。〔例2〕",
+    "answer": "観察",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "観察",
+      "原因",
+      "内容",
+      "述語"
+    ]
+  },
+  {
+    "id": "g4-ja-085",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "実験の（　）を記録する。〔例2〕",
+    "answer": "結果",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "結果",
+      "自然",
+      "理解",
+      "協力"
+    ]
+  },
+  {
+    "id": "g4-ja-086",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "必要な（　）を集める。〔例2〕",
+    "answer": "情報",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "紹介",
+      "情報",
+      "説明",
+      "伝える"
+    ]
+  },
+  {
+    "id": "g4-ja-087",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "学級（　）を作る。〔例2〕",
+    "answer": "新聞",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "新聞",
+      "協力",
+      "利用",
+      "安全"
+    ]
+  },
+  {
+    "id": "g4-ja-088",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "記事に短い（　）をつける。〔例2〕",
+    "answer": "見出し",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "意見",
+      "段落",
+      "必要",
+      "見出し"
+    ]
+  },
+  {
+    "id": "g4-ja-089",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "写真に（　）をつける。〔例2〕",
+    "answer": "説明",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "修飾語",
+      "成長",
+      "努力",
+      "説明"
+    ]
+  },
+  {
+    "id": "g4-ja-090",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "毎日の変化を（　）する。〔例2〕",
+    "answer": "記録",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "熟語",
+      "健康",
+      "記録",
+      "読書"
+    ]
+  },
+  {
+    "id": "g4-ja-091",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "図書館を（　）する。〔例2〕",
+    "answer": "利用",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "辞書",
+      "読書",
+      "利用",
+      "作品"
+    ]
+  },
+  {
+    "id": "g4-ja-092",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "おすすめの本を（　）する。〔例2〕",
+    "answer": "紹介",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "紹介",
+      "説明",
+      "意見",
+      "作品"
+    ]
+  },
+  {
+    "id": "g4-ja-093",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "伝えたい（　）をまとめる。〔例2〕",
+    "answer": "内容",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "反対",
+      "選ぶ",
+      "内容",
+      "努力"
+    ]
+  },
+  {
+    "id": "g4-ja-094",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "二つの資料を（　）。〔例2〕",
+    "answer": "比べる",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "協力",
+      "新聞",
+      "比べる",
+      "熟語"
+    ]
+  },
+  {
+    "id": "g4-ja-095",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "分からない語句を（　）。〔例2〕",
+    "answer": "調べる",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "調べる",
+      "利用",
+      "植物",
+      "成長"
+    ]
+  },
+  {
+    "id": "g4-ja-096",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "自分の（　）を理由とともに書く。〔例2〕",
+    "answer": "意見",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "観察",
+      "調べる",
+      "意見",
+      "読書"
+    ]
+  },
+  {
+    "id": "g4-ja-097",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "調べたことを（　）する。〔例2〕",
+    "answer": "発表",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "発表",
+      "修飾語",
+      "希望",
+      "理由"
+    ]
+  },
+  {
+    "id": "g4-ja-098",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "文章をいくつかの（　）に分ける。〔例2〕",
+    "answer": "段落",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "段落",
+      "目的",
+      "紹介",
+      "発表"
+    ]
+  },
+  {
+    "id": "g4-ja-099",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "文章の大切な点を（　）という。〔例2〕",
+    "answer": "要点",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "要点",
+      "自然",
+      "選ぶ",
+      "目的"
+    ]
+  },
+  {
+    "id": "g4-ja-100",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "だれが・何がに当たる部分を（　）という。〔例2〕",
+    "answer": "主語",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "課題",
+      "約束",
+      "主語",
+      "文章"
+    ]
+  },
+  {
+    "id": "g4-ja-101",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "目標に向かって（　）する。〔例3〕",
+    "answer": "努力",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "努力",
+      "課題",
+      "内容",
+      "選ぶ"
+    ]
+  },
+  {
+    "id": "g4-ja-102",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "将来への（　）を持つ。〔例3〕",
+    "answer": "希望",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "成長",
+      "発表",
+      "意見",
+      "希望"
+    ]
+  },
+  {
+    "id": "g4-ja-103",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "四人で（　）して作業する。〔例3〕",
+    "answer": "協力",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "協力",
+      "登場人物",
+      "文章",
+      "選ぶ"
+    ]
+  },
+  {
+    "id": "g4-ja-104",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "植物のようすを（　）する。〔例3〕",
+    "answer": "観察",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "説明",
+      "比べる",
+      "観察",
+      "景色"
+    ]
+  },
+  {
+    "id": "g4-ja-105",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "実験の（　）を記録する。〔例3〕",
+    "answer": "結果",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "気持ち",
+      "集める",
+      "続ける",
+      "結果"
+    ]
+  },
+  {
+    "id": "g4-ja-106",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "必要な（　）を集める。〔例3〕",
+    "answer": "情報",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "情報",
+      "自然",
+      "段落",
+      "必要"
+    ]
+  },
+  {
+    "id": "g4-ja-107",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "学級（　）を作る。〔例3〕",
+    "answer": "新聞",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "要点",
+      "新聞",
+      "方法",
+      "健康"
+    ]
+  },
+  {
+    "id": "g4-ja-108",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "記事に短い（　）をつける。〔例3〕",
+    "answer": "見出し",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "方法",
+      "見出し",
+      "季節",
+      "利用"
+    ]
+  },
+  {
+    "id": "g4-ja-109",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "写真に（　）をつける。〔例3〕",
+    "answer": "説明",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "安全",
+      "説明",
+      "選ぶ",
+      "漢字"
+    ]
+  },
+  {
+    "id": "g4-ja-110",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "毎日の変化を（　）する。〔例3〕",
+    "answer": "記録",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "伝える",
+      "記録",
+      "情報",
+      "理解"
+    ]
+  },
+  {
+    "id": "g4-ja-111",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "図書館を（　）する。〔例3〕",
+    "answer": "利用",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "安全",
+      "述語",
+      "伝える",
+      "利用"
+    ]
+  },
+  {
+    "id": "g4-ja-112",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "おすすめの本を（　）する。〔例3〕",
+    "answer": "紹介",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "記録",
+      "紹介",
+      "熟語",
+      "登場人物"
+    ]
+  },
+  {
+    "id": "g4-ja-113",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "伝えたい（　）をまとめる。〔例3〕",
+    "answer": "内容",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "景色",
+      "内容",
+      "必要",
+      "希望"
+    ]
+  },
+  {
+    "id": "g4-ja-114",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "二つの資料を（　）。〔例3〕",
+    "answer": "比べる",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "比べる",
+      "目的",
+      "音読",
+      "成長"
+    ]
+  },
+  {
+    "id": "g4-ja-115",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "分からない語句を（　）。〔例3〕",
+    "answer": "調べる",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "伝える",
+      "辞書",
+      "調べる",
+      "記録"
+    ]
+  },
+  {
+    "id": "g4-ja-116",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "自分の（　）を理由とともに書く。〔例3〕",
+    "answer": "意見",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "意見",
+      "説明",
+      "必要",
+      "作者"
+    ]
+  },
+  {
+    "id": "g4-ja-117",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "調べたことを（　）する。〔例3〕",
+    "answer": "発表",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "発表",
+      "景色",
+      "続ける",
+      "必要"
+    ]
+  },
+  {
+    "id": "g4-ja-118",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "文章をいくつかの（　）に分ける。〔例3〕",
+    "answer": "段落",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "集める",
+      "選ぶ",
+      "結果",
+      "段落"
+    ]
+  },
+  {
+    "id": "g4-ja-119",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "文章の大切な点を（　）という。〔例3〕",
+    "answer": "要点",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "季節",
+      "要点",
+      "目的",
+      "賛成"
+    ]
+  },
+  {
+    "id": "g4-ja-120",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文に合う言葉",
+    "question": "だれが・何がに当たる部分を（　）という。〔例3〕",
+    "answer": "主語",
+    "explanation": "文全体の意味から最も合う言葉を選びます。",
+    "type": "choice",
+    "choices": [
+      "表現",
+      "新聞",
+      "主語",
+      "内容"
+    ]
+  },
+  {
+    "id": "g4-ja-121",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「白い雲が、ゆっくり流れる。」の主語はどれ？",
+    "answer": "白い雲が",
+    "explanation": "「だれが・何が」に当たる部分が主語です。",
+    "type": "choice",
+    "choices": [
+      "白い雲が",
+      "ゆっくり流れる"
+    ]
+  },
+  {
+    "id": "g4-ja-122",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「白い雲が、ゆっくり流れる。」の述語はどれ？",
+    "answer": "流れる",
+    "explanation": "主語が「どうする・どんなだ・何だ」に当たる部分が述語です。",
+    "type": "choice",
+    "choices": [
+      "咲いた",
+      "流れる",
+      "飛んだ",
+      "着いた"
+    ]
+  },
+  {
+    "id": "g4-ja-123",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「弟は、毎朝元気に走る。」の主語はどれ？",
+    "answer": "弟は",
+    "explanation": "「だれが・何が」に当たる部分が主語です。",
+    "type": "choice",
+    "choices": [
+      "毎朝元気に走る",
+      "弟は"
+    ]
+  },
+  {
+    "id": "g4-ja-124",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「弟は、毎朝元気に走る。」の述語はどれ？",
+    "answer": "走る",
+    "explanation": "主語が「どうする・どんなだ・何だ」に当たる部分が述語です。",
+    "type": "choice",
+    "choices": [
+      "走る",
+      "書く",
+      "読む",
+      "光る"
+    ]
+  },
+  {
+    "id": "g4-ja-125",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「大きな鳥が、空高く飛んだ。」の主語はどれ？",
+    "answer": "大きな鳥が",
+    "explanation": "「だれが・何が」に当たる部分が主語です。",
+    "type": "choice",
+    "choices": [
+      "空高く飛んだ",
+      "大きな鳥が"
+    ]
+  },
+  {
+    "id": "g4-ja-126",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「大きな鳥が、空高く飛んだ。」の述語はどれ？",
+    "answer": "飛んだ",
+    "explanation": "主語が「どうする・どんなだ・何だ」に当たる部分が述語です。",
+    "type": "choice",
+    "choices": [
+      "走る",
+      "読む",
+      "着いた",
+      "飛んだ"
+    ]
+  },
+  {
+    "id": "g4-ja-127",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「わたしたちは、図書館で本を読んだ。」の主語はどれ？",
+    "answer": "わたしたちは",
+    "explanation": "「だれが・何が」に当たる部分が主語です。",
+    "type": "choice",
+    "choices": [
+      "図書館で本を読んだ",
+      "わたしたちは"
+    ]
+  },
+  {
+    "id": "g4-ja-128",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「わたしたちは、図書館で本を読んだ。」の述語はどれ？",
+    "answer": "読んだ",
+    "explanation": "主語が「どうする・どんなだ・何だ」に当たる部分が述語です。",
+    "type": "choice",
+    "choices": [
+      "書く",
+      "読む",
+      "歌う",
+      "読んだ"
+    ]
+  },
+  {
+    "id": "g4-ja-129",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「春の花が、校庭に咲いた。」の主語はどれ？",
+    "answer": "春の花が",
+    "explanation": "「だれが・何が」に当たる部分が主語です。",
+    "type": "choice",
+    "choices": [
+      "校庭に咲いた",
+      "春の花が"
+    ]
+  },
+  {
+    "id": "g4-ja-130",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「春の花が、校庭に咲いた。」の述語はどれ？",
+    "answer": "咲いた",
+    "explanation": "主語が「どうする・どんなだ・何だ」に当たる部分が述語です。",
+    "type": "choice",
+    "choices": [
+      "得意だ",
+      "歌う",
+      "咲いた",
+      "飛んだ"
+    ]
+  },
+  {
+    "id": "g4-ja-131",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「先生が、黒板に字を書く。」の主語はどれ？",
+    "answer": "先生が",
+    "explanation": "「だれが・何が」に当たる部分が主語です。",
+    "type": "choice",
+    "choices": [
+      "黒板に字を書く",
+      "先生が"
+    ]
+  },
+  {
+    "id": "g4-ja-132",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「先生が、黒板に字を書く。」の述語はどれ？",
+    "answer": "書く",
+    "explanation": "主語が「どうする・どんなだ・何だ」に当たる部分が述語です。",
+    "type": "choice",
+    "choices": [
+      "書く",
+      "咲いた",
+      "得意だ",
+      "歌う"
+    ]
+  },
+  {
+    "id": "g4-ja-133",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「雨上がりの道が、きらきら光る。」の主語はどれ？",
+    "answer": "雨上がりの道が",
+    "explanation": "「だれが・何が」に当たる部分が主語です。",
+    "type": "choice",
+    "choices": [
+      "きらきら光る",
+      "雨上がりの道が"
+    ]
+  },
+  {
+    "id": "g4-ja-134",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「雨上がりの道が、きらきら光る。」の述語はどれ？",
+    "answer": "光る",
+    "explanation": "主語が「どうする・どんなだ・何だ」に当たる部分が述語です。",
+    "type": "choice",
+    "choices": [
+      "歌う",
+      "書く",
+      "咲いた",
+      "光る"
+    ]
+  },
+  {
+    "id": "g4-ja-135",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「赤い電車が、駅に着いた。」の主語はどれ？",
+    "answer": "赤い電車が",
+    "explanation": "「だれが・何が」に当たる部分が主語です。",
+    "type": "choice",
+    "choices": [
+      "赤い電車が",
+      "駅に着いた"
+    ]
+  },
+  {
+    "id": "g4-ja-136",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「赤い電車が、駅に着いた。」の述語はどれ？",
+    "answer": "着いた",
+    "explanation": "主語が「どうする・どんなだ・何だ」に当たる部分が述語です。",
+    "type": "choice",
+    "choices": [
+      "歌う",
+      "着いた",
+      "読む",
+      "光る"
+    ]
+  },
+  {
+    "id": "g4-ja-137",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「子どもたちが、元気な声で歌う。」の主語はどれ？",
+    "answer": "子どもたちが",
+    "explanation": "「だれが・何が」に当たる部分が主語です。",
+    "type": "choice",
+    "choices": [
+      "子どもたちが",
+      "元気な声で歌う"
+    ]
+  },
+  {
+    "id": "g4-ja-138",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「子どもたちが、元気な声で歌う。」の述語はどれ？",
+    "answer": "歌う",
+    "explanation": "主語が「どうする・どんなだ・何だ」に当たる部分が述語です。",
+    "type": "choice",
+    "choices": [
+      "歌う",
+      "走る",
+      "咲いた",
+      "読む"
+    ]
+  },
+  {
+    "id": "g4-ja-139",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「わたしの兄は、料理が得意だ。」の主語はどれ？",
+    "answer": "わたしの兄は",
+    "explanation": "「だれが・何が」に当たる部分が主語です。",
+    "type": "choice",
+    "choices": [
+      "わたしの兄は",
+      "料理が得意だ"
+    ]
+  },
+  {
+    "id": "g4-ja-140",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "主語と述語",
+    "question": "「わたしの兄は、料理が得意だ。」の述語はどれ？",
+    "answer": "得意だ",
+    "explanation": "主語が「どうする・どんなだ・何だ」に当たる部分が述語です。",
+    "type": "choice",
+    "choices": [
+      "書く",
+      "走る",
+      "飛んだ",
+      "得意だ"
+    ]
+  },
+  {
+    "id": "g4-ja-141",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "雨が降っていた。（　）、試合は行われた。〔1〕",
+    "answer": "しかし",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そのため",
+      "そして",
+      "しかし",
+      "一方"
+    ]
+  },
+  {
+    "id": "g4-ja-142",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "朝早く起きた。（　）、時間に余裕ができた。〔1〕",
+    "answer": "そのため",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "一方",
+      "そのため",
+      "そのあと",
+      "そして"
+    ]
+  },
+  {
+    "id": "g4-ja-143",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "本を読んだ。（　）、感想を書いた。〔1〕",
+    "answer": "そして",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "しかし",
+      "そのあと",
+      "そして",
+      "そのため"
+    ]
+  },
+  {
+    "id": "g4-ja-144",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "今日は暑い。（　）、水分をこまめに取ろう。〔1〕",
+    "answer": "だから",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "だから",
+      "そのため",
+      "そして",
+      "一方"
+    ]
+  },
+  {
+    "id": "g4-ja-145",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "まず材料を集める。（　）、作り方を確認する。〔1〕",
+    "answer": "次に",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そして",
+      "次に",
+      "しかし",
+      "そのあと"
+    ]
+  },
+  {
+    "id": "g4-ja-146",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "この花は赤い。（　）、あの花は白い。〔1〕",
+    "answer": "一方",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そのため",
+      "一方",
+      "また",
+      "だから"
+    ]
+  },
+  {
+    "id": "g4-ja-147",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "電車が遅れた。（　）、集合時刻に間に合わなかった。〔1〕",
+    "answer": "そのため",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "一方",
+      "そのため",
+      "そのあと",
+      "そして"
+    ]
+  },
+  {
+    "id": "g4-ja-148",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "計画を立てた。（　）、すぐに作業を始めた。〔1〕",
+    "answer": "そして",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そして",
+      "そのため",
+      "だから",
+      "そのあと"
+    ]
+  },
+  {
+    "id": "g4-ja-149",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "外は暗い。（　）、まだ子どもたちの声がする。〔1〕",
+    "answer": "しかし",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "一方",
+      "しかし",
+      "そのため",
+      "次に"
+    ]
+  },
+  {
+    "id": "g4-ja-150",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "説明を読んだ。（　）、分からない点を質問した。〔1〕",
+    "answer": "そのあと",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "また",
+      "次に",
+      "そのあと",
+      "そのため"
+    ]
+  },
+  {
+    "id": "g4-ja-151",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "雨が降っていた。（　）、試合は行われた。〔2〕",
+    "answer": "しかし",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "次に",
+      "しかし",
+      "そのため",
+      "そして"
+    ]
+  },
+  {
+    "id": "g4-ja-152",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "朝早く起きた。（　）、時間に余裕ができた。〔2〕",
+    "answer": "そのため",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "また",
+      "次に",
+      "そのため",
+      "しかし"
+    ]
+  },
+  {
+    "id": "g4-ja-153",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "本を読んだ。（　）、感想を書いた。〔2〕",
+    "answer": "そして",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "しかし",
+      "そのため",
+      "そして",
+      "一方"
+    ]
+  },
+  {
+    "id": "g4-ja-154",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "今日は暑い。（　）、水分をこまめに取ろう。〔2〕",
+    "answer": "だから",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "だから",
+      "そして",
+      "そのあと",
+      "しかし"
+    ]
+  },
+  {
+    "id": "g4-ja-155",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "まず材料を集める。（　）、作り方を確認する。〔2〕",
+    "answer": "次に",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "次に",
+      "そして",
+      "また",
+      "そのあと"
+    ]
+  },
+  {
+    "id": "g4-ja-156",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "この花は赤い。（　）、あの花は白い。〔2〕",
+    "answer": "一方",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "しかし",
+      "一方",
+      "次に",
+      "そのあと"
+    ]
+  },
+  {
+    "id": "g4-ja-157",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "電車が遅れた。（　）、集合時刻に間に合わなかった。〔2〕",
+    "answer": "そのため",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そのため",
+      "そのあと",
+      "そして",
+      "また"
+    ]
+  },
+  {
+    "id": "g4-ja-158",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "計画を立てた。（　）、すぐに作業を始めた。〔2〕",
+    "answer": "そして",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そして",
+      "次に",
+      "しかし",
+      "そのあと"
+    ]
+  },
+  {
+    "id": "g4-ja-159",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "外は暗い。（　）、まだ子どもたちの声がする。〔2〕",
+    "answer": "しかし",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "また",
+      "だから",
+      "そのあと",
+      "しかし"
+    ]
+  },
+  {
+    "id": "g4-ja-160",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "説明を読んだ。（　）、分からない点を質問した。〔2〕",
+    "answer": "そのあと",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "次に",
+      "だから",
+      "一方",
+      "そのあと"
+    ]
+  },
+  {
+    "id": "g4-ja-161",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "雨が降っていた。（　）、試合は行われた。〔3〕",
+    "answer": "しかし",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そのため",
+      "次に",
+      "そして",
+      "しかし"
+    ]
+  },
+  {
+    "id": "g4-ja-162",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "朝早く起きた。（　）、時間に余裕ができた。〔3〕",
+    "answer": "そのため",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そのため",
+      "次に",
+      "そのあと",
+      "だから"
+    ]
+  },
+  {
+    "id": "g4-ja-163",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "本を読んだ。（　）、感想を書いた。〔3〕",
+    "answer": "そして",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "一方",
+      "また",
+      "そして",
+      "次に"
+    ]
+  },
+  {
+    "id": "g4-ja-164",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "今日は暑い。（　）、水分をこまめに取ろう。〔3〕",
+    "answer": "だから",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "一方",
+      "また",
+      "そのあと",
+      "だから"
+    ]
+  },
+  {
+    "id": "g4-ja-165",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "まず材料を集める。（　）、作り方を確認する。〔3〕",
+    "answer": "次に",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "次に",
+      "一方",
+      "また",
+      "そして"
+    ]
+  },
+  {
+    "id": "g4-ja-166",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "この花は赤い。（　）、あの花は白い。〔3〕",
+    "answer": "一方",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "しかし",
+      "そのあと",
+      "一方",
+      "そして"
+    ]
+  },
+  {
+    "id": "g4-ja-167",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "電車が遅れた。（　）、集合時刻に間に合わなかった。〔3〕",
+    "answer": "そのため",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そして",
+      "そのあと",
+      "一方",
+      "そのため"
+    ]
+  },
+  {
+    "id": "g4-ja-168",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "計画を立てた。（　）、すぐに作業を始めた。〔3〕",
+    "answer": "そして",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "次に",
+      "しかし",
+      "そのあと",
+      "そして"
+    ]
+  },
+  {
+    "id": "g4-ja-169",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "外は暗い。（　）、まだ子どもたちの声がする。〔3〕",
+    "answer": "しかし",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そして",
+      "次に",
+      "しかし",
+      "そのため"
+    ]
+  },
+  {
+    "id": "g4-ja-170",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "説明を読んだ。（　）、分からない点を質問した。〔3〕",
+    "answer": "そのあと",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "だから",
+      "そのあと",
+      "しかし",
+      "そのため"
+    ]
+  },
+  {
+    "id": "g4-ja-171",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "雨が降っていた。（　）、試合は行われた。〔4〕",
+    "answer": "しかし",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そのあと",
+      "しかし",
+      "だから",
+      "一方"
+    ]
+  },
+  {
+    "id": "g4-ja-172",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "朝早く起きた。（　）、時間に余裕ができた。〔4〕",
+    "answer": "そのため",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "また",
+      "そのため",
+      "次に",
+      "そのあと"
+    ]
+  },
+  {
+    "id": "g4-ja-173",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "本を読んだ。（　）、感想を書いた。〔4〕",
+    "answer": "そして",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そのあと",
+      "だから",
+      "そのため",
+      "そして"
+    ]
+  },
+  {
+    "id": "g4-ja-174",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "今日は暑い。（　）、水分をこまめに取ろう。〔4〕",
+    "answer": "だから",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "また",
+      "しかし",
+      "だから",
+      "そして"
+    ]
+  },
+  {
+    "id": "g4-ja-175",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "まず材料を集める。（　）、作り方を確認する。〔4〕",
+    "answer": "次に",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "一方",
+      "次に",
+      "しかし",
+      "また"
+    ]
+  },
+  {
+    "id": "g4-ja-176",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "この花は赤い。（　）、あの花は白い。〔4〕",
+    "answer": "一方",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そして",
+      "次に",
+      "また",
+      "一方"
+    ]
+  },
+  {
+    "id": "g4-ja-177",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "電車が遅れた。（　）、集合時刻に間に合わなかった。〔4〕",
+    "answer": "そのため",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そのため",
+      "そして",
+      "だから",
+      "そのあと"
+    ]
+  },
+  {
+    "id": "g4-ja-178",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "計画を立てた。（　）、すぐに作業を始めた。〔4〕",
+    "answer": "そして",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "一方",
+      "そのあと",
+      "また",
+      "そして"
+    ]
+  },
+  {
+    "id": "g4-ja-179",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "外は暗い。（　）、まだ子どもたちの声がする。〔4〕",
+    "answer": "しかし",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そのため",
+      "また",
+      "しかし",
+      "そして"
+    ]
+  },
+  {
+    "id": "g4-ja-180",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "説明を読んだ。（　）、分からない点を質問した。〔4〕",
+    "answer": "そのあと",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そのため",
+      "だから",
+      "そのあと",
+      "そして"
+    ]
+  },
+  {
+    "id": "g4-ja-181",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "雨が降っていた。（　）、試合は行われた。〔5〕",
+    "answer": "しかし",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "しかし",
+      "そのため",
+      "そのあと",
+      "一方"
+    ]
+  },
+  {
+    "id": "g4-ja-182",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "朝早く起きた。（　）、時間に余裕ができた。〔5〕",
+    "answer": "そのため",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "また",
+      "そのため",
+      "一方",
+      "次に"
+    ]
+  },
+  {
+    "id": "g4-ja-183",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "本を読んだ。（　）、感想を書いた。〔5〕",
+    "answer": "そして",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そして",
+      "また",
+      "一方",
+      "そのあと"
+    ]
+  },
+  {
+    "id": "g4-ja-184",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "今日は暑い。（　）、水分をこまめに取ろう。〔5〕",
+    "answer": "だから",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "次に",
+      "だから",
+      "そのため",
+      "そして"
+    ]
+  },
+  {
+    "id": "g4-ja-185",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "まず材料を集める。（　）、作り方を確認する。〔5〕",
+    "answer": "次に",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "また",
+      "しかし",
+      "そのあと",
+      "次に"
+    ]
+  },
+  {
+    "id": "g4-ja-186",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "この花は赤い。（　）、あの花は白い。〔5〕",
+    "answer": "一方",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "一方",
+      "そして",
+      "しかし",
+      "そのため"
+    ]
+  },
+  {
+    "id": "g4-ja-187",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "電車が遅れた。（　）、集合時刻に間に合わなかった。〔5〕",
+    "answer": "そのため",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そのため",
+      "次に",
+      "だから",
+      "また"
+    ]
+  },
+  {
+    "id": "g4-ja-188",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "計画を立てた。（　）、すぐに作業を始めた。〔5〕",
+    "answer": "そして",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "そして",
+      "しかし",
+      "また",
+      "次に"
+    ]
+  },
+  {
+    "id": "g4-ja-189",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "外は暗い。（　）、まだ子どもたちの声がする。〔5〕",
+    "answer": "しかし",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "だから",
+      "次に",
+      "しかし",
+      "そして"
+    ]
+  },
+  {
+    "id": "g4-ja-190",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "文のつながり",
+    "question": "説明を読んだ。（　）、分からない点を質問した。〔5〕",
+    "answer": "そのあと",
+    "explanation": "前後の文の関係に合う接続語を選びます。",
+    "type": "choice",
+    "choices": [
+      "一方",
+      "だから",
+      "次に",
+      "そのあと"
+    ]
+  },
+  {
+    "id": "g4-ja-191",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ あさ・あし・あせ・あそぶ〔1〕",
+    "answer": "あさ → あし → あせ → あそぶ",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "あそぶ → あせ → あさ → あし",
+      "あさ → あし → あせ → あそぶ",
+      "あそぶ → あし → あさ → あせ",
+      "あせ → あさ → あそぶ → あし"
+    ]
+  },
+  {
+    "id": "g4-ja-192",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ かい・かお・かき・かさ〔1〕",
+    "answer": "かい → かお → かき → かさ",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "かき → かお → かい → かさ",
+      "かい → かお → かさ → かき",
+      "かい → かさ → かお → かき",
+      "かい → かお → かき → かさ"
+    ]
+  },
+  {
+    "id": "g4-ja-193",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ さかな・さくら・さとう・さる〔1〕",
+    "answer": "さかな → さくら → さとう → さる",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "さる → さかな → さくら → さとう",
+      "さくら → さとう → さる → さかな",
+      "さかな → さくら → さとう → さる",
+      "さくら → さかな → さる → さとう"
+    ]
+  },
+  {
+    "id": "g4-ja-194",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ たけ・たこ・たね・たび〔1〕",
+    "answer": "たけ → たこ → たね → たび",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "たけ → たこ → たね → たび",
+      "たけ → たび → たね → たこ",
+      "たけ → たこ → たび → たね",
+      "たび → たね → たこ → たけ"
+    ]
+  },
+  {
+    "id": "g4-ja-195",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ はこ・はし・はな・はる〔1〕",
+    "answer": "はこ → はし → はな → はる",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "はる → はな → はし → はこ",
+      "はる → はこ → はし → はな",
+      "はし → はこ → はな → はる",
+      "はこ → はし → はな → はる"
+    ]
+  },
+  {
+    "id": "g4-ja-196",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ まど・まち・まつ・まる〔1〕",
+    "answer": "まち → まつ → まど → まる",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "まつ → まる → まど → まち",
+      "まち → まつ → まど → まる",
+      "まど → まち → まる → まつ",
+      "まち → まる → まど → まつ"
+    ]
+  },
+  {
+    "id": "g4-ja-197",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ やま・やね・やさい・やすみ〔1〕",
+    "answer": "やさい → やすみ → やね → やま",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "やね → やさい → やすみ → やま",
+      "やさい → やね → やすみ → やま",
+      "やさい → やすみ → やね → やま",
+      "やね → やま → やさい → やすみ"
+    ]
+  },
+  {
+    "id": "g4-ja-198",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ らく・りす・るす・れきし〔1〕",
+    "answer": "らく → りす → るす → れきし",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "りす → るす → れきし → らく",
+      "りす → れきし → らく → るす",
+      "らく → りす → れきし → るす",
+      "らく → りす → るす → れきし"
+    ]
+  },
+  {
+    "id": "g4-ja-199",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ あさ・あし・あせ・あそぶ〔2〕",
+    "answer": "あさ → あし → あせ → あそぶ",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "あさ → あし → あせ → あそぶ",
+      "あせ → あし → あそぶ → あさ",
+      "あさ → あそぶ → あせ → あし",
+      "あさ → あし → あそぶ → あせ"
+    ]
+  },
+  {
+    "id": "g4-ja-200",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ かい・かお・かき・かさ〔2〕",
+    "answer": "かい → かお → かき → かさ",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "かい → かお → かき → かさ",
+      "かき → かさ → かい → かお",
+      "かお → かい → かさ → かき",
+      "かさ → かき → かお → かい"
+    ]
+  },
+  {
+    "id": "g4-ja-201",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ さかな・さくら・さとう・さる〔2〕",
+    "answer": "さかな → さくら → さとう → さる",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "さくら → さる → さかな → さとう",
+      "さる → さくら → さとう → さかな",
+      "さかな → さくら → さとう → さる",
+      "さかな → さる → さくら → さとう"
+    ]
+  },
+  {
+    "id": "g4-ja-202",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ たけ・たこ・たね・たび〔2〕",
+    "answer": "たけ → たこ → たね → たび",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "たこ → たね → たけ → たび",
+      "たび → たね → たこ → たけ",
+      "たけ → たこ → たね → たび",
+      "たけ → たび → たこ → たね"
+    ]
+  },
+  {
+    "id": "g4-ja-203",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ はこ・はし・はな・はる〔2〕",
+    "answer": "はこ → はし → はな → はる",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "はこ → はし → はな → はる",
+      "はな → はる → はし → はこ",
+      "はこ → はな → はし → はる",
+      "はこ → はる → はな → はし"
+    ]
+  },
+  {
+    "id": "g4-ja-204",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ まど・まち・まつ・まる〔2〕",
+    "answer": "まち → まつ → まど → まる",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "まち → まつ → まど → まる",
+      "まつ → まる → まち → まど",
+      "まど → まつ → まち → まる",
+      "まる → まつ → まち → まど"
+    ]
+  },
+  {
+    "id": "g4-ja-205",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ やま・やね・やさい・やすみ〔2〕",
+    "answer": "やさい → やすみ → やね → やま",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "やさい → やま → やすみ → やね",
+      "やま → やね → やすみ → やさい",
+      "やすみ → やさい → やね → やま",
+      "やさい → やすみ → やね → やま"
+    ]
+  },
+  {
+    "id": "g4-ja-206",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ らく・りす・るす・れきし〔2〕",
+    "answer": "らく → りす → るす → れきし",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "らく → れきし → るす → りす",
+      "りす → れきし → るす → らく",
+      "りす → るす → らく → れきし",
+      "らく → りす → るす → れきし"
+    ]
+  },
+  {
+    "id": "g4-ja-207",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ あさ・あし・あせ・あそぶ〔3〕",
+    "answer": "あさ → あし → あせ → あそぶ",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "あし → あせ → あそぶ → あさ",
+      "あさ → あし → あせ → あそぶ",
+      "あそぶ → あせ → あさ → あし",
+      "あさ → あそぶ → あし → あせ"
+    ]
+  },
+  {
+    "id": "g4-ja-208",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ かい・かお・かき・かさ〔3〕",
+    "answer": "かい → かお → かき → かさ",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "かき → かさ → かい → かお",
+      "かお → かさ → かき → かい",
+      "かい → かお → かき → かさ",
+      "かさ → かき → かお → かい"
+    ]
+  },
+  {
+    "id": "g4-ja-209",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ さかな・さくら・さとう・さる〔3〕",
+    "answer": "さかな → さくら → さとう → さる",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "さる → さとう → さくら → さかな",
+      "さかな → さくら → さとう → さる",
+      "さくら → さる → さかな → さとう",
+      "さくら → さかな → さる → さとう"
+    ]
+  },
+  {
+    "id": "g4-ja-210",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ たけ・たこ・たね・たび〔3〕",
+    "answer": "たけ → たこ → たね → たび",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "たけ → たこ → たね → たび",
+      "たび → たこ → たけ → たね",
+      "たこ → たけ → たね → たび",
+      "たこ → たけ → たび → たね"
+    ]
+  },
+  {
+    "id": "g4-ja-211",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ はこ・はし・はな・はる〔3〕",
+    "answer": "はこ → はし → はな → はる",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "はこ → はる → はし → はな",
+      "はな → はし → はこ → はる",
+      "はこ → はし → はな → はる",
+      "はし → はる → はこ → はな"
+    ]
+  },
+  {
+    "id": "g4-ja-212",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ まど・まち・まつ・まる〔3〕",
+    "answer": "まち → まつ → まど → まる",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "まる → まつ → まち → まど",
+      "まる → まつ → まち → まど",
+      "まち → まつ → まる → まど",
+      "まち → まつ → まど → まる"
+    ]
+  },
+  {
+    "id": "g4-ja-213",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ やま・やね・やさい・やすみ〔3〕",
+    "answer": "やさい → やすみ → やね → やま",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "やま → やさい → やね → やすみ",
+      "やさい → やすみ → やね → やま",
+      "やすみ → やね → やさい → やま",
+      "やね → やま → やすみ → やさい"
+    ]
+  },
+  {
+    "id": "g4-ja-214",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ らく・りす・るす・れきし〔3〕",
+    "answer": "らく → りす → るす → れきし",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "るす → らく → れきし → りす",
+      "れきし → りす → らく → るす",
+      "らく → りす → るす → れきし",
+      "るす → りす → れきし → らく"
+    ]
+  },
+  {
+    "id": "g4-ja-215",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ あさ・あし・あせ・あそぶ〔4〕",
+    "answer": "あさ → あし → あせ → あそぶ",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "あそぶ → あさ → あし → あせ",
+      "あさ → あし → あせ → あそぶ",
+      "あそぶ → あせ → あし → あさ",
+      "あさ → あし → あそぶ → あせ"
+    ]
+  },
+  {
+    "id": "g4-ja-216",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ かい・かお・かき・かさ〔4〕",
+    "answer": "かい → かお → かき → かさ",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "かき → かお → かい → かさ",
+      "かお → かさ → かい → かき",
+      "かい → かお → かき → かさ",
+      "かき → かお → かさ → かい"
+    ]
+  },
+  {
+    "id": "g4-ja-217",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ さかな・さくら・さとう・さる〔4〕",
+    "answer": "さかな → さくら → さとう → さる",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "さかな → さくら → さる → さとう",
+      "さかな → さくら → さとう → さる",
+      "さくら → さる → さかな → さとう",
+      "さくら → さとう → さかな → さる"
+    ]
+  },
+  {
+    "id": "g4-ja-218",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ たけ・たこ・たね・たび〔4〕",
+    "answer": "たけ → たこ → たね → たび",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "たね → たび → たけ → たこ",
+      "たけ → たこ → たね → たび",
+      "たけ → たこ → たび → たね",
+      "たね → たび → たこ → たけ"
+    ]
+  },
+  {
+    "id": "g4-ja-219",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ はこ・はし・はな・はる〔4〕",
+    "answer": "はこ → はし → はな → はる",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "はる → はな → はし → はこ",
+      "はる → はし → はこ → はな",
+      "はな → はし → はこ → はる",
+      "はこ → はし → はな → はる"
+    ]
+  },
+  {
+    "id": "g4-ja-220",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ まど・まち・まつ・まる〔4〕",
+    "answer": "まち → まつ → まど → まる",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "まち → まど → まる → まつ",
+      "まち → まど → まつ → まる",
+      "まど → まつ → まち → まる",
+      "まち → まつ → まど → まる"
+    ]
+  },
+  {
+    "id": "g4-ja-221",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ やま・やね・やさい・やすみ〔4〕",
+    "answer": "やさい → やすみ → やね → やま",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "やすみ → やさい → やま → やね",
+      "やさい → やね → やま → やすみ",
+      "やさい → やま → やね → やすみ",
+      "やさい → やすみ → やね → やま"
+    ]
+  },
+  {
+    "id": "g4-ja-222",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ らく・りす・るす・れきし〔4〕",
+    "answer": "らく → りす → るす → れきし",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "れきし → るす → りす → らく",
+      "るす → れきし → りす → らく",
+      "らく → りす → るす → れきし",
+      "れきし → りす → るす → らく"
+    ]
+  },
+  {
+    "id": "g4-ja-223",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ あさ・あし・あせ・あそぶ〔5〕",
+    "answer": "あさ → あし → あせ → あそぶ",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "あそぶ → あし → あせ → あさ",
+      "あそぶ → あせ → あし → あさ",
+      "あそぶ → あさ → あせ → あし",
+      "あさ → あし → あせ → あそぶ"
+    ]
+  },
+  {
+    "id": "g4-ja-224",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ かい・かお・かき・かさ〔5〕",
+    "answer": "かい → かお → かき → かさ",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "かさ → かき → かお → かい",
+      "かい → かお → かき → かさ",
+      "かお → かき → かい → かさ",
+      "かい → かさ → かき → かお"
+    ]
+  },
+  {
+    "id": "g4-ja-225",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ さかな・さくら・さとう・さる〔5〕",
+    "answer": "さかな → さくら → さとう → さる",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "さくら → さとう → さかな → さる",
+      "さる → さくら → さかな → さとう",
+      "さくら → さかな → さる → さとう",
+      "さかな → さくら → さとう → さる"
+    ]
+  },
+  {
+    "id": "g4-ja-226",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ たけ・たこ・たね・たび〔5〕",
+    "answer": "たけ → たこ → たね → たび",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "たこ → たね → たび → たけ",
+      "たけ → たこ → たね → たび",
+      "たこ → たび → たけ → たね",
+      "たね → たけ → たこ → たび"
+    ]
+  },
+  {
+    "id": "g4-ja-227",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ はこ・はし・はな・はる〔5〕",
+    "answer": "はこ → はし → はな → はる",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "はこ → はし → はな → はる",
+      "はる → はな → はし → はこ",
+      "はる → はし → はこ → はな",
+      "はな → はる → はし → はこ"
+    ]
+  },
+  {
+    "id": "g4-ja-228",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ まど・まち・まつ・まる〔5〕",
+    "answer": "まち → まつ → まど → まる",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "まち → まつ → まど → まる",
+      "まち → まる → まつ → まど",
+      "まち → まつ → まる → まど",
+      "まち → まる → まど → まつ"
+    ]
+  },
+  {
+    "id": "g4-ja-229",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ やま・やね・やさい・やすみ〔5〕",
+    "answer": "やさい → やすみ → やね → やま",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "やすみ → やさい → やね → やま",
+      "やさい → やすみ → やね → やま",
+      "やさい → やね → やま → やすみ",
+      "やすみ → やさい → やま → やね"
+    ]
+  },
+  {
+    "id": "g4-ja-230",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "国語辞典",
+    "question": "国語辞典に出てくる順番として正しいものはどれ？ らく・りす・るす・れきし〔5〕",
+    "answer": "らく → りす → るす → れきし",
+    "explanation": "最初の文字が同じときは、次の文字を比べます。",
+    "type": "choice",
+    "choices": [
+      "らく → るす → りす → れきし",
+      "りす → れきし → らく → るす",
+      "らく → れきし → るす → りす",
+      "らく → りす → るす → れきし"
+    ]
+  },
+  {
+    "id": "g4-ja-231",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事の内容がひと目で分かるように短くつけるものは？〔新聞1〕",
+    "answer": "見出し",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "見出し",
+      "感想",
+      "題名だけ",
+      "ページ番号"
+    ]
+  },
+  {
+    "id": "g4-ja-232",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "新聞を作る前に最初に決めることは？〔新聞1〕",
+    "answer": "伝えたいこと",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "伝えたいこと",
+      "文字の色だけ",
+      "紙の大きさだけ",
+      "飾りの数"
+    ]
+  },
+  {
+    "id": "g4-ja-233",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "写真や図につけると分かりやすいものは？〔新聞1〕",
+    "answer": "説明",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "説明",
+      "なぞなぞ",
+      "感想だけ",
+      "答え"
+    ]
+  },
+  {
+    "id": "g4-ja-234",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "集めた情報をそのまま全部書くのではなく、何をする？〔新聞1〕",
+    "answer": "必要な情報を選ぶ",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "必要な情報を選ぶ",
+      "順番を考えず書く",
+      "同じ文をくり返す",
+      "文字を小さくする"
+    ]
+  },
+  {
+    "id": "g4-ja-235",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事を書くときに確かめるべきことは？〔新聞1〕",
+    "answer": "事実が正しいか",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "事実が正しいか",
+      "紙が重いか",
+      "鉛筆が新しいか",
+      "文字数が必ず同じか"
+    ]
+  },
+  {
+    "id": "g4-ja-236",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事の内容がひと目で分かるように短くつけるものは？〔新聞2〕",
+    "answer": "見出し",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "見出し",
+      "感想",
+      "題名だけ",
+      "ページ番号"
+    ]
+  },
+  {
+    "id": "g4-ja-237",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "新聞を作る前に最初に決めることは？〔新聞2〕",
+    "answer": "伝えたいこと",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "伝えたいこと",
+      "文字の色だけ",
+      "紙の大きさだけ",
+      "飾りの数"
+    ]
+  },
+  {
+    "id": "g4-ja-238",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "写真や図につけると分かりやすいものは？〔新聞2〕",
+    "answer": "説明",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "説明",
+      "なぞなぞ",
+      "感想だけ",
+      "答え"
+    ]
+  },
+  {
+    "id": "g4-ja-239",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "集めた情報をそのまま全部書くのではなく、何をする？〔新聞2〕",
+    "answer": "必要な情報を選ぶ",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "必要な情報を選ぶ",
+      "順番を考えず書く",
+      "同じ文をくり返す",
+      "文字を小さくする"
+    ]
+  },
+  {
+    "id": "g4-ja-240",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事を書くときに確かめるべきことは？〔新聞2〕",
+    "answer": "事実が正しいか",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "事実が正しいか",
+      "紙が重いか",
+      "鉛筆が新しいか",
+      "文字数が必ず同じか"
+    ]
+  },
+  {
+    "id": "g4-ja-241",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事の内容がひと目で分かるように短くつけるものは？〔新聞3〕",
+    "answer": "見出し",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "見出し",
+      "感想",
+      "題名だけ",
+      "ページ番号"
+    ]
+  },
+  {
+    "id": "g4-ja-242",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "新聞を作る前に最初に決めることは？〔新聞3〕",
+    "answer": "伝えたいこと",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "伝えたいこと",
+      "文字の色だけ",
+      "紙の大きさだけ",
+      "飾りの数"
+    ]
+  },
+  {
+    "id": "g4-ja-243",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "写真や図につけると分かりやすいものは？〔新聞3〕",
+    "answer": "説明",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "説明",
+      "なぞなぞ",
+      "感想だけ",
+      "答え"
+    ]
+  },
+  {
+    "id": "g4-ja-244",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "集めた情報をそのまま全部書くのではなく、何をする？〔新聞3〕",
+    "answer": "必要な情報を選ぶ",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "必要な情報を選ぶ",
+      "順番を考えず書く",
+      "同じ文をくり返す",
+      "文字を小さくする"
+    ]
+  },
+  {
+    "id": "g4-ja-245",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事を書くときに確かめるべきことは？〔新聞3〕",
+    "answer": "事実が正しいか",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "事実が正しいか",
+      "紙が重いか",
+      "鉛筆が新しいか",
+      "文字数が必ず同じか"
+    ]
+  },
+  {
+    "id": "g4-ja-246",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事の内容がひと目で分かるように短くつけるものは？〔新聞4〕",
+    "answer": "見出し",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "見出し",
+      "感想",
+      "題名だけ",
+      "ページ番号"
+    ]
+  },
+  {
+    "id": "g4-ja-247",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "新聞を作る前に最初に決めることは？〔新聞4〕",
+    "answer": "伝えたいこと",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "伝えたいこと",
+      "文字の色だけ",
+      "紙の大きさだけ",
+      "飾りの数"
+    ]
+  },
+  {
+    "id": "g4-ja-248",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "写真や図につけると分かりやすいものは？〔新聞4〕",
+    "answer": "説明",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "説明",
+      "なぞなぞ",
+      "感想だけ",
+      "答え"
+    ]
+  },
+  {
+    "id": "g4-ja-249",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "集めた情報をそのまま全部書くのではなく、何をする？〔新聞4〕",
+    "answer": "必要な情報を選ぶ",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "必要な情報を選ぶ",
+      "順番を考えず書く",
+      "同じ文をくり返す",
+      "文字を小さくする"
+    ]
+  },
+  {
+    "id": "g4-ja-250",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事を書くときに確かめるべきことは？〔新聞4〕",
+    "answer": "事実が正しいか",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "事実が正しいか",
+      "紙が重いか",
+      "鉛筆が新しいか",
+      "文字数が必ず同じか"
+    ]
+  },
+  {
+    "id": "g4-ja-251",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事の内容がひと目で分かるように短くつけるものは？〔新聞5〕",
+    "answer": "見出し",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "見出し",
+      "感想",
+      "題名だけ",
+      "ページ番号"
+    ]
+  },
+  {
+    "id": "g4-ja-252",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "新聞を作る前に最初に決めることは？〔新聞5〕",
+    "answer": "伝えたいこと",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "伝えたいこと",
+      "文字の色だけ",
+      "紙の大きさだけ",
+      "飾りの数"
+    ]
+  },
+  {
+    "id": "g4-ja-253",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "写真や図につけると分かりやすいものは？〔新聞5〕",
+    "answer": "説明",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "説明",
+      "なぞなぞ",
+      "感想だけ",
+      "答え"
+    ]
+  },
+  {
+    "id": "g4-ja-254",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "集めた情報をそのまま全部書くのではなく、何をする？〔新聞5〕",
+    "answer": "必要な情報を選ぶ",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "必要な情報を選ぶ",
+      "順番を考えず書く",
+      "同じ文をくり返す",
+      "文字を小さくする"
+    ]
+  },
+  {
+    "id": "g4-ja-255",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事を書くときに確かめるべきことは？〔新聞5〕",
+    "answer": "事実が正しいか",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "事実が正しいか",
+      "紙が重いか",
+      "鉛筆が新しいか",
+      "文字数が必ず同じか"
+    ]
+  },
+  {
+    "id": "g4-ja-256",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事の内容がひと目で分かるように短くつけるものは？〔新聞6〕",
+    "answer": "見出し",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "見出し",
+      "感想",
+      "題名だけ",
+      "ページ番号"
+    ]
+  },
+  {
+    "id": "g4-ja-257",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "新聞を作る前に最初に決めることは？〔新聞6〕",
+    "answer": "伝えたいこと",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "伝えたいこと",
+      "文字の色だけ",
+      "紙の大きさだけ",
+      "飾りの数"
+    ]
+  },
+  {
+    "id": "g4-ja-258",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "写真や図につけると分かりやすいものは？〔新聞6〕",
+    "answer": "説明",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "説明",
+      "なぞなぞ",
+      "感想だけ",
+      "答え"
+    ]
+  },
+  {
+    "id": "g4-ja-259",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "集めた情報をそのまま全部書くのではなく、何をする？〔新聞6〕",
+    "answer": "必要な情報を選ぶ",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "必要な情報を選ぶ",
+      "順番を考えず書く",
+      "同じ文をくり返す",
+      "文字を小さくする"
+    ]
+  },
+  {
+    "id": "g4-ja-260",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事を書くときに確かめるべきことは？〔新聞6〕",
+    "answer": "事実が正しいか",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "事実が正しいか",
+      "紙が重いか",
+      "鉛筆が新しいか",
+      "文字数が必ず同じか"
+    ]
+  },
+  {
+    "id": "g4-ja-261",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事の内容がひと目で分かるように短くつけるものは？〔新聞7〕",
+    "answer": "見出し",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "見出し",
+      "感想",
+      "題名だけ",
+      "ページ番号"
+    ]
+  },
+  {
+    "id": "g4-ja-262",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "新聞を作る前に最初に決めることは？〔新聞7〕",
+    "answer": "伝えたいこと",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "伝えたいこと",
+      "文字の色だけ",
+      "紙の大きさだけ",
+      "飾りの数"
+    ]
+  },
+  {
+    "id": "g4-ja-263",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "写真や図につけると分かりやすいものは？〔新聞7〕",
+    "answer": "説明",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "説明",
+      "なぞなぞ",
+      "感想だけ",
+      "答え"
+    ]
+  },
+  {
+    "id": "g4-ja-264",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "集めた情報をそのまま全部書くのではなく、何をする？〔新聞7〕",
+    "answer": "必要な情報を選ぶ",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "必要な情報を選ぶ",
+      "順番を考えず書く",
+      "同じ文をくり返す",
+      "文字を小さくする"
+    ]
+  },
+  {
+    "id": "g4-ja-265",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事を書くときに確かめるべきことは？〔新聞7〕",
+    "answer": "事実が正しいか",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "事実が正しいか",
+      "紙が重いか",
+      "鉛筆が新しいか",
+      "文字数が必ず同じか"
+    ]
+  },
+  {
+    "id": "g4-ja-266",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事の内容がひと目で分かるように短くつけるものは？〔新聞8〕",
+    "answer": "見出し",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "見出し",
+      "感想",
+      "題名だけ",
+      "ページ番号"
+    ]
+  },
+  {
+    "id": "g4-ja-267",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "新聞を作る前に最初に決めることは？〔新聞8〕",
+    "answer": "伝えたいこと",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "伝えたいこと",
+      "文字の色だけ",
+      "紙の大きさだけ",
+      "飾りの数"
+    ]
+  },
+  {
+    "id": "g4-ja-268",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "写真や図につけると分かりやすいものは？〔新聞8〕",
+    "answer": "説明",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "説明",
+      "なぞなぞ",
+      "感想だけ",
+      "答え"
+    ]
+  },
+  {
+    "id": "g4-ja-269",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "集めた情報をそのまま全部書くのではなく、何をする？〔新聞8〕",
+    "answer": "必要な情報を選ぶ",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "必要な情報を選ぶ",
+      "順番を考えず書く",
+      "同じ文をくり返す",
+      "文字を小さくする"
+    ]
+  },
+  {
+    "id": "g4-ja-270",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "新聞を作ろう",
+    "question": "記事を書くときに確かめるべきことは？〔新聞8〕",
+    "answer": "事実が正しいか",
+    "explanation": "読み手に正確で分かりやすく伝える工夫を考えます。",
+    "type": "choice",
+    "choices": [
+      "事実が正しいか",
+      "紙が重いか",
+      "鉛筆が新しいか",
+      "文字数が必ず同じか"
+    ]
+  },
+  {
+    "id": "g4-ja-271",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "四年生は「おすすめ本コーナー」について調べるため、利用者へのアンケートを行った。その結果、参加する人が増えた。\n何について調べましたか。",
+    "answer": "おすすめ本コーナー",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "おすすめ本コーナー",
+      "学校新聞",
+      "植物の観察記録",
+      "リサイクル活動"
+    ]
+  },
+  {
+    "id": "g4-ja-272",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "図書委員は「おすすめ本コーナー」について調べるため、利用者へのアンケートを行った。その結果、参加する人が増えた。\nどのような方法で調べましたか。",
+    "answer": "利用者へのアンケートを行った",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "分別方法をポスターで伝えた",
+      "取材した内容を短くまとめた",
+      "利用者へのアンケートを行った",
+      "毎朝同じ時刻に記録した"
+    ]
+  },
+  {
+    "id": "g4-ja-273",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "科学クラブは「植物の観察記録」について調べるため、利用者へのアンケートを行った。その結果、参加する人が増えた。\n調べた結果、どうなりましたか。",
+    "answer": "参加する人が増えた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "安全に気をつける人が増えた",
+      "変化が分かりやすくなった",
+      "参加する人が増えた",
+      "記事が読みやすくなった"
+    ]
+  },
+  {
+    "id": "g4-ja-274",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "新聞係は「植物の観察記録」について調べるため、毎朝同じ時刻に記録した。その結果、参加する人が増えた。\n何について調べましたか。",
+    "answer": "植物の観察記録",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "リサイクル活動",
+      "おすすめ本コーナー",
+      "植物の観察記録",
+      "学校新聞"
+    ]
+  },
+  {
+    "id": "g4-ja-275",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "園芸委員は「地域の安全マップ」について調べるため、毎朝同じ時刻に記録した。その結果、参加する人が増えた。\nどのような方法で調べましたか。",
+    "answer": "毎朝同じ時刻に記録した",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "毎朝同じ時刻に記録した",
+      "利用者へのアンケートを行った",
+      "分別方法をポスターで伝えた",
+      "取材した内容を短くまとめた"
+    ]
+  },
+  {
+    "id": "g4-ja-276",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "四年生は「地域の安全マップ」について調べるため、毎朝同じ時刻に記録した。その結果、参加する人が増えた。\n調べた結果、どうなりましたか。",
+    "answer": "参加する人が増えた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "ごみの量が減った",
+      "参加する人が増えた",
+      "記事が読みやすくなった",
+      "変化が分かりやすくなった"
+    ]
+  },
+  {
+    "id": "g4-ja-277",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "図書委員は「学校新聞」について調べるため、危険な場所を実際に歩いて調べた。その結果、参加する人が増えた。\n何について調べましたか。",
+    "answer": "学校新聞",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "リサイクル活動",
+      "おすすめ本コーナー",
+      "学校新聞",
+      "地域の安全マップ"
+    ]
+  },
+  {
+    "id": "g4-ja-278",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "科学クラブは「学校新聞」について調べるため、危険な場所を実際に歩いて調べた。その結果、変化が分かりやすくなった。\nどのような方法で調べましたか。",
+    "answer": "危険な場所を実際に歩いて調べた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "毎朝同じ時刻に記録した",
+      "危険な場所を実際に歩いて調べた",
+      "分別方法をポスターで伝えた",
+      "取材した内容を短くまとめた"
+    ]
+  },
+  {
+    "id": "g4-ja-279",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "新聞係は「リサイクル活動」について調べるため、危険な場所を実際に歩いて調べた。その結果、変化が分かりやすくなった。\n調べた結果、どうなりましたか。",
+    "answer": "変化が分かりやすくなった",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "ごみの量が減った",
+      "記事が読みやすくなった",
+      "参加する人が増えた",
+      "変化が分かりやすくなった"
+    ]
+  },
+  {
+    "id": "g4-ja-280",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "園芸委員は「リサイクル活動」について調べるため、取材した内容を短くまとめた。その結果、変化が分かりやすくなった。\n何について調べましたか。",
+    "answer": "リサイクル活動",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "リサイクル活動",
+      "おすすめ本コーナー",
+      "植物の観察記録",
+      "地域の安全マップ"
+    ]
+  },
+  {
+    "id": "g4-ja-281",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "四年生は「おすすめ本コーナー」について調べるため、取材した内容を短くまとめた。その結果、変化が分かりやすくなった。\nどのような方法で調べましたか。",
+    "answer": "取材した内容を短くまとめた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "危険な場所を実際に歩いて調べた",
+      "毎朝同じ時刻に記録した",
+      "利用者へのアンケートを行った",
+      "取材した内容を短くまとめた"
+    ]
+  },
+  {
+    "id": "g4-ja-282",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "図書委員は「おすすめ本コーナー」について調べるため、取材した内容を短くまとめた。その結果、変化が分かりやすくなった。\n調べた結果、どうなりましたか。",
+    "answer": "変化が分かりやすくなった",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "参加する人が増えた",
+      "ごみの量が減った",
+      "記事が読みやすくなった",
+      "変化が分かりやすくなった"
+    ]
+  },
+  {
+    "id": "g4-ja-283",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "科学クラブは「植物の観察記録」について調べるため、分別方法をポスターで伝えた。その結果、変化が分かりやすくなった。\n何について調べましたか。",
+    "answer": "植物の観察記録",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "学校新聞",
+      "植物の観察記録",
+      "地域の安全マップ",
+      "リサイクル活動"
+    ]
+  },
+  {
+    "id": "g4-ja-284",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "新聞係は「植物の観察記録」について調べるため、分別方法をポスターで伝えた。その結果、変化が分かりやすくなった。\nどのような方法で調べましたか。",
+    "answer": "分別方法をポスターで伝えた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "分別方法をポスターで伝えた",
+      "毎朝同じ時刻に記録した",
+      "取材した内容を短くまとめた",
+      "利用者へのアンケートを行った"
+    ]
+  },
+  {
+    "id": "g4-ja-285",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "園芸委員は「地域の安全マップ」について調べるため、分別方法をポスターで伝えた。その結果、安全に気をつける人が増えた。\n調べた結果、どうなりましたか。",
+    "answer": "安全に気をつける人が増えた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "記事が読みやすくなった",
+      "安全に気をつける人が増えた",
+      "ごみの量が減った",
+      "参加する人が増えた"
+    ]
+  },
+  {
+    "id": "g4-ja-286",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "四年生は「地域の安全マップ」について調べるため、利用者へのアンケートを行った。その結果、安全に気をつける人が増えた。\n何について調べましたか。",
+    "answer": "地域の安全マップ",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "おすすめ本コーナー",
+      "リサイクル活動",
+      "植物の観察記録",
+      "地域の安全マップ"
+    ]
+  },
+  {
+    "id": "g4-ja-287",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "図書委員は「学校新聞」について調べるため、利用者へのアンケートを行った。その結果、安全に気をつける人が増えた。\nどのような方法で調べましたか。",
+    "answer": "利用者へのアンケートを行った",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "危険な場所を実際に歩いて調べた",
+      "分別方法をポスターで伝えた",
+      "利用者へのアンケートを行った",
+      "毎朝同じ時刻に記録した"
+    ]
+  },
+  {
+    "id": "g4-ja-288",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "科学クラブは「学校新聞」について調べるため、利用者へのアンケートを行った。その結果、安全に気をつける人が増えた。\n調べた結果、どうなりましたか。",
+    "answer": "安全に気をつける人が増えた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "変化が分かりやすくなった",
+      "安全に気をつける人が増えた",
+      "ごみの量が減った",
+      "参加する人が増えた"
+    ]
+  },
+  {
+    "id": "g4-ja-289",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "新聞係は「リサイクル活動」について調べるため、毎朝同じ時刻に記録した。その結果、安全に気をつける人が増えた。\n何について調べましたか。",
+    "answer": "リサイクル活動",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "おすすめ本コーナー",
+      "リサイクル活動",
+      "学校新聞",
+      "地域の安全マップ"
+    ]
+  },
+  {
+    "id": "g4-ja-290",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "園芸委員は「リサイクル活動」について調べるため、毎朝同じ時刻に記録した。その結果、安全に気をつける人が増えた。\nどのような方法で調べましたか。",
+    "answer": "毎朝同じ時刻に記録した",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "取材した内容を短くまとめた",
+      "利用者へのアンケートを行った",
+      "毎朝同じ時刻に記録した",
+      "危険な場所を実際に歩いて調べた"
+    ]
+  },
+  {
+    "id": "g4-ja-291",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "四年生は「おすすめ本コーナー」について調べるため、毎朝同じ時刻に記録した。その結果、安全に気をつける人が増えた。\n調べた結果、どうなりましたか。",
+    "answer": "安全に気をつける人が増えた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "記事が読みやすくなった",
+      "変化が分かりやすくなった",
+      "安全に気をつける人が増えた",
+      "参加する人が増えた"
+    ]
+  },
+  {
+    "id": "g4-ja-292",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "図書委員は「おすすめ本コーナー」について調べるため、危険な場所を実際に歩いて調べた。その結果、記事が読みやすくなった。\n何について調べましたか。",
+    "answer": "おすすめ本コーナー",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "植物の観察記録",
+      "地域の安全マップ",
+      "学校新聞",
+      "おすすめ本コーナー"
+    ]
+  },
+  {
+    "id": "g4-ja-293",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "科学クラブは「植物の観察記録」について調べるため、危険な場所を実際に歩いて調べた。その結果、記事が読みやすくなった。\nどのような方法で調べましたか。",
+    "answer": "危険な場所を実際に歩いて調べた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "分別方法をポスターで伝えた",
+      "危険な場所を実際に歩いて調べた",
+      "毎朝同じ時刻に記録した",
+      "取材した内容を短くまとめた"
+    ]
+  },
+  {
+    "id": "g4-ja-294",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "新聞係は「植物の観察記録」について調べるため、危険な場所を実際に歩いて調べた。その結果、記事が読みやすくなった。\n調べた結果、どうなりましたか。",
+    "answer": "記事が読みやすくなった",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "記事が読みやすくなった",
+      "ごみの量が減った",
+      "安全に気をつける人が増えた",
+      "変化が分かりやすくなった"
+    ]
+  },
+  {
+    "id": "g4-ja-295",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "園芸委員は「地域の安全マップ」について調べるため、取材した内容を短くまとめた。その結果、記事が読みやすくなった。\n何について調べましたか。",
+    "answer": "地域の安全マップ",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "地域の安全マップ",
+      "学校新聞",
+      "植物の観察記録",
+      "おすすめ本コーナー"
+    ]
+  },
+  {
+    "id": "g4-ja-296",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "四年生は「地域の安全マップ」について調べるため、取材した内容を短くまとめた。その結果、記事が読みやすくなった。\nどのような方法で調べましたか。",
+    "answer": "取材した内容を短くまとめた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "危険な場所を実際に歩いて調べた",
+      "分別方法をポスターで伝えた",
+      "取材した内容を短くまとめた",
+      "毎朝同じ時刻に記録した"
+    ]
+  },
+  {
+    "id": "g4-ja-297",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "図書委員は「学校新聞」について調べるため、取材した内容を短くまとめた。その結果、記事が読みやすくなった。\n調べた結果、どうなりましたか。",
+    "answer": "記事が読みやすくなった",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "参加する人が増えた",
+      "変化が分かりやすくなった",
+      "ごみの量が減った",
+      "記事が読みやすくなった"
+    ]
+  },
+  {
+    "id": "g4-ja-298",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "科学クラブは「学校新聞」について調べるため、分別方法をポスターで伝えた。その結果、記事が読みやすくなった。\n何について調べましたか。",
+    "answer": "学校新聞",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "地域の安全マップ",
+      "リサイクル活動",
+      "学校新聞",
+      "おすすめ本コーナー"
+    ]
+  },
+  {
+    "id": "g4-ja-299",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "新聞係は「リサイクル活動」について調べるため、分別方法をポスターで伝えた。その結果、ごみの量が減った。\nどのような方法で調べましたか。",
+    "answer": "分別方法をポスターで伝えた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "利用者へのアンケートを行った",
+      "毎朝同じ時刻に記録した",
+      "取材した内容を短くまとめた",
+      "分別方法をポスターで伝えた"
+    ]
+  },
+  {
+    "id": "g4-ja-300",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "園芸委員は「リサイクル活動」について調べるため、分別方法をポスターで伝えた。その結果、ごみの量が減った。\n調べた結果、どうなりましたか。",
+    "answer": "ごみの量が減った",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "ごみの量が減った",
+      "参加する人が増えた",
+      "安全に気をつける人が増えた",
+      "変化が分かりやすくなった"
+    ]
+  },
+  {
+    "id": "g4-ja-301",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "四年生は「おすすめ本コーナー」について調べるため、利用者へのアンケートを行った。その結果、ごみの量が減った。\n何について調べましたか。",
+    "answer": "おすすめ本コーナー",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "おすすめ本コーナー",
+      "植物の観察記録",
+      "学校新聞",
+      "リサイクル活動"
+    ]
+  },
+  {
+    "id": "g4-ja-302",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "図書委員は「おすすめ本コーナー」について調べるため、利用者へのアンケートを行った。その結果、ごみの量が減った。\nどのような方法で調べましたか。",
+    "answer": "利用者へのアンケートを行った",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "毎朝同じ時刻に記録した",
+      "危険な場所を実際に歩いて調べた",
+      "分別方法をポスターで伝えた",
+      "利用者へのアンケートを行った"
+    ]
+  },
+  {
+    "id": "g4-ja-303",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "科学クラブは「植物の観察記録」について調べるため、利用者へのアンケートを行った。その結果、ごみの量が減った。\n調べた結果、どうなりましたか。",
+    "answer": "ごみの量が減った",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "変化が分かりやすくなった",
+      "ごみの量が減った",
+      "記事が読みやすくなった",
+      "安全に気をつける人が増えた"
+    ]
+  },
+  {
+    "id": "g4-ja-304",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "新聞係は「植物の観察記録」について調べるため、毎朝同じ時刻に記録した。その結果、ごみの量が減った。\n何について調べましたか。",
+    "answer": "植物の観察記録",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "学校新聞",
+      "植物の観察記録",
+      "地域の安全マップ",
+      "リサイクル活動"
+    ]
+  },
+  {
+    "id": "g4-ja-305",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "園芸委員は「地域の安全マップ」について調べるため、毎朝同じ時刻に記録した。その結果、ごみの量が減った。\nどのような方法で調べましたか。",
+    "answer": "毎朝同じ時刻に記録した",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "分別方法をポスターで伝えた",
+      "毎朝同じ時刻に記録した",
+      "危険な場所を実際に歩いて調べた",
+      "利用者へのアンケートを行った"
+    ]
+  },
+  {
+    "id": "g4-ja-306",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "科学クラブは「学校新聞」について調べるため、危険な場所を実際に歩いて調べた。その結果、参加する人が増えた。\nどのような方法で調べましたか。",
+    "answer": "危険な場所を実際に歩いて調べた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "取材した内容を短くまとめた",
+      "毎朝同じ時刻に記録した",
+      "分別方法をポスターで伝えた",
+      "危険な場所を実際に歩いて調べた"
+    ]
+  },
+  {
+    "id": "g4-ja-307",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "新聞係は「リサイクル活動」について調べるため、危険な場所を実際に歩いて調べた。その結果、参加する人が増えた。\n調べた結果、どうなりましたか。",
+    "answer": "参加する人が増えた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "ごみの量が減った",
+      "記事が読みやすくなった",
+      "変化が分かりやすくなった",
+      "参加する人が増えた"
+    ]
+  },
+  {
+    "id": "g4-ja-308",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "園芸委員は「リサイクル活動」について調べるため、取材した内容を短くまとめた。その結果、参加する人が増えた。\n何について調べましたか。",
+    "answer": "リサイクル活動",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "地域の安全マップ",
+      "植物の観察記録",
+      "学校新聞",
+      "リサイクル活動"
+    ]
+  },
+  {
+    "id": "g4-ja-309",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "四年生は「おすすめ本コーナー」について調べるため、取材した内容を短くまとめた。その結果、参加する人が増えた。\nどのような方法で調べましたか。",
+    "answer": "取材した内容を短くまとめた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "利用者へのアンケートを行った",
+      "危険な場所を実際に歩いて調べた",
+      "取材した内容を短くまとめた",
+      "毎朝同じ時刻に記録した"
+    ]
+  },
+  {
+    "id": "g4-ja-310",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "図書委員は「おすすめ本コーナー」について調べるため、取材した内容を短くまとめた。その結果、参加する人が増えた。\n調べた結果、どうなりましたか。",
+    "answer": "参加する人が増えた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "変化が分かりやすくなった",
+      "参加する人が増えた",
+      "ごみの量が減った",
+      "安全に気をつける人が増えた"
+    ]
+  },
+  {
+    "id": "g4-ja-311",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "園芸委員は「地域の安全マップ」について調べるため、分別方法をポスターで伝えた。その結果、変化が分かりやすくなった。\n調べた結果、どうなりましたか。",
+    "answer": "変化が分かりやすくなった",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "変化が分かりやすくなった",
+      "ごみの量が減った",
+      "安全に気をつける人が増えた",
+      "記事が読みやすくなった"
+    ]
+  },
+  {
+    "id": "g4-ja-312",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "四年生は「地域の安全マップ」について調べるため、利用者へのアンケートを行った。その結果、変化が分かりやすくなった。\n何について調べましたか。",
+    "answer": "地域の安全マップ",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "地域の安全マップ",
+      "おすすめ本コーナー",
+      "植物の観察記録",
+      "リサイクル活動"
+    ]
+  },
+  {
+    "id": "g4-ja-313",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "図書委員は「学校新聞」について調べるため、利用者へのアンケートを行った。その結果、変化が分かりやすくなった。\nどのような方法で調べましたか。",
+    "answer": "利用者へのアンケートを行った",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "危険な場所を実際に歩いて調べた",
+      "取材した内容を短くまとめた",
+      "分別方法をポスターで伝えた",
+      "利用者へのアンケートを行った"
+    ]
+  },
+  {
+    "id": "g4-ja-314",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "科学クラブは「学校新聞」について調べるため、利用者へのアンケートを行った。その結果、変化が分かりやすくなった。\n調べた結果、どうなりましたか。",
+    "answer": "変化が分かりやすくなった",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "記事が読みやすくなった",
+      "変化が分かりやすくなった",
+      "ごみの量が減った",
+      "参加する人が増えた"
+    ]
+  },
+  {
+    "id": "g4-ja-315",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "新聞係は「リサイクル活動」について調べるため、毎朝同じ時刻に記録した。その結果、変化が分かりやすくなった。\n何について調べましたか。",
+    "answer": "リサイクル活動",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "地域の安全マップ",
+      "リサイクル活動",
+      "植物の観察記録",
+      "学校新聞"
+    ]
+  },
+  {
+    "id": "g4-ja-316",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "図書委員は「おすすめ本コーナー」について調べるため、危険な場所を実際に歩いて調べた。その結果、安全に気をつける人が増えた。\n何について調べましたか。",
+    "answer": "おすすめ本コーナー",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "おすすめ本コーナー",
+      "リサイクル活動",
+      "植物の観察記録",
+      "学校新聞"
+    ]
+  },
+  {
+    "id": "g4-ja-317",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "科学クラブは「植物の観察記録」について調べるため、危険な場所を実際に歩いて調べた。その結果、安全に気をつける人が増えた。\nどのような方法で調べましたか。",
+    "answer": "危険な場所を実際に歩いて調べた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "危険な場所を実際に歩いて調べた",
+      "毎朝同じ時刻に記録した",
+      "取材した内容を短くまとめた",
+      "利用者へのアンケートを行った"
+    ]
+  },
+  {
+    "id": "g4-ja-318",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "新聞係は「植物の観察記録」について調べるため、危険な場所を実際に歩いて調べた。その結果、安全に気をつける人が増えた。\n調べた結果、どうなりましたか。",
+    "answer": "安全に気をつける人が増えた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "安全に気をつける人が増えた",
+      "変化が分かりやすくなった",
+      "ごみの量が減った",
+      "記事が読みやすくなった"
+    ]
+  },
+  {
+    "id": "g4-ja-319",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "園芸委員は「地域の安全マップ」について調べるため、取材した内容を短くまとめた。その結果、安全に気をつける人が増えた。\n何について調べましたか。",
+    "answer": "地域の安全マップ",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "地域の安全マップ",
+      "リサイクル活動",
+      "学校新聞",
+      "植物の観察記録"
+    ]
+  },
+  {
+    "id": "g4-ja-320",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "四年生は「地域の安全マップ」について調べるため、取材した内容を短くまとめた。その結果、安全に気をつける人が増えた。\nどのような方法で調べましたか。",
+    "answer": "取材した内容を短くまとめた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "利用者へのアンケートを行った",
+      "危険な場所を実際に歩いて調べた",
+      "取材した内容を短くまとめた",
+      "毎朝同じ時刻に記録した"
+    ]
+  },
+  {
+    "id": "g4-ja-321",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "新聞係は「リサイクル活動」について調べるため、分別方法をポスターで伝えた。その結果、記事が読みやすくなった。\nどのような方法で調べましたか。",
+    "answer": "分別方法をポスターで伝えた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "危険な場所を実際に歩いて調べた",
+      "毎朝同じ時刻に記録した",
+      "分別方法をポスターで伝えた",
+      "利用者へのアンケートを行った"
+    ]
+  },
+  {
+    "id": "g4-ja-322",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "園芸委員は「リサイクル活動」について調べるため、分別方法をポスターで伝えた。その結果、記事が読みやすくなった。\n調べた結果、どうなりましたか。",
+    "answer": "記事が読みやすくなった",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "参加する人が増えた",
+      "変化が分かりやすくなった",
+      "記事が読みやすくなった",
+      "ごみの量が減った"
+    ]
+  },
+  {
+    "id": "g4-ja-323",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "四年生は「おすすめ本コーナー」について調べるため、利用者へのアンケートを行った。その結果、記事が読みやすくなった。\n何について調べましたか。",
+    "answer": "おすすめ本コーナー",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "地域の安全マップ",
+      "リサイクル活動",
+      "おすすめ本コーナー",
+      "植物の観察記録"
+    ]
+  },
+  {
+    "id": "g4-ja-324",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "図書委員は「おすすめ本コーナー」について調べるため、利用者へのアンケートを行った。その結果、記事が読みやすくなった。\nどのような方法で調べましたか。",
+    "answer": "利用者へのアンケートを行った",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "危険な場所を実際に歩いて調べた",
+      "利用者へのアンケートを行った",
+      "取材した内容を短くまとめた",
+      "毎朝同じ時刻に記録した"
+    ]
+  },
+  {
+    "id": "g4-ja-325",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "科学クラブは「植物の観察記録」について調べるため、利用者へのアンケートを行った。その結果、記事が読みやすくなった。\n調べた結果、どうなりましたか。",
+    "answer": "記事が読みやすくなった",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "ごみの量が減った",
+      "変化が分かりやすくなった",
+      "安全に気をつける人が増えた",
+      "記事が読みやすくなった"
+    ]
+  },
+  {
+    "id": "g4-ja-326",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "四年生は「地域の安全マップ」について調べるため、毎朝同じ時刻に記録した。その結果、ごみの量が減った。\n調べた結果、どうなりましたか。",
+    "answer": "ごみの量が減った",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "変化が分かりやすくなった",
+      "参加する人が増えた",
+      "ごみの量が減った",
+      "安全に気をつける人が増えた"
+    ]
+  },
+  {
+    "id": "g4-ja-327",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "図書委員は「学校新聞」について調べるため、危険な場所を実際に歩いて調べた。その結果、ごみの量が減った。\n何について調べましたか。",
+    "answer": "学校新聞",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "植物の観察記録",
+      "学校新聞",
+      "地域の安全マップ",
+      "リサイクル活動"
+    ]
+  },
+  {
+    "id": "g4-ja-328",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "科学クラブは「学校新聞」について調べるため、危険な場所を実際に歩いて調べた。その結果、ごみの量が減った。\nどのような方法で調べましたか。",
+    "answer": "危険な場所を実際に歩いて調べた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "危険な場所を実際に歩いて調べた",
+      "取材した内容を短くまとめた",
+      "毎朝同じ時刻に記録した",
+      "利用者へのアンケートを行った"
+    ]
+  },
+  {
+    "id": "g4-ja-329",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "新聞係は「リサイクル活動」について調べるため、危険な場所を実際に歩いて調べた。その結果、ごみの量が減った。\n調べた結果、どうなりましたか。",
+    "answer": "ごみの量が減った",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "安全に気をつける人が増えた",
+      "記事が読みやすくなった",
+      "変化が分かりやすくなった",
+      "ごみの量が減った"
+    ]
+  },
+  {
+    "id": "g4-ja-330",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "園芸委員は「リサイクル活動」について調べるため、取材した内容を短くまとめた。その結果、ごみの量が減った。\n何について調べましたか。",
+    "answer": "リサイクル活動",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "リサイクル活動",
+      "おすすめ本コーナー",
+      "学校新聞",
+      "植物の観察記録"
+    ]
+  },
+  {
+    "id": "g4-ja-331",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "科学クラブは「植物の観察記録」について調べるため、分別方法をポスターで伝えた。その結果、参加する人が増えた。\n何について調べましたか。",
+    "answer": "植物の観察記録",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "地域の安全マップ",
+      "植物の観察記録",
+      "おすすめ本コーナー",
+      "リサイクル活動"
+    ]
+  },
+  {
+    "id": "g4-ja-332",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "新聞係は「植物の観察記録」について調べるため、分別方法をポスターで伝えた。その結果、参加する人が増えた。\nどのような方法で調べましたか。",
+    "answer": "分別方法をポスターで伝えた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "毎朝同じ時刻に記録した",
+      "危険な場所を実際に歩いて調べた",
+      "取材した内容を短くまとめた",
+      "分別方法をポスターで伝えた"
+    ]
+  },
+  {
+    "id": "g4-ja-333",
+    "grade": 4,
+    "subject": "japanese",
+    "unit": "説明文を読む",
+    "question": "園芸委員は「地域の安全マップ」について調べるため、分別方法をポスターで伝えた。その結果、参加する人が増えた。\n調べた結果、どうなりましたか。",
+    "answer": "参加する人が増えた",
+    "explanation": "問いに対応する部分を本文から探します。",
+    "type": "choice",
+    "choices": [
+      "変化が分かりやすくなった",
+      "ごみの量が減った",
+      "参加する人が増えた",
+      "記事が読みやすくなった"
     ]
   }
 ]

@@ -4,14 +4,15 @@
     "grade": 2,
     "subject": "english",
     "unit": "あいさつ",
-    "question": "「おはよう」は英語で？",
+    "question": "「おはよう」は英語でどれ？",
     "answer": "Good morning.",
-    "explanation": "朝のあいさつです。",
+    "explanation": "場面に合う英語のあいさつを選びます。",
     "type": "choice",
     "choices": [
-      "Good night.",
       "Good morning.",
-      "Goodbye."
+      "Hello.",
+      "Please.",
+      "Good night."
     ]
   },
   {
@@ -19,209 +20,5311 @@
     "grade": 2,
     "subject": "english",
     "unit": "あいさつ",
-    "question": "「ありがとう」は英語で？",
-    "answer": "Thank you.",
-    "explanation": "感謝を伝える表現です。",
+    "question": "「Good morning.」の意味はどれ？",
+    "answer": "おはよう",
+    "explanation": "英語のあいさつの意味を確かめます。",
     "type": "choice",
     "choices": [
-      "Thank you.",
-      "Hello.",
-      "Sorry."
+      "おはよう",
+      "お願いします",
+      "さようなら",
+      "こんばんは"
     ]
   },
   {
     "id": "g2-en-003",
     "grade": 2,
     "subject": "english",
-    "unit": "数字",
-    "question": "three はいくつ？",
-    "answer": "3",
-    "explanation": "three＝3です。",
+    "unit": "あいさつ",
+    "question": "「こんにちは」は英語でどれ？",
+    "answer": "Hello.",
+    "explanation": "場面に合う英語のあいさつを選びます。",
     "type": "choice",
     "choices": [
-      "2",
-      "3",
-      "4"
+      "Hello.",
+      "Goodbye.",
+      "Good night.",
+      "Good evening."
     ]
   },
   {
     "id": "g2-en-004",
     "grade": 2,
     "subject": "english",
-    "unit": "数字",
-    "question": "「7」は英語で？",
-    "answer": "seven",
-    "explanation": "7はsevenです。",
+    "unit": "あいさつ",
+    "question": "「Hello.」の意味はどれ？",
+    "answer": "こんにちは",
+    "explanation": "英語のあいさつの意味を確かめます。",
     "type": "choice",
     "choices": [
-      "six",
-      "seven",
-      "eight"
+      "またね",
+      "こんにちは",
+      "おやすみ",
+      "ごめんなさい"
     ]
   },
   {
     "id": "g2-en-005",
     "grade": 2,
     "subject": "english",
-    "unit": "色",
-    "question": "red は何色？",
-    "answer": "赤",
-    "explanation": "red＝赤です。",
+    "unit": "あいさつ",
+    "question": "「こんばんは」は英語でどれ？",
+    "answer": "Good evening.",
+    "explanation": "場面に合う英語のあいさつを選びます。",
     "type": "choice",
     "choices": [
-      "青",
-      "赤",
-      "黄"
+      "Hello.",
+      "Good evening.",
+      "See you.",
+      "Good morning."
     ]
   },
   {
     "id": "g2-en-006",
     "grade": 2,
     "subject": "english",
-    "unit": "色",
-    "question": "「青」は英語で？",
-    "answer": "blue",
-    "explanation": "青はblueです。",
+    "unit": "あいさつ",
+    "question": "「Good evening.」の意味はどれ？",
+    "answer": "こんばんは",
+    "explanation": "英語のあいさつの意味を確かめます。",
     "type": "choice",
     "choices": [
-      "green",
-      "blue",
-      "black"
+      "さようなら",
+      "こんばんは",
+      "お願いします",
+      "ごめんなさい"
     ]
   },
   {
     "id": "g2-en-007",
     "grade": 2,
     "subject": "english",
-    "unit": "動物",
-    "question": "cat は何の動物？",
-    "answer": "ねこ",
-    "explanation": "cat＝ねこです。",
+    "unit": "あいさつ",
+    "question": "「おやすみ」は英語でどれ？",
+    "answer": "Good night.",
+    "explanation": "場面に合う英語のあいさつを選びます。",
     "type": "choice",
     "choices": [
-      "いぬ",
-      "ねこ",
-      "うさぎ"
+      "Good evening.",
+      "Good night.",
+      "Thank you.",
+      "Goodbye."
     ]
   },
   {
     "id": "g2-en-008",
     "grade": 2,
     "subject": "english",
-    "unit": "動物",
-    "question": "「いぬ」は英語で？",
-    "answer": "dog",
-    "explanation": "いぬはdogです。",
+    "unit": "あいさつ",
+    "question": "「Good night.」の意味はどれ？",
+    "answer": "おやすみ",
+    "explanation": "英語のあいさつの意味を確かめます。",
     "type": "choice",
     "choices": [
-      "dog",
-      "bird",
-      "fish"
+      "おはよう",
+      "こんにちは",
+      "おやすみ",
+      "お願いします"
     ]
   },
   {
     "id": "g2-en-009",
     "grade": 2,
     "subject": "english",
-    "unit": "食べ物",
-    "question": "apple は何？",
-    "answer": "りんご",
-    "explanation": "apple＝りんごです。",
+    "unit": "あいさつ",
+    "question": "「ありがとう」は英語でどれ？",
+    "answer": "Thank you.",
+    "explanation": "場面に合う英語のあいさつを選びます。",
     "type": "choice",
     "choices": [
-      "みかん",
-      "りんご",
-      "ぶどう"
+      "Thank you.",
+      "See you.",
+      "Good morning.",
+      "Please."
     ]
   },
   {
     "id": "g2-en-010",
     "grade": 2,
     "subject": "english",
-    "unit": "食べ物",
-    "question": "「バナナ」は英語で？",
-    "answer": "banana",
-    "explanation": "バナナはbananaです。",
+    "unit": "あいさつ",
+    "question": "「Thank you.」の意味はどれ？",
+    "answer": "ありがとう",
+    "explanation": "英語のあいさつの意味を確かめます。",
     "type": "choice",
     "choices": [
-      "apple",
-      "banana",
-      "orange"
+      "さようなら",
+      "元気ですか",
+      "お願いします",
+      "ありがとう"
     ]
   },
   {
     "id": "g2-en-011",
     "grade": 2,
     "subject": "english",
-    "unit": "アルファベット",
-    "question": "Aの次の文字は？",
-    "answer": "B",
-    "explanation": "アルファベット順でAの次はBです。",
+    "unit": "あいさつ",
+    "question": "「さようなら」は英語でどれ？",
+    "answer": "Goodbye.",
+    "explanation": "場面に合う英語のあいさつを選びます。",
     "type": "choice",
     "choices": [
-      "B",
-      "C",
-      "D"
+      "Goodbye.",
+      "Please.",
+      "Hello.",
+      "Thank you."
     ]
   },
   {
     "id": "g2-en-012",
     "grade": 2,
     "subject": "english",
-    "unit": "アルファベット",
-    "question": "小文字の「D」はどれ？",
-    "answer": "d",
-    "explanation": "Dの小文字はdです。",
+    "unit": "あいさつ",
+    "question": "「Goodbye.」の意味はどれ？",
+    "answer": "さようなら",
+    "explanation": "英語のあいさつの意味を確かめます。",
     "type": "choice",
     "choices": [
-      "b",
-      "d",
-      "p"
+      "お願いします",
+      "さようなら",
+      "おやすみ",
+      "元気ですか"
     ]
   },
   {
     "id": "g2-en-013",
     "grade": 2,
     "subject": "english",
-    "unit": "自己紹介",
-    "question": "「わたしはユキです」に近い英語は？",
-    "answer": "I am Yuki.",
-    "explanation": "名前を伝えるときは I am ～. が使えます。",
+    "unit": "あいさつ",
+    "question": "「またね」は英語でどれ？",
+    "answer": "See you.",
+    "explanation": "場面に合う英語のあいさつを選びます。",
     "type": "choice",
     "choices": [
-      "I am Yuki.",
-      "You are Yuki.",
-      "Goodbye, Yuki."
+      "Good morning.",
+      "Good evening.",
+      "How are you?",
+      "See you."
     ]
   },
   {
     "id": "g2-en-014",
     "grade": 2,
     "subject": "english",
-    "unit": "気持ち",
-    "question": "happy はどんな気持ち？",
-    "answer": "うれしい",
-    "explanation": "happy＝うれしいです。",
+    "unit": "あいさつ",
+    "question": "「See you.」の意味はどれ？",
+    "answer": "またね",
+    "explanation": "英語のあいさつの意味を確かめます。",
     "type": "choice",
     "choices": [
-      "かなしい",
-      "うれしい",
-      "おこっている"
+      "おやすみ",
+      "おはよう",
+      "またね",
+      "こんにちは"
     ]
   },
   {
     "id": "g2-en-015",
     "grade": 2,
     "subject": "english",
-    "unit": "返事",
-    "question": "How are you? に元気だと答えるなら？",
-    "answer": "I am fine.",
-    "explanation": "元気です、と答える表現です。",
+    "unit": "あいさつ",
+    "question": "「ごめんなさい」は英語でどれ？",
+    "answer": "Sorry.",
+    "explanation": "場面に合う英語のあいさつを選びます。",
     "type": "choice",
     "choices": [
-      "I am fine.",
-      "Good night.",
-      "Thank you."
+      "Please.",
+      "Good evening.",
+      "Sorry.",
+      "Hello."
+    ]
+  },
+  {
+    "id": "g2-en-016",
+    "grade": 2,
+    "subject": "english",
+    "unit": "あいさつ",
+    "question": "「Sorry.」の意味はどれ？",
+    "answer": "ごめんなさい",
+    "explanation": "英語のあいさつの意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "またね",
+      "お願いします",
+      "ごめんなさい",
+      "おやすみ"
+    ]
+  },
+  {
+    "id": "g2-en-017",
+    "grade": 2,
+    "subject": "english",
+    "unit": "あいさつ",
+    "question": "「お願いします」は英語でどれ？",
+    "answer": "Please.",
+    "explanation": "場面に合う英語のあいさつを選びます。",
+    "type": "choice",
+    "choices": [
+      "Please.",
+      "Thank you.",
+      "Goodbye.",
+      "Good night."
+    ]
+  },
+  {
+    "id": "g2-en-018",
+    "grade": 2,
+    "subject": "english",
+    "unit": "あいさつ",
+    "question": "「Please.」の意味はどれ？",
+    "answer": "お願いします",
+    "explanation": "英語のあいさつの意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "お願いします",
+      "さようなら",
+      "ありがとう",
+      "またね"
+    ]
+  },
+  {
+    "id": "g2-en-019",
+    "grade": 2,
+    "subject": "english",
+    "unit": "あいさつ",
+    "question": "「元気ですか」は英語でどれ？",
+    "answer": "How are you?",
+    "explanation": "場面に合う英語のあいさつを選びます。",
+    "type": "choice",
+    "choices": [
+      "Good evening.",
+      "Goodbye.",
+      "Please.",
+      "How are you?"
+    ]
+  },
+  {
+    "id": "g2-en-020",
+    "grade": 2,
+    "subject": "english",
+    "unit": "あいさつ",
+    "question": "「How are you?」の意味はどれ？",
+    "answer": "元気ですか",
+    "explanation": "英語のあいさつの意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "元気ですか",
+      "さようなら",
+      "ごめんなさい",
+      "おはよう"
+    ]
+  },
+  {
+    "id": "g2-en-021",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「赤」は英語でどれ？",
+    "answer": "red",
+    "explanation": "色の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "red",
+      "white",
+      "yellow",
+      "green"
+    ]
+  },
+  {
+    "id": "g2-en-022",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「red」の意味はどれ？",
+    "answer": "赤",
+    "explanation": "色の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "青",
+      "緑",
+      "ピンク",
+      "赤"
+    ]
+  },
+  {
+    "id": "g2-en-023",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「青」は英語でどれ？",
+    "answer": "blue",
+    "explanation": "色の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "white",
+      "yellow",
+      "blue",
+      "brown"
+    ]
+  },
+  {
+    "id": "g2-en-024",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「blue」の意味はどれ？",
+    "answer": "青",
+    "explanation": "色の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "茶色",
+      "ピンク",
+      "青",
+      "緑"
+    ]
+  },
+  {
+    "id": "g2-en-025",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「黄」は英語でどれ？",
+    "answer": "yellow",
+    "explanation": "色の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "white",
+      "yellow",
+      "brown",
+      "orange"
+    ]
+  },
+  {
+    "id": "g2-en-026",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「yellow」の意味はどれ？",
+    "answer": "黄",
+    "explanation": "色の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "黄",
+      "赤",
+      "茶色",
+      "紫"
+    ]
+  },
+  {
+    "id": "g2-en-027",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「緑」は英語でどれ？",
+    "answer": "green",
+    "explanation": "色の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "green",
+      "yellow",
+      "brown",
+      "purple"
+    ]
+  },
+  {
+    "id": "g2-en-028",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「green」の意味はどれ？",
+    "answer": "緑",
+    "explanation": "色の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "黄",
+      "黒",
+      "緑",
+      "白"
+    ]
+  },
+  {
+    "id": "g2-en-029",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「白」は英語でどれ？",
+    "answer": "white",
+    "explanation": "色の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "white",
+      "red",
+      "green",
+      "pink"
+    ]
+  },
+  {
+    "id": "g2-en-030",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「white」の意味はどれ？",
+    "answer": "白",
+    "explanation": "色の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "緑",
+      "茶色",
+      "赤",
+      "白"
+    ]
+  },
+  {
+    "id": "g2-en-031",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「黒」は英語でどれ？",
+    "answer": "black",
+    "explanation": "色の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "black",
+      "yellow",
+      "brown",
+      "purple"
+    ]
+  },
+  {
+    "id": "g2-en-032",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「black」の意味はどれ？",
+    "answer": "黒",
+    "explanation": "色の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "黄",
+      "黒",
+      "緑",
+      "紫"
+    ]
+  },
+  {
+    "id": "g2-en-033",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「ピンク」は英語でどれ？",
+    "answer": "pink",
+    "explanation": "色の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "orange",
+      "green",
+      "yellow",
+      "pink"
+    ]
+  },
+  {
+    "id": "g2-en-034",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「pink」の意味はどれ？",
+    "answer": "ピンク",
+    "explanation": "色の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "ピンク",
+      "黄",
+      "青",
+      "茶色"
+    ]
+  },
+  {
+    "id": "g2-en-035",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「オレンジ」は英語でどれ？",
+    "answer": "orange",
+    "explanation": "色の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "white",
+      "red",
+      "purple",
+      "orange"
+    ]
+  },
+  {
+    "id": "g2-en-036",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「orange」の意味はどれ？",
+    "answer": "オレンジ",
+    "explanation": "色の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "赤",
+      "オレンジ",
+      "白",
+      "黄"
+    ]
+  },
+  {
+    "id": "g2-en-037",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「紫」は英語でどれ？",
+    "answer": "purple",
+    "explanation": "色の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "orange",
+      "purple",
+      "white",
+      "brown"
+    ]
+  },
+  {
+    "id": "g2-en-038",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「purple」の意味はどれ？",
+    "answer": "紫",
+    "explanation": "色の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "黒",
+      "黄",
+      "紫",
+      "ピンク"
+    ]
+  },
+  {
+    "id": "g2-en-039",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「茶色」は英語でどれ？",
+    "answer": "brown",
+    "explanation": "色の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "red",
+      "brown",
+      "yellow",
+      "pink"
+    ]
+  },
+  {
+    "id": "g2-en-040",
+    "grade": 2,
+    "subject": "english",
+    "unit": "色",
+    "question": "「brown」の意味はどれ？",
+    "answer": "茶色",
+    "explanation": "色の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "オレンジ",
+      "茶色",
+      "緑",
+      "青"
+    ]
+  },
+  {
+    "id": "g2-en-041",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「犬」は英語でどれ？",
+    "answer": "dog",
+    "explanation": "動物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "monkey",
+      "rabbit",
+      "bird",
+      "dog"
+    ]
+  },
+  {
+    "id": "g2-en-042",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「dog」の意味はどれ？",
+    "answer": "犬",
+    "explanation": "動物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "犬",
+      "くま",
+      "ねこ",
+      "トラ"
+    ]
+  },
+  {
+    "id": "g2-en-043",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「ねこ」は英語でどれ？",
+    "answer": "cat",
+    "explanation": "動物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "dog",
+      "cat",
+      "bear",
+      "elephant"
+    ]
+  },
+  {
+    "id": "g2-en-044",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「cat」の意味はどれ？",
+    "answer": "ねこ",
+    "explanation": "動物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "ねこ",
+      "犬",
+      "うさぎ",
+      "ライオン"
+    ]
+  },
+  {
+    "id": "g2-en-045",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「鳥」は英語でどれ？",
+    "answer": "bird",
+    "explanation": "動物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "bird",
+      "cat",
+      "bear",
+      "elephant"
+    ]
+  },
+  {
+    "id": "g2-en-046",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「bird」の意味はどれ？",
+    "answer": "鳥",
+    "explanation": "動物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "トラ",
+      "鳥",
+      "魚",
+      "さる"
+    ]
+  },
+  {
+    "id": "g2-en-047",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「魚」は英語でどれ？",
+    "answer": "fish",
+    "explanation": "動物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "fish",
+      "cat",
+      "bird",
+      "tiger"
+    ]
+  },
+  {
+    "id": "g2-en-048",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「fish」の意味はどれ？",
+    "answer": "魚",
+    "explanation": "動物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "犬",
+      "ライオン",
+      "魚",
+      "うさぎ"
+    ]
+  },
+  {
+    "id": "g2-en-049",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「うさぎ」は英語でどれ？",
+    "answer": "rabbit",
+    "explanation": "動物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "cat",
+      "lion",
+      "bird",
+      "rabbit"
+    ]
+  },
+  {
+    "id": "g2-en-050",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「rabbit」の意味はどれ？",
+    "answer": "うさぎ",
+    "explanation": "動物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "ねこ",
+      "うさぎ",
+      "ぞう",
+      "トラ"
+    ]
+  },
+  {
+    "id": "g2-en-051",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「くま」は英語でどれ？",
+    "answer": "bear",
+    "explanation": "動物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "lion",
+      "bear",
+      "tiger",
+      "rabbit"
+    ]
+  },
+  {
+    "id": "g2-en-052",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「bear」の意味はどれ？",
+    "answer": "くま",
+    "explanation": "動物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "ぞう",
+      "ライオン",
+      "ねこ",
+      "くま"
+    ]
+  },
+  {
+    "id": "g2-en-053",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「ぞう」は英語でどれ？",
+    "answer": "elephant",
+    "explanation": "動物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "elephant",
+      "bear",
+      "tiger",
+      "fish"
+    ]
+  },
+  {
+    "id": "g2-en-054",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「elephant」の意味はどれ？",
+    "answer": "ぞう",
+    "explanation": "動物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "ぞう",
+      "ライオン",
+      "ねこ",
+      "さる"
+    ]
+  },
+  {
+    "id": "g2-en-055",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「さる」は英語でどれ？",
+    "answer": "monkey",
+    "explanation": "動物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "tiger",
+      "cat",
+      "fish",
+      "monkey"
+    ]
+  },
+  {
+    "id": "g2-en-056",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「monkey」の意味はどれ？",
+    "answer": "さる",
+    "explanation": "動物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "うさぎ",
+      "さる",
+      "犬",
+      "ライオン"
+    ]
+  },
+  {
+    "id": "g2-en-057",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「ライオン」は英語でどれ？",
+    "answer": "lion",
+    "explanation": "動物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "monkey",
+      "elephant",
+      "tiger",
+      "lion"
+    ]
+  },
+  {
+    "id": "g2-en-058",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「lion」の意味はどれ？",
+    "answer": "ライオン",
+    "explanation": "動物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "鳥",
+      "ライオン",
+      "ぞう",
+      "犬"
+    ]
+  },
+  {
+    "id": "g2-en-059",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「トラ」は英語でどれ？",
+    "answer": "tiger",
+    "explanation": "動物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "tiger",
+      "fish",
+      "elephant",
+      "lion"
+    ]
+  },
+  {
+    "id": "g2-en-060",
+    "grade": 2,
+    "subject": "english",
+    "unit": "動物",
+    "question": "「tiger」の意味はどれ？",
+    "answer": "トラ",
+    "explanation": "動物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "うさぎ",
+      "ライオン",
+      "トラ",
+      "さる"
+    ]
+  },
+  {
+    "id": "g2-en-061",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「りんご」は英語でどれ？",
+    "answer": "apple",
+    "explanation": "食べ物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "banana",
+      "grapes",
+      "apple",
+      "milk"
+    ]
+  },
+  {
+    "id": "g2-en-062",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「apple」の意味はどれ？",
+    "answer": "りんご",
+    "explanation": "食べ物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "パン",
+      "牛乳",
+      "米",
+      "りんご"
+    ]
+  },
+  {
+    "id": "g2-en-063",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「バナナ」は英語でどれ？",
+    "answer": "banana",
+    "explanation": "食べ物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "banana",
+      "bread",
+      "strawberry",
+      "milk"
+    ]
+  },
+  {
+    "id": "g2-en-064",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「banana」の意味はどれ？",
+    "answer": "バナナ",
+    "explanation": "食べ物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "りんご",
+      "オレンジ",
+      "牛乳",
+      "バナナ"
+    ]
+  },
+  {
+    "id": "g2-en-065",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「ぶどう」は英語でどれ？",
+    "answer": "grapes",
+    "explanation": "食べ物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "bread",
+      "egg",
+      "grapes",
+      "orange"
+    ]
+  },
+  {
+    "id": "g2-en-066",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「grapes」の意味はどれ？",
+    "answer": "ぶどう",
+    "explanation": "食べ物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "バナナ",
+      "たまご",
+      "オレンジ",
+      "ぶどう"
+    ]
+  },
+  {
+    "id": "g2-en-067",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「いちご」は英語でどれ？",
+    "answer": "strawberry",
+    "explanation": "食べ物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "strawberry",
+      "banana",
+      "grapes",
+      "egg"
+    ]
+  },
+  {
+    "id": "g2-en-068",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「strawberry」の意味はどれ？",
+    "answer": "いちご",
+    "explanation": "食べ物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "オレンジ",
+      "いちご",
+      "バナナ",
+      "ぶどう"
+    ]
+  },
+  {
+    "id": "g2-en-069",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「パン」は英語でどれ？",
+    "answer": "bread",
+    "explanation": "食べ物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "bread",
+      "strawberry",
+      "orange",
+      "grapes"
+    ]
+  },
+  {
+    "id": "g2-en-070",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「bread」の意味はどれ？",
+    "answer": "パン",
+    "explanation": "食べ物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "米",
+      "パン",
+      "牛乳",
+      "たまご"
+    ]
+  },
+  {
+    "id": "g2-en-071",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「米」は英語でどれ？",
+    "answer": "rice",
+    "explanation": "食べ物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "bread",
+      "banana",
+      "egg",
+      "rice"
+    ]
+  },
+  {
+    "id": "g2-en-072",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「rice」の意味はどれ？",
+    "answer": "米",
+    "explanation": "食べ物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "ぶどう",
+      "りんご",
+      "米",
+      "水"
+    ]
+  },
+  {
+    "id": "g2-en-073",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「牛乳」は英語でどれ？",
+    "answer": "milk",
+    "explanation": "食べ物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "water",
+      "grapes",
+      "bread",
+      "milk"
+    ]
+  },
+  {
+    "id": "g2-en-074",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「milk」の意味はどれ？",
+    "answer": "牛乳",
+    "explanation": "食べ物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "牛乳",
+      "いちご",
+      "水",
+      "ぶどう"
+    ]
+  },
+  {
+    "id": "g2-en-075",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「水」は英語でどれ？",
+    "answer": "water",
+    "explanation": "食べ物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "grapes",
+      "rice",
+      "water",
+      "egg"
+    ]
+  },
+  {
+    "id": "g2-en-076",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「water」の意味はどれ？",
+    "answer": "水",
+    "explanation": "食べ物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "水",
+      "りんご",
+      "パン",
+      "ぶどう"
+    ]
+  },
+  {
+    "id": "g2-en-077",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「たまご」は英語でどれ？",
+    "answer": "egg",
+    "explanation": "食べ物の英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "egg",
+      "milk",
+      "bread",
+      "strawberry"
+    ]
+  },
+  {
+    "id": "g2-en-078",
+    "grade": 2,
+    "subject": "english",
+    "unit": "食べ物",
+    "question": "「egg」の意味はどれ？",
+    "answer": "たまご",
+    "explanation": "食べ物の英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "いちご",
+      "パン",
+      "水",
+      "たまご"
+    ]
+  },
+  {
+    "id": "g2-en-079",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「本」は英語でどれ？",
+    "answer": "book",
+    "explanation": "学校のものの英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "book",
+      "pen",
+      "bag",
+      "pencil"
+    ]
+  },
+  {
+    "id": "g2-en-080",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「book」の意味はどれ？",
+    "answer": "本",
+    "explanation": "学校のものの英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "本",
+      "消しゴム",
+      "定規",
+      "えんぴつ"
+    ]
+  },
+  {
+    "id": "g2-en-081",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「えんぴつ」は英語でどれ？",
+    "answer": "pencil",
+    "explanation": "学校のものの英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "bag",
+      "pen",
+      "desk",
+      "pencil"
+    ]
+  },
+  {
+    "id": "g2-en-082",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「pencil」の意味はどれ？",
+    "answer": "えんぴつ",
+    "explanation": "学校のものの英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "消しゴム",
+      "えんぴつ",
+      "机",
+      "かばん"
+    ]
+  },
+  {
+    "id": "g2-en-083",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「ペン」は英語でどれ？",
+    "answer": "pen",
+    "explanation": "学校のものの英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "bag",
+      "pencil",
+      "pen",
+      "chair"
+    ]
+  },
+  {
+    "id": "g2-en-084",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「pen」の意味はどれ？",
+    "answer": "ペン",
+    "explanation": "学校のものの英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "定規",
+      "消しゴム",
+      "机",
+      "ペン"
+    ]
+  },
+  {
+    "id": "g2-en-085",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「消しゴム」は英語でどれ？",
+    "answer": "eraser",
+    "explanation": "学校のものの英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "desk",
+      "book",
+      "eraser",
+      "ruler"
+    ]
+  },
+  {
+    "id": "g2-en-086",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「eraser」の意味はどれ？",
+    "answer": "消しゴム",
+    "explanation": "学校のものの英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "本",
+      "ペン",
+      "ノート",
+      "消しゴム"
+    ]
+  },
+  {
+    "id": "g2-en-087",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「かばん」は英語でどれ？",
+    "answer": "bag",
+    "explanation": "学校のものの英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "bag",
+      "notebook",
+      "desk",
+      "book"
+    ]
+  },
+  {
+    "id": "g2-en-088",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「bag」の意味はどれ？",
+    "answer": "かばん",
+    "explanation": "学校のものの英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "かばん",
+      "定規",
+      "消しゴム",
+      "机"
+    ]
+  },
+  {
+    "id": "g2-en-089",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「机」は英語でどれ？",
+    "answer": "desk",
+    "explanation": "学校のものの英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "chair",
+      "bag",
+      "notebook",
+      "desk"
+    ]
+  },
+  {
+    "id": "g2-en-090",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「desk」の意味はどれ？",
+    "answer": "机",
+    "explanation": "学校のものの英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "はさみ",
+      "机",
+      "いす",
+      "消しゴム"
+    ]
+  },
+  {
+    "id": "g2-en-091",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「いす」は英語でどれ？",
+    "answer": "chair",
+    "explanation": "学校のものの英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "scissors",
+      "pen",
+      "notebook",
+      "chair"
+    ]
+  },
+  {
+    "id": "g2-en-092",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「chair」の意味はどれ？",
+    "answer": "いす",
+    "explanation": "学校のものの英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "ノート",
+      "ペン",
+      "定規",
+      "いす"
+    ]
+  },
+  {
+    "id": "g2-en-093",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「定規」は英語でどれ？",
+    "answer": "ruler",
+    "explanation": "学校のものの英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "notebook",
+      "scissors",
+      "ruler",
+      "book"
+    ]
+  },
+  {
+    "id": "g2-en-094",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「ruler」の意味はどれ？",
+    "answer": "定規",
+    "explanation": "学校のものの英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "消しゴム",
+      "えんぴつ",
+      "ノート",
+      "定規"
+    ]
+  },
+  {
+    "id": "g2-en-095",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「ノート」は英語でどれ？",
+    "answer": "notebook",
+    "explanation": "学校のものの英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "notebook",
+      "pen",
+      "scissors",
+      "bag"
+    ]
+  },
+  {
+    "id": "g2-en-096",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「notebook」の意味はどれ？",
+    "answer": "ノート",
+    "explanation": "学校のものの英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "ノート",
+      "ペン",
+      "かばん",
+      "消しゴム"
+    ]
+  },
+  {
+    "id": "g2-en-097",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「はさみ」は英語でどれ？",
+    "answer": "scissors",
+    "explanation": "学校のものの英単語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "book",
+      "scissors",
+      "notebook",
+      "bag"
+    ]
+  },
+  {
+    "id": "g2-en-098",
+    "grade": 2,
+    "subject": "english",
+    "unit": "学校のもの",
+    "question": "「scissors」の意味はどれ？",
+    "answer": "はさみ",
+    "explanation": "学校のものの英単語の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "かばん",
+      "えんぴつ",
+      "定規",
+      "はさみ"
+    ]
+  },
+  {
+    "id": "g2-en-099",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「1」は英語でどれ？",
+    "answer": "one",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "one",
+      "twelve",
+      "nine",
+      "fifteen"
+    ]
+  },
+  {
+    "id": "g2-en-100",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「one」は数字でどれ？",
+    "answer": "1",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "5",
+      "1",
+      "17",
+      "20"
+    ]
+  },
+  {
+    "id": "g2-en-101",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「2」は英語でどれ？",
+    "answer": "two",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "four",
+      "two",
+      "ten",
+      "twelve"
+    ]
+  },
+  {
+    "id": "g2-en-102",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「two」は数字でどれ？",
+    "answer": "2",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "17",
+      "4",
+      "7",
+      "2"
+    ]
+  },
+  {
+    "id": "g2-en-103",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「3」は英語でどれ？",
+    "answer": "three",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "eight",
+      "three",
+      "fifteen",
+      "seventeen"
+    ]
+  },
+  {
+    "id": "g2-en-104",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「three」は数字でどれ？",
+    "answer": "3",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "14",
+      "3",
+      "17",
+      "9"
+    ]
+  },
+  {
+    "id": "g2-en-105",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「4」は英語でどれ？",
+    "answer": "four",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "sixteen",
+      "eighteen",
+      "four",
+      "one"
+    ]
+  },
+  {
+    "id": "g2-en-106",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「four」は数字でどれ？",
+    "answer": "4",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "13",
+      "17",
+      "16",
+      "4"
+    ]
+  },
+  {
+    "id": "g2-en-107",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「5」は英語でどれ？",
+    "answer": "five",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "seventeen",
+      "five",
+      "four",
+      "fourteen"
+    ]
+  },
+  {
+    "id": "g2-en-108",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「five」は数字でどれ？",
+    "answer": "5",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "5",
+      "2",
+      "12",
+      "13"
+    ]
+  },
+  {
+    "id": "g2-en-109",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「6」は英語でどれ？",
+    "answer": "six",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "sixteen",
+      "six",
+      "seventeen",
+      "eighteen"
+    ]
+  },
+  {
+    "id": "g2-en-110",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「six」は数字でどれ？",
+    "answer": "6",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "1",
+      "19",
+      "6",
+      "2"
+    ]
+  },
+  {
+    "id": "g2-en-111",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「7」は英語でどれ？",
+    "answer": "seven",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "eighteen",
+      "seven",
+      "three",
+      "five"
+    ]
+  },
+  {
+    "id": "g2-en-112",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「seven」は数字でどれ？",
+    "answer": "7",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "7",
+      "11",
+      "8",
+      "16"
+    ]
+  },
+  {
+    "id": "g2-en-113",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「8」は英語でどれ？",
+    "answer": "eight",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "one",
+      "seven",
+      "nine",
+      "eight"
+    ]
+  },
+  {
+    "id": "g2-en-114",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「eight」は数字でどれ？",
+    "answer": "8",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "8",
+      "6",
+      "5",
+      "7"
+    ]
+  },
+  {
+    "id": "g2-en-115",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「9」は英語でどれ？",
+    "answer": "nine",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "nine",
+      "eleven",
+      "six",
+      "eighteen"
+    ]
+  },
+  {
+    "id": "g2-en-116",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「nine」は数字でどれ？",
+    "answer": "9",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "12",
+      "7",
+      "9",
+      "16"
+    ]
+  },
+  {
+    "id": "g2-en-117",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「10」は英語でどれ？",
+    "answer": "ten",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "thirteen",
+      "ten",
+      "six",
+      "eight"
+    ]
+  },
+  {
+    "id": "g2-en-118",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「ten」は数字でどれ？",
+    "answer": "10",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "6",
+      "10",
+      "18",
+      "9"
+    ]
+  },
+  {
+    "id": "g2-en-119",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「11」は英語でどれ？",
+    "answer": "eleven",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "fifteen",
+      "eleven",
+      "ten",
+      "five"
+    ]
+  },
+  {
+    "id": "g2-en-120",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「eleven」は数字でどれ？",
+    "answer": "11",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "18",
+      "13",
+      "11",
+      "12"
+    ]
+  },
+  {
+    "id": "g2-en-121",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「12」は英語でどれ？",
+    "answer": "twelve",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "twelve",
+      "nine",
+      "three",
+      "seventeen"
+    ]
+  },
+  {
+    "id": "g2-en-122",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「twelve」は数字でどれ？",
+    "answer": "12",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "12",
+      "2",
+      "9",
+      "4"
+    ]
+  },
+  {
+    "id": "g2-en-123",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「13」は英語でどれ？",
+    "answer": "thirteen",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "thirteen",
+      "eight",
+      "seventeen",
+      "nine"
+    ]
+  },
+  {
+    "id": "g2-en-124",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「thirteen」は数字でどれ？",
+    "answer": "13",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "1",
+      "13",
+      "9",
+      "15"
+    ]
+  },
+  {
+    "id": "g2-en-125",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「14」は英語でどれ？",
+    "answer": "fourteen",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "fifteen",
+      "fourteen",
+      "thirteen",
+      "nine"
+    ]
+  },
+  {
+    "id": "g2-en-126",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「fourteen」は数字でどれ？",
+    "answer": "14",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "14",
+      "12",
+      "18",
+      "5"
+    ]
+  },
+  {
+    "id": "g2-en-127",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「15」は英語でどれ？",
+    "answer": "fifteen",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "four",
+      "five",
+      "seventeen",
+      "fifteen"
+    ]
+  },
+  {
+    "id": "g2-en-128",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「fifteen」は数字でどれ？",
+    "answer": "15",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "1",
+      "20",
+      "15",
+      "12"
+    ]
+  },
+  {
+    "id": "g2-en-129",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「16」は英語でどれ？",
+    "answer": "sixteen",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "nine",
+      "sixteen",
+      "five",
+      "eighteen"
+    ]
+  },
+  {
+    "id": "g2-en-130",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「sixteen」は数字でどれ？",
+    "answer": "16",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "2",
+      "15",
+      "16",
+      "11"
+    ]
+  },
+  {
+    "id": "g2-en-131",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「17」は英語でどれ？",
+    "answer": "seventeen",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "seven",
+      "eighteen",
+      "three",
+      "seventeen"
+    ]
+  },
+  {
+    "id": "g2-en-132",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「seventeen」は数字でどれ？",
+    "answer": "17",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "17",
+      "3",
+      "11",
+      "4"
+    ]
+  },
+  {
+    "id": "g2-en-133",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「18」は英語でどれ？",
+    "answer": "eighteen",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "eighteen",
+      "five",
+      "nineteen",
+      "two"
+    ]
+  },
+  {
+    "id": "g2-en-134",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「eighteen」は数字でどれ？",
+    "answer": "18",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "6",
+      "14",
+      "18",
+      "12"
+    ]
+  },
+  {
+    "id": "g2-en-135",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「19」は英語でどれ？",
+    "answer": "nineteen",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "six",
+      "eighteen",
+      "nineteen",
+      "nine"
+    ]
+  },
+  {
+    "id": "g2-en-136",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「nineteen」は数字でどれ？",
+    "answer": "19",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "17",
+      "19",
+      "1",
+      "10"
+    ]
+  },
+  {
+    "id": "g2-en-137",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "数字の「20」は英語でどれ？",
+    "answer": "twenty",
+    "explanation": "数字と英語を結びつけます。",
+    "type": "choice",
+    "choices": [
+      "one",
+      "twenty",
+      "three",
+      "seven"
+    ]
+  },
+  {
+    "id": "g2-en-138",
+    "grade": 2,
+    "subject": "english",
+    "unit": "数",
+    "question": "「twenty」は数字でどれ？",
+    "answer": "20",
+    "explanation": "英語で表す数を確かめます。",
+    "type": "choice",
+    "choices": [
+      "8",
+      "20",
+      "15",
+      "14"
+    ]
+  },
+  {
+    "id": "g2-en-139",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「わたしはサッカーが好きです。」はどれ？",
+    "answer": "I like soccer.",
+    "explanation": "I like ～. は「わたしは～が好きです」です。",
+    "type": "choice",
+    "choices": [
+      "I like dogs.",
+      "I like baseball.",
+      "I like soccer.",
+      "I like music."
+    ]
+  },
+  {
+    "id": "g2-en-140",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「I like soccer.」の意味はどれ？",
+    "answer": "わたしはサッカーが好きです。",
+    "explanation": "I like ～. の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "わたしは犬が好きです。",
+      "わたしはねこが好きです。",
+      "わたしはサッカーが好きです。",
+      "わたしは野球が好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-141",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「わたしは野球が好きです。」はどれ？",
+    "answer": "I like baseball.",
+    "explanation": "I like ～. は「わたしは～が好きです」です。",
+    "type": "choice",
+    "choices": [
+      "I like soccer.",
+      "I like blue.",
+      "I like dogs.",
+      "I like baseball."
+    ]
+  },
+  {
+    "id": "g2-en-142",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「I like baseball.」の意味はどれ？",
+    "answer": "わたしは野球が好きです。",
+    "explanation": "I like ～. の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "わたしはサッカーが好きです。",
+      "わたしは野球が好きです。",
+      "わたしはねこが好きです。",
+      "わたしは音楽が好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-143",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「わたしは音楽が好きです。」はどれ？",
+    "answer": "I like music.",
+    "explanation": "I like ～. は「わたしは～が好きです」です。",
+    "type": "choice",
+    "choices": [
+      "I like soccer.",
+      "I like cats.",
+      "I like reading.",
+      "I like music."
+    ]
+  },
+  {
+    "id": "g2-en-144",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「I like music.」の意味はどれ？",
+    "answer": "わたしは音楽が好きです。",
+    "explanation": "I like ～. の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "わたしはりんごが好きです。",
+      "わたしはサッカーが好きです。",
+      "わたしは音楽が好きです。",
+      "わたしは青が好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-145",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「わたしは読書が好きです。」はどれ？",
+    "answer": "I like reading.",
+    "explanation": "I like ～. は「わたしは～が好きです」です。",
+    "type": "choice",
+    "choices": [
+      "I like soccer.",
+      "I like reading.",
+      "I like music.",
+      "I like cats."
+    ]
+  },
+  {
+    "id": "g2-en-146",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「I like reading.」の意味はどれ？",
+    "answer": "わたしは読書が好きです。",
+    "explanation": "I like ～. の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "わたしは読書が好きです。",
+      "わたしはりんごが好きです。",
+      "わたしは犬が好きです。",
+      "わたしはサッカーが好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-147",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「わたしはりんごが好きです。」はどれ？",
+    "answer": "I like apples.",
+    "explanation": "I like ～. は「わたしは～が好きです」です。",
+    "type": "choice",
+    "choices": [
+      "I like cats.",
+      "I like baseball.",
+      "I like apples.",
+      "I like dogs."
+    ]
+  },
+  {
+    "id": "g2-en-148",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「I like apples.」の意味はどれ？",
+    "answer": "わたしはりんごが好きです。",
+    "explanation": "I like ～. の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "わたしはりんごが好きです。",
+      "わたしはサッカーが好きです。",
+      "わたしは野球が好きです。",
+      "わたしは犬が好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-149",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「わたしは犬が好きです。」はどれ？",
+    "answer": "I like dogs.",
+    "explanation": "I like ～. は「わたしは～が好きです」です。",
+    "type": "choice",
+    "choices": [
+      "I like dogs.",
+      "I like blue.",
+      "I like baseball.",
+      "I like cats."
+    ]
+  },
+  {
+    "id": "g2-en-150",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「I like dogs.」の意味はどれ？",
+    "answer": "わたしは犬が好きです。",
+    "explanation": "I like ～. の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "わたしは犬が好きです。",
+      "わたしは読書が好きです。",
+      "わたしは音楽が好きです。",
+      "わたしはサッカーが好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-151",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「わたしはねこが好きです。」はどれ？",
+    "answer": "I like cats.",
+    "explanation": "I like ～. は「わたしは～が好きです」です。",
+    "type": "choice",
+    "choices": [
+      "I like apples.",
+      "I like reading.",
+      "I like music.",
+      "I like cats."
+    ]
+  },
+  {
+    "id": "g2-en-152",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「I like cats.」の意味はどれ？",
+    "answer": "わたしはねこが好きです。",
+    "explanation": "I like ～. の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "わたしはねこが好きです。",
+      "わたしは読書が好きです。",
+      "わたしはサッカーが好きです。",
+      "わたしは音楽が好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-153",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「わたしは青が好きです。」はどれ？",
+    "answer": "I like blue.",
+    "explanation": "I like ～. は「わたしは～が好きです」です。",
+    "type": "choice",
+    "choices": [
+      "I like reading.",
+      "I like baseball.",
+      "I like blue.",
+      "I like apples."
+    ]
+  },
+  {
+    "id": "g2-en-154",
+    "grade": 2,
+    "subject": "english",
+    "unit": "好きなもの",
+    "question": "「I like blue.」の意味はどれ？",
+    "answer": "わたしは青が好きです。",
+    "explanation": "I like ～. の意味を確かめます。",
+    "type": "choice",
+    "choices": [
+      "わたしは犬が好きです。",
+      "わたしは音楽が好きです。",
+      "わたしは青が好きです。",
+      "わたしはりんごが好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-155",
+    "grade": 2,
+    "subject": "english",
+    "unit": "天気",
+    "question": "「晴れ」に合う英語はどれ？",
+    "answer": "sunny",
+    "explanation": "天気を表す英語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "rainy",
+      "sunny",
+      "windy",
+      "cold"
+    ]
+  },
+  {
+    "id": "g2-en-156",
+    "grade": 2,
+    "subject": "english",
+    "unit": "天気",
+    "question": "「It is sunny.」の意味はどれ？",
+    "answer": "晴れです。",
+    "explanation": "It is ～. で天気や気温を表せます。",
+    "type": "choice",
+    "choices": [
+      "くもりです。",
+      "風が強いです。",
+      "晴れです。",
+      "雪です。"
+    ]
+  },
+  {
+    "id": "g2-en-157",
+    "grade": 2,
+    "subject": "english",
+    "unit": "天気",
+    "question": "「雨」に合う英語はどれ？",
+    "answer": "rainy",
+    "explanation": "天気を表す英語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "windy",
+      "cold",
+      "sunny",
+      "rainy"
+    ]
+  },
+  {
+    "id": "g2-en-158",
+    "grade": 2,
+    "subject": "english",
+    "unit": "天気",
+    "question": "「It is rainy.」の意味はどれ？",
+    "answer": "雨です。",
+    "explanation": "It is ～. で天気や気温を表せます。",
+    "type": "choice",
+    "choices": [
+      "雨です。",
+      "風が強いです。",
+      "暑いです。",
+      "雪です。"
+    ]
+  },
+  {
+    "id": "g2-en-159",
+    "grade": 2,
+    "subject": "english",
+    "unit": "天気",
+    "question": "「くもり」に合う英語はどれ？",
+    "answer": "cloudy",
+    "explanation": "天気を表す英語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "cloudy",
+      "snowy",
+      "hot",
+      "rainy"
+    ]
+  },
+  {
+    "id": "g2-en-160",
+    "grade": 2,
+    "subject": "english",
+    "unit": "天気",
+    "question": "「It is cloudy.」の意味はどれ？",
+    "answer": "くもりです。",
+    "explanation": "It is ～. で天気や気温を表せます。",
+    "type": "choice",
+    "choices": [
+      "暑いです。",
+      "雪です。",
+      "風が強いです。",
+      "くもりです。"
+    ]
+  },
+  {
+    "id": "g2-en-161",
+    "grade": 2,
+    "subject": "english",
+    "unit": "天気",
+    "question": "「雪」に合う英語はどれ？",
+    "answer": "snowy",
+    "explanation": "天気を表す英語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "snowy",
+      "hot",
+      "cold",
+      "windy"
+    ]
+  },
+  {
+    "id": "g2-en-162",
+    "grade": 2,
+    "subject": "english",
+    "unit": "天気",
+    "question": "「It is snowy.」の意味はどれ？",
+    "answer": "雪です。",
+    "explanation": "It is ～. で天気や気温を表せます。",
+    "type": "choice",
+    "choices": [
+      "晴れです。",
+      "雪です。",
+      "暑いです。",
+      "寒いです。"
+    ]
+  },
+  {
+    "id": "g2-en-163",
+    "grade": 2,
+    "subject": "english",
+    "unit": "天気",
+    "question": "「風が強い」に合う英語はどれ？",
+    "answer": "windy",
+    "explanation": "天気を表す英語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "windy",
+      "snowy",
+      "rainy",
+      "hot"
+    ]
+  },
+  {
+    "id": "g2-en-164",
+    "grade": 2,
+    "subject": "english",
+    "unit": "天気",
+    "question": "「It is windy.」の意味はどれ？",
+    "answer": "風が強いです。",
+    "explanation": "It is ～. で天気や気温を表せます。",
+    "type": "choice",
+    "choices": [
+      "雪です。",
+      "風が強いです。",
+      "雨です。",
+      "くもりです。"
+    ]
+  },
+  {
+    "id": "g2-en-165",
+    "grade": 2,
+    "subject": "english",
+    "unit": "天気",
+    "question": "「暑い」に合う英語はどれ？",
+    "answer": "hot",
+    "explanation": "天気を表す英語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "rainy",
+      "cloudy",
+      "hot",
+      "windy"
+    ]
+  },
+  {
+    "id": "g2-en-166",
+    "grade": 2,
+    "subject": "english",
+    "unit": "天気",
+    "question": "「It is hot.」の意味はどれ？",
+    "answer": "暑いです。",
+    "explanation": "It is ～. で天気や気温を表せます。",
+    "type": "choice",
+    "choices": [
+      "くもりです。",
+      "晴れです。",
+      "雪です。",
+      "暑いです。"
+    ]
+  },
+  {
+    "id": "g2-en-167",
+    "grade": 2,
+    "subject": "english",
+    "unit": "天気",
+    "question": "「寒い」に合う英語はどれ？",
+    "answer": "cold",
+    "explanation": "天気を表す英語を覚えます。",
+    "type": "choice",
+    "choices": [
+      "windy",
+      "rainy",
+      "snowy",
+      "cold"
+    ]
+  },
+  {
+    "id": "g2-en-168",
+    "grade": 2,
+    "subject": "english",
+    "unit": "天気",
+    "question": "「It is cold.」の意味はどれ？",
+    "answer": "寒いです。",
+    "explanation": "It is ～. で天気や気温を表せます。",
+    "type": "choice",
+    "choices": [
+      "晴れです。",
+      "暑いです。",
+      "寒いです。",
+      "くもりです。"
+    ]
+  },
+  {
+    "id": "g2-en-169",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「A」の小文字はどれ？",
+    "answer": "a",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "l",
+      "x",
+      "a",
+      "u"
+    ]
+  },
+  {
+    "id": "g2-en-170",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「B」の小文字はどれ？",
+    "answer": "b",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "x",
+      "b",
+      "n",
+      "k"
+    ]
+  },
+  {
+    "id": "g2-en-171",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「C」の小文字はどれ？",
+    "answer": "c",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "v",
+      "a",
+      "w",
+      "c"
+    ]
+  },
+  {
+    "id": "g2-en-172",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「D」の小文字はどれ？",
+    "answer": "d",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "w",
+      "s",
+      "d",
+      "z"
+    ]
+  },
+  {
+    "id": "g2-en-173",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「E」の小文字はどれ？",
+    "answer": "e",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "z",
+      "n",
+      "e",
+      "k"
+    ]
+  },
+  {
+    "id": "g2-en-174",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「F」の小文字はどれ？",
+    "answer": "f",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "a",
+      "v",
+      "m",
+      "f"
+    ]
+  },
+  {
+    "id": "g2-en-175",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「G」の小文字はどれ？",
+    "answer": "g",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "w",
+      "n",
+      "b",
+      "g"
+    ]
+  },
+  {
+    "id": "g2-en-176",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「H」の小文字はどれ？",
+    "answer": "h",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "h",
+      "r",
+      "t",
+      "x"
+    ]
+  },
+  {
+    "id": "g2-en-177",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「I」の小文字はどれ？",
+    "answer": "i",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "u",
+      "v",
+      "i",
+      "l"
+    ]
+  },
+  {
+    "id": "g2-en-178",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「J」の小文字はどれ？",
+    "answer": "j",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "t",
+      "a",
+      "j",
+      "h"
+    ]
+  },
+  {
+    "id": "g2-en-179",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「K」の小文字はどれ？",
+    "answer": "k",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "s",
+      "u",
+      "e",
+      "k"
+    ]
+  },
+  {
+    "id": "g2-en-180",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「L」の小文字はどれ？",
+    "answer": "l",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "c",
+      "g",
+      "v",
+      "l"
+    ]
+  },
+  {
+    "id": "g2-en-181",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「M」の小文字はどれ？",
+    "answer": "m",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "v",
+      "b",
+      "m",
+      "l"
+    ]
+  },
+  {
+    "id": "g2-en-182",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「N」の小文字はどれ？",
+    "answer": "n",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "n",
+      "x",
+      "r",
+      "k"
+    ]
+  },
+  {
+    "id": "g2-en-183",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「O」の小文字はどれ？",
+    "answer": "o",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "o",
+      "d",
+      "t",
+      "x"
+    ]
+  },
+  {
+    "id": "g2-en-184",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「P」の小文字はどれ？",
+    "answer": "p",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "p",
+      "n",
+      "e",
+      "d"
+    ]
+  },
+  {
+    "id": "g2-en-185",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「Q」の小文字はどれ？",
+    "answer": "q",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "i",
+      "s",
+      "q",
+      "x"
+    ]
+  },
+  {
+    "id": "g2-en-186",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「R」の小文字はどれ？",
+    "answer": "r",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "m",
+      "r",
+      "b",
+      "t"
+    ]
+  },
+  {
+    "id": "g2-en-187",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「S」の小文字はどれ？",
+    "answer": "s",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "u",
+      "g",
+      "s",
+      "m"
+    ]
+  },
+  {
+    "id": "g2-en-188",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「T」の小文字はどれ？",
+    "answer": "t",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "h",
+      "o",
+      "t",
+      "a"
+    ]
+  },
+  {
+    "id": "g2-en-189",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「U」の小文字はどれ？",
+    "answer": "u",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "r",
+      "u",
+      "k",
+      "x"
+    ]
+  },
+  {
+    "id": "g2-en-190",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「V」の小文字はどれ？",
+    "answer": "v",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "k",
+      "q",
+      "v",
+      "j"
+    ]
+  },
+  {
+    "id": "g2-en-191",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「W」の小文字はどれ？",
+    "answer": "w",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "j",
+      "w",
+      "g",
+      "c"
+    ]
+  },
+  {
+    "id": "g2-en-192",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「X」の小文字はどれ？",
+    "answer": "x",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "n",
+      "c",
+      "l",
+      "x"
+    ]
+  },
+  {
+    "id": "g2-en-193",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「Y」の小文字はどれ？",
+    "answer": "y",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "p",
+      "y",
+      "x",
+      "e"
+    ]
+  },
+  {
+    "id": "g2-en-194",
+    "grade": 2,
+    "subject": "english",
+    "unit": "アルファベット",
+    "question": "大文字「Z」の小文字はどれ？",
+    "answer": "z",
+    "explanation": "大文字と小文字の組み合わせを覚えます。",
+    "type": "choice",
+    "choices": [
+      "i",
+      "p",
+      "z",
+      "w"
+    ]
+  },
+  {
+    "id": "g2-en-195",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a dog.」の意味として近いものはどれ？〔文1〕",
+    "answer": "あなたは犬を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "あなたは犬を好きです。",
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-196",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a dog.」の意味として近いものはどれ？〔文2〕",
+    "answer": "わたしたちは犬を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしたちは犬を見ます。"
+    ]
+  },
+  {
+    "id": "g2-en-197",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a cat.」の意味として近いものはどれ？〔文3〕",
+    "answer": "わたしはねこを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしはねこを見ます。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-198",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a cat.」の意味として近いものはどれ？〔文4〕",
+    "answer": "あなたはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "あなたはねこを持っています。",
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-199",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a cat.」の意味として近いものはどれ？〔文5〕",
+    "answer": "わたしたちはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "わたしたちはねこを持っています。"
+    ]
+  },
+  {
+    "id": "g2-en-200",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like a book.」の意味として近いものはどれ？〔文6〕",
+    "answer": "わたしは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "わたしは本を好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-201",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a book.」の意味として近いものはどれ？〔文7〕",
+    "answer": "あなたは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "あなたは本を好きです。",
+      "これは青いです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-202",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a book.」の意味として近いものはどれ？〔文8〕",
+    "answer": "わたしたちは本を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "わたしたちは本を見ます。"
+    ]
+  },
+  {
+    "id": "g2-en-203",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a pen.」の意味として近いものはどれ？〔文9〕",
+    "answer": "わたしはペンを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしはペンを見ます。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-204",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a pen.」の意味として近いものはどれ？〔文10〕",
+    "answer": "あなたはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "あなたはペンを持っています。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-205",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a pen.」の意味として近いものはどれ？〔文11〕",
+    "answer": "わたしたちはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "わたしたちはペンを持っています。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-206",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like an apple.」の意味として近いものはどれ？〔文12〕",
+    "answer": "わたしはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "わたしはりんごを好きです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-207",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like an apple.」の意味として近いものはどれ？〔文13〕",
+    "answer": "あなたはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "あなたはりんごを好きです。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-208",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see an apple.」の意味として近いものはどれ？〔文14〕",
+    "answer": "わたしたちはりんごを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしたちはりんごを見ます。",
+      "これは青いです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-209",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a bag.」の意味として近いものはどれ？〔文15〕",
+    "answer": "わたしはかばんを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしはかばんを見ます。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-210",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a bag.」の意味として近いものはどれ？〔文16〕",
+    "answer": "あなたはかばんを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "今日は晴れです。",
+      "あなたはかばんを持っています。"
+    ]
+  },
+  {
+    "id": "g2-en-211",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a bag.」の意味として近いものはどれ？〔文17〕",
+    "answer": "わたしたちはかばんを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "わたしたちはかばんを持っています。"
+    ]
+  },
+  {
+    "id": "g2-en-212",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like a dog.」の意味として近いものはどれ？〔文18〕",
+    "answer": "わたしは犬を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "わたしは犬を好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-213",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a dog.」の意味として近いものはどれ？〔文19〕",
+    "answer": "あなたは犬を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "あなたは犬を好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-214",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a dog.」の意味として近いものはどれ？〔文20〕",
+    "answer": "わたしたちは犬を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしたちは犬を見ます。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-215",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a cat.」の意味として近いものはどれ？〔文21〕",
+    "answer": "わたしはねこを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "わたしはねこを見ます。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-216",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a cat.」の意味として近いものはどれ？〔文22〕",
+    "answer": "あなたはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "あなたはねこを持っています。",
+      "これは青いです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-217",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a cat.」の意味として近いものはどれ？〔文23〕",
+    "answer": "わたしたちはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしたちはねこを持っています。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-218",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like a book.」の意味として近いものはどれ？〔文24〕",
+    "answer": "わたしは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "わたしは本を好きです。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-219",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a book.」の意味として近いものはどれ？〔文25〕",
+    "answer": "あなたは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "あなたは本を好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-220",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a book.」の意味として近いものはどれ？〔文26〕",
+    "answer": "わたしたちは本を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしたちは本を見ます。"
+    ]
+  },
+  {
+    "id": "g2-en-221",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a pen.」の意味として近いものはどれ？〔文27〕",
+    "answer": "わたしはペンを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしはペンを見ます。"
+    ]
+  },
+  {
+    "id": "g2-en-222",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a pen.」の意味として近いものはどれ？〔文28〕",
+    "answer": "あなたはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "これは青いです。",
+      "あなたはペンを持っています。"
+    ]
+  },
+  {
+    "id": "g2-en-223",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a pen.」の意味として近いものはどれ？〔文29〕",
+    "answer": "わたしたちはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしたちはペンを持っています。",
+      "わたしは学校へ行きます。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-224",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like an apple.」の意味として近いものはどれ？〔文30〕",
+    "answer": "わたしはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしはりんごを好きです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-225",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like an apple.」の意味として近いものはどれ？〔文31〕",
+    "answer": "あなたはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "あなたはりんごを好きです。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-226",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see an apple.」の意味として近いものはどれ？〔文32〕",
+    "answer": "わたしたちはりんごを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしたちはりんごを見ます。",
+      "これは青いです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-227",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a bag.」の意味として近いものはどれ？〔文33〕",
+    "answer": "わたしはかばんを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "わたしはかばんを見ます。"
+    ]
+  },
+  {
+    "id": "g2-en-228",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a bag.」の意味として近いものはどれ？〔文34〕",
+    "answer": "あなたはかばんを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "あなたはかばんを持っています。"
+    ]
+  },
+  {
+    "id": "g2-en-229",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a bag.」の意味として近いものはどれ？〔文35〕",
+    "answer": "わたしたちはかばんを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "わたしたちはかばんを持っています。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-230",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like a dog.」の意味として近いものはどれ？〔文36〕",
+    "answer": "わたしは犬を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "わたしは犬を好きです。",
+      "これは青いです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-231",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a dog.」の意味として近いものはどれ？〔文37〕",
+    "answer": "あなたは犬を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "あなたは犬を好きです。",
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-232",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a dog.」の意味として近いものはどれ？〔文38〕",
+    "answer": "わたしたちは犬を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしたちは犬を見ます。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-233",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a cat.」の意味として近いものはどれ？〔文39〕",
+    "answer": "わたしはねこを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "わたしはねこを見ます。"
+    ]
+  },
+  {
+    "id": "g2-en-234",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a cat.」の意味として近いものはどれ？〔文40〕",
+    "answer": "あなたはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "あなたはねこを持っています。",
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-235",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a cat.」の意味として近いものはどれ？〔文41〕",
+    "answer": "わたしたちはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "わたしたちはねこを持っています。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-236",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like a book.」の意味として近いものはどれ？〔文42〕",
+    "answer": "わたしは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "わたしは本を好きです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-237",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a book.」の意味として近いものはどれ？〔文43〕",
+    "answer": "あなたは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "あなたは本を好きです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-238",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a book.」の意味として近いものはどれ？〔文44〕",
+    "answer": "わたしたちは本を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "わたしたちは本を見ます。"
+    ]
+  },
+  {
+    "id": "g2-en-239",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a pen.」の意味として近いものはどれ？〔文45〕",
+    "answer": "わたしはペンを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしはペンを見ます。",
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-240",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a pen.」の意味として近いものはどれ？〔文46〕",
+    "answer": "あなたはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "あなたはペンを持っています。"
+    ]
+  },
+  {
+    "id": "g2-en-241",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a pen.」の意味として近いものはどれ？〔文47〕",
+    "answer": "わたしたちはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "わたしたちはペンを持っています。",
+      "これは青いです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-242",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like an apple.」の意味として近いものはどれ？〔文48〕",
+    "answer": "わたしはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "わたしはりんごを好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-243",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like an apple.」の意味として近いものはどれ？〔文49〕",
+    "answer": "あなたはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "あなたはりんごを好きです。",
+      "これは青いです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-244",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see an apple.」の意味として近いものはどれ？〔文50〕",
+    "answer": "わたしたちはりんごを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしたちはりんごを見ます。"
+    ]
+  },
+  {
+    "id": "g2-en-245",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a bag.」の意味として近いものはどれ？〔文51〕",
+    "answer": "わたしはかばんを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしはかばんを見ます。",
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-246",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a bag.」の意味として近いものはどれ？〔文52〕",
+    "answer": "あなたはかばんを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "あなたはかばんを持っています。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-247",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a bag.」の意味として近いものはどれ？〔文53〕",
+    "answer": "わたしたちはかばんを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしたちはかばんを持っています。",
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-248",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like a dog.」の意味として近いものはどれ？〔文54〕",
+    "answer": "わたしは犬を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは犬を好きです。",
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-249",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a dog.」の意味として近いものはどれ？〔文55〕",
+    "answer": "あなたは犬を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "今日は晴れです。",
+      "あなたは犬を好きです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-250",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a dog.」の意味として近いものはどれ？〔文56〕",
+    "answer": "わたしたちは犬を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしたちは犬を見ます。",
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-251",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a cat.」の意味として近いものはどれ？〔文57〕",
+    "answer": "わたしはねこを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしはねこを見ます。",
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-252",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a cat.」の意味として近いものはどれ？〔文58〕",
+    "answer": "あなたはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "あなたはねこを持っています。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-253",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a cat.」の意味として近いものはどれ？〔文59〕",
+    "answer": "わたしたちはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしたちはねこを持っています。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-254",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like a book.」の意味として近いものはどれ？〔文60〕",
+    "answer": "わたしは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしは本を好きです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-255",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a book.」の意味として近いものはどれ？〔文61〕",
+    "answer": "あなたは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "あなたは本を好きです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-256",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a book.」の意味として近いものはどれ？〔文62〕",
+    "answer": "わたしたちは本を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "わたしたちは本を見ます。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-257",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a pen.」の意味として近いものはどれ？〔文63〕",
+    "answer": "わたしはペンを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしはペンを見ます。"
+    ]
+  },
+  {
+    "id": "g2-en-258",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a pen.」の意味として近いものはどれ？〔文64〕",
+    "answer": "あなたはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "あなたはペンを持っています。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-259",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a pen.」の意味として近いものはどれ？〔文65〕",
+    "answer": "わたしたちはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしたちはペンを持っています。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-260",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like an apple.」の意味として近いものはどれ？〔文66〕",
+    "answer": "わたしはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしはりんごを好きです。",
+      "これは青いです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-261",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like an apple.」の意味として近いものはどれ？〔文67〕",
+    "answer": "あなたはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "あなたはりんごを好きです。",
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-262",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see an apple.」の意味として近いものはどれ？〔文68〕",
+    "answer": "わたしたちはりんごを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "わたしたちはりんごを見ます。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-263",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a bag.」の意味として近いものはどれ？〔文69〕",
+    "answer": "わたしはかばんを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしはかばんを見ます。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-264",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a bag.」の意味として近いものはどれ？〔文70〕",
+    "answer": "あなたはかばんを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "今日は晴れです。",
+      "あなたはかばんを持っています。"
+    ]
+  },
+  {
+    "id": "g2-en-265",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a bag.」の意味として近いものはどれ？〔文71〕",
+    "answer": "わたしたちはかばんを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "わたしたちはかばんを持っています。",
+      "これは青いです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-266",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like a dog.」の意味として近いものはどれ？〔文72〕",
+    "answer": "わたしは犬を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは犬を好きです。",
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-267",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a dog.」の意味として近いものはどれ？〔文73〕",
+    "answer": "あなたは犬を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "あなたは犬を好きです。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-268",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a dog.」の意味として近いものはどれ？〔文74〕",
+    "answer": "わたしたちは犬を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "わたしたちは犬を見ます。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-269",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a cat.」の意味として近いものはどれ？〔文75〕",
+    "answer": "わたしはねこを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしはねこを見ます。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-270",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a cat.」の意味として近いものはどれ？〔文76〕",
+    "answer": "あなたはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "あなたはねこを持っています。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-271",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a cat.」の意味として近いものはどれ？〔文77〕",
+    "answer": "わたしたちはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしたちはねこを持っています。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-272",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like a book.」の意味として近いものはどれ？〔文78〕",
+    "answer": "わたしは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは本を好きです。",
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-273",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a book.」の意味として近いものはどれ？〔文79〕",
+    "answer": "あなたは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "あなたは本を好きです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-274",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a book.」の意味として近いものはどれ？〔文80〕",
+    "answer": "わたしたちは本を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしたちは本を見ます。"
+    ]
+  },
+  {
+    "id": "g2-en-275",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a pen.」の意味として近いものはどれ？〔文81〕",
+    "answer": "わたしはペンを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしはペンを見ます。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-276",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a pen.」の意味として近いものはどれ？〔文82〕",
+    "answer": "あなたはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "あなたはペンを持っています。"
+    ]
+  },
+  {
+    "id": "g2-en-277",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a pen.」の意味として近いものはどれ？〔文83〕",
+    "answer": "わたしたちはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "わたしたちはペンを持っています。"
+    ]
+  },
+  {
+    "id": "g2-en-278",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like an apple.」の意味として近いものはどれ？〔文84〕",
+    "answer": "わたしはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "わたしはりんごを好きです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-279",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like an apple.」の意味として近いものはどれ？〔文85〕",
+    "answer": "あなたはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "あなたはりんごを好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-280",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see an apple.」の意味として近いものはどれ？〔文86〕",
+    "answer": "わたしたちはりんごを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "わたしたちはりんごを見ます。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-281",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a bag.」の意味として近いものはどれ？〔文87〕",
+    "answer": "わたしはかばんを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "わたしはかばんを見ます。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-282",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a bag.」の意味として近いものはどれ？〔文88〕",
+    "answer": "あなたはかばんを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "あなたはかばんを持っています。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-283",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a bag.」の意味として近いものはどれ？〔文89〕",
+    "answer": "わたしたちはかばんを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしたちはかばんを持っています。",
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-284",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like a dog.」の意味として近いものはどれ？〔文90〕",
+    "answer": "わたしは犬を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "わたしは犬を好きです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-285",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a dog.」の意味として近いものはどれ？〔文91〕",
+    "answer": "あなたは犬を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "あなたは犬を好きです。",
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-286",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a dog.」の意味として近いものはどれ？〔文92〕",
+    "answer": "わたしたちは犬を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "わたしたちは犬を見ます。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-287",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a cat.」の意味として近いものはどれ？〔文93〕",
+    "answer": "わたしはねこを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしはねこを見ます。",
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-288",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a cat.」の意味として近いものはどれ？〔文94〕",
+    "answer": "あなたはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "あなたはねこを持っています。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-289",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a cat.」の意味として近いものはどれ？〔文95〕",
+    "answer": "わたしたちはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "わたしたちはねこを持っています。"
+    ]
+  },
+  {
+    "id": "g2-en-290",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like a book.」の意味として近いものはどれ？〔文96〕",
+    "answer": "わたしは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしは本を好きです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-291",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a book.」の意味として近いものはどれ？〔文97〕",
+    "answer": "あなたは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "あなたは本を好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-292",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a book.」の意味として近いものはどれ？〔文98〕",
+    "answer": "わたしたちは本を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "わたしたちは本を見ます。",
+      "これは青いです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-293",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a pen.」の意味として近いものはどれ？〔文99〕",
+    "answer": "わたしはペンを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしはペンを見ます。",
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-294",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a pen.」の意味として近いものはどれ？〔文100〕",
+    "answer": "あなたはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "あなたはペンを持っています。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-295",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a pen.」の意味として近いものはどれ？〔文101〕",
+    "answer": "わたしたちはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしたちはペンを持っています。"
+    ]
+  },
+  {
+    "id": "g2-en-296",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like an apple.」の意味として近いものはどれ？〔文102〕",
+    "answer": "わたしはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしはりんごを好きです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-297",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like an apple.」の意味として近いものはどれ？〔文103〕",
+    "answer": "あなたはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "あなたはりんごを好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-298",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see an apple.」の意味として近いものはどれ？〔文104〕",
+    "answer": "わたしたちはりんごを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "わたしたちはりんごを見ます。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-299",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a bag.」の意味として近いものはどれ？〔文105〕",
+    "answer": "わたしはかばんを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "わたしはかばんを見ます。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-300",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a bag.」の意味として近いものはどれ？〔文106〕",
+    "answer": "あなたはかばんを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "今日は晴れです。",
+      "あなたはかばんを持っています。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-301",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a bag.」の意味として近いものはどれ？〔文107〕",
+    "answer": "わたしたちはかばんを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "わたしたちはかばんを持っています。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-302",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like a dog.」の意味として近いものはどれ？〔文108〕",
+    "answer": "わたしは犬を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしは犬を好きです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-303",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a dog.」の意味として近いものはどれ？〔文109〕",
+    "answer": "あなたは犬を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "あなたは犬を好きです。",
+      "これは青いです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-304",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a dog.」の意味として近いものはどれ？〔文110〕",
+    "answer": "わたしたちは犬を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしたちは犬を見ます。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-305",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a cat.」の意味として近いものはどれ？〔文111〕",
+    "answer": "わたしはねこを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしはねこを見ます。",
+      "わたしは学校へ行きます。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-306",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a cat.」の意味として近いものはどれ？〔文112〕",
+    "answer": "あなたはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "あなたはねこを持っています。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-307",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a cat.」の意味として近いものはどれ？〔文113〕",
+    "answer": "わたしたちはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしたちはねこを持っています。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-308",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like a book.」の意味として近いものはどれ？〔文114〕",
+    "answer": "わたしは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは本を好きです。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-309",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a book.」の意味として近いものはどれ？〔文115〕",
+    "answer": "あなたは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "あなたは本を好きです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-310",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a book.」の意味として近いものはどれ？〔文116〕",
+    "answer": "わたしたちは本を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしたちは本を見ます。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-311",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a pen.」の意味として近いものはどれ？〔文117〕",
+    "answer": "わたしはペンを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしはペンを見ます。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-312",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a pen.」の意味として近いものはどれ？〔文118〕",
+    "answer": "あなたはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "あなたはペンを持っています。"
+    ]
+  },
+  {
+    "id": "g2-en-313",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a pen.」の意味として近いものはどれ？〔文119〕",
+    "answer": "わたしたちはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "わたしたちはペンを持っています。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-314",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like an apple.」の意味として近いものはどれ？〔文120〕",
+    "answer": "わたしはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしはりんごを好きです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-315",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like an apple.」の意味として近いものはどれ？〔文121〕",
+    "answer": "あなたはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "あなたはりんごを好きです。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-316",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see an apple.」の意味として近いものはどれ？〔文122〕",
+    "answer": "わたしたちはりんごを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "わたしたちはりんごを見ます。"
+    ]
+  },
+  {
+    "id": "g2-en-317",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a bag.」の意味として近いものはどれ？〔文123〕",
+    "answer": "わたしはかばんを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしはかばんを見ます。",
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-318",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a bag.」の意味として近いものはどれ？〔文124〕",
+    "answer": "あなたはかばんを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "あなたはかばんを持っています。",
+      "わたしは学校へ行きます。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-319",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a bag.」の意味として近いものはどれ？〔文125〕",
+    "answer": "わたしたちはかばんを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしたちはかばんを持っています。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-320",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like a dog.」の意味として近いものはどれ？〔文126〕",
+    "answer": "わたしは犬を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしは学校へ行きます。",
+      "わたしは犬を好きです。",
+      "今日は晴れです。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-321",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a dog.」の意味として近いものはどれ？〔文127〕",
+    "answer": "あなたは犬を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "あなたは犬を好きです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-322",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a dog.」の意味として近いものはどれ？〔文128〕",
+    "answer": "わたしたちは犬を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "わたしたちは犬を見ます。"
+    ]
+  },
+  {
+    "id": "g2-en-323",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a cat.」の意味として近いものはどれ？〔文129〕",
+    "answer": "わたしはねこを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしはねこを見ます。",
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-324",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a cat.」の意味として近いものはどれ？〔文130〕",
+    "answer": "あなたはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "あなたはねこを持っています。",
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-325",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a cat.」の意味として近いものはどれ？〔文131〕",
+    "answer": "わたしたちはねこを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "わたしたちはねこを持っています。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-326",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like a book.」の意味として近いものはどれ？〔文132〕",
+    "answer": "わたしは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "わたしは本を好きです。"
+    ]
+  },
+  {
+    "id": "g2-en-327",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like a book.」の意味として近いものはどれ？〔文133〕",
+    "answer": "あなたは本を好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "あなたは本を好きです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-328",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We see a book.」の意味として近いものはどれ？〔文134〕",
+    "answer": "わたしたちは本を見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしたちは本を見ます。",
+      "わたしは学校へ行きます。",
+      "これは青いです。",
+      "今日は晴れです。"
+    ]
+  },
+  {
+    "id": "g2-en-329",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I see a pen.」の意味として近いものはどれ？〔文135〕",
+    "answer": "わたしはペンを見ます。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "わたしはペンを見ます。"
+    ]
+  },
+  {
+    "id": "g2-en-330",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You have a pen.」の意味として近いものはどれ？〔文136〕",
+    "answer": "あなたはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "これは青いです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "あなたはペンを持っています。"
+    ]
+  },
+  {
+    "id": "g2-en-331",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「We have a pen.」の意味として近いものはどれ？〔文137〕",
+    "answer": "わたしたちはペンを持っています。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "今日は晴れです。",
+      "これは青いです。",
+      "わたしたちはペンを持っています。",
+      "わたしは学校へ行きます。"
+    ]
+  },
+  {
+    "id": "g2-en-332",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「I like an apple.」の意味として近いものはどれ？〔文138〕",
+    "answer": "わたしはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "わたしはりんごを好きです。",
+      "今日は晴れです。",
+      "わたしは学校へ行きます。",
+      "これは青いです。"
+    ]
+  },
+  {
+    "id": "g2-en-333",
+    "grade": 2,
+    "subject": "english",
+    "unit": "短い文",
+    "question": "「You like an apple.」の意味として近いものはどれ？〔文139〕",
+    "answer": "あなたはりんごを好きです。",
+    "explanation": "英語の語順を見ながら意味を考えます。",
+    "type": "choice",
+    "choices": [
+      "あなたはりんごを好きです。",
+      "わたしは学校へ行きます。",
+      "今日は晴れです。",
+      "これは青いです。"
     ]
   }
 ]
